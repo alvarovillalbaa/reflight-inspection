@@ -1,0 +1,1382 @@
+{
+  "counts": {
+    "domain_shift:checklist": 108,
+    "domain_shift:multimodal": 64,
+    "domain_shift:telemetry": 58,
+    "domain_shift:uncertainty": 64,
+    "domain_shift:visual": 87,
+    "false_component_call:checklist": 32,
+    "false_component_call:telemetry": 20,
+    "false_component_call:visual": 15,
+    "missed_significant:checklist": 7,
+    "missed_significant:multimodal": 128,
+    "missed_significant:telemetry": 119,
+    "missed_significant:uncertainty": 128,
+    "missed_significant:visual": 63
+  },
+  "examples": [
+    {
+      "arm": "telemetry",
+      "case_id": "test-000-2",
+      "error_type": "missed_significant",
+      "label": {
+        "case_id": "test-000-2",
+        "component_id": "test-component-000-1",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              5,
+              9,
+              19,
+              10
+            ],
+            "defect_id": "test-000-2-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "significant",
+            "size_m": 0.007,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": true,
+        "stratum": "visible"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "telemetry",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.9314777739,
+          "regions": [
+            {
+              "box_px": [
+                5,
+                9,
+                19,
+                10
+              ],
+              "score": 0.7791666667
+            }
+          ],
+          "telemetry": 0.6897106743,
+          "visual": 0.7791666667
+        },
+        "flagged": false,
+        "missing": [
+          "stale_telemetry"
+        ],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.9444444444444444,
+        "regions": [],
+        "review_required": true,
+        "route": "review"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "multimodal",
+      "case_id": "test-000-2",
+      "error_type": "missed_significant",
+      "label": {
+        "case_id": "test-000-2",
+        "component_id": "test-component-000-1",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              5,
+              9,
+              19,
+              10
+            ],
+            "defect_id": "test-000-2-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "significant",
+            "size_m": 0.007,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": true,
+        "stratum": "visible"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "multimodal",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.9314777739,
+          "regions": [
+            {
+              "box_px": [
+                5,
+                9,
+                19,
+                10
+              ],
+              "score": 0.7791666667
+            }
+          ],
+          "telemetry": 0.6897106743,
+          "visual": 0.7791666667
+        },
+        "flagged": false,
+        "missing": [
+          "stale_telemetry"
+        ],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.7096774193548387,
+        "regions": [
+          {
+            "box_px": [
+              5,
+              9,
+              19,
+              10
+            ],
+            "score": 0.7791666667
+          }
+        ],
+        "review_required": true,
+        "route": "review"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "uncertainty",
+      "case_id": "test-000-2",
+      "error_type": "missed_significant",
+      "label": {
+        "case_id": "test-000-2",
+        "component_id": "test-component-000-1",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              5,
+              9,
+              19,
+              10
+            ],
+            "defect_id": "test-000-2-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "significant",
+            "size_m": 0.007,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": true,
+        "stratum": "visible"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "uncertainty",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.9314777739,
+          "regions": [
+            {
+              "box_px": [
+                5,
+                9,
+                19,
+                10
+              ],
+              "score": 0.7791666667
+            }
+          ],
+          "telemetry": 0.6897106743,
+          "visual": 0.7791666667
+        },
+        "flagged": false,
+        "missing": [
+          "stale_telemetry"
+        ],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.7096774193548387,
+        "regions": [
+          {
+            "box_px": [
+              5,
+              9,
+              19,
+              10
+            ],
+            "score": 0.7791666667
+          }
+        ],
+        "review_required": true,
+        "route": "review"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "checklist",
+      "case_id": "test-000-3",
+      "error_type": "missed_significant",
+      "label": {
+        "case_id": "test-000-3",
+        "component_id": "test-component-000-1",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              5,
+              7,
+              19,
+              8
+            ],
+            "defect_id": "test-000-3-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "significant",
+            "size_m": 0.007,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": true,
+        "stratum": "faint"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "checklist",
+        "calibration_applicable": true,
+        "confidence_semantics": "uncalibrated checklist",
+        "features": {
+          "multimodal": 0.4085344414,
+          "regions": [],
+          "telemetry": 0.4085344414,
+          "visual": 0.0
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": null,
+        "regions": [],
+        "review_required": true,
+        "route": "review"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "visual",
+      "case_id": "test-000-3",
+      "error_type": "missed_significant",
+      "label": {
+        "case_id": "test-000-3",
+        "component_id": "test-component-000-1",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              5,
+              7,
+              19,
+              8
+            ],
+            "defect_id": "test-000-3-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "significant",
+            "size_m": 0.007,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": true,
+        "stratum": "faint"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "visual",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.4085344414,
+          "regions": [],
+          "telemetry": 0.4085344414,
+          "visual": 0.0
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.3902439024390244,
+        "regions": [],
+        "review_required": false,
+        "route": "no_anomaly_found"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "telemetry",
+      "case_id": "test-000-3",
+      "error_type": "missed_significant",
+      "label": {
+        "case_id": "test-000-3",
+        "component_id": "test-component-000-1",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              5,
+              7,
+              19,
+              8
+            ],
+            "defect_id": "test-000-3-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "significant",
+            "size_m": 0.007,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": true,
+        "stratum": "faint"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "telemetry",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.4085344414,
+          "regions": [],
+          "telemetry": 0.4085344414,
+          "visual": 0.0
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.75,
+        "regions": [],
+        "review_required": false,
+        "route": "no_anomaly_found"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "multimodal",
+      "case_id": "test-000-3",
+      "error_type": "missed_significant",
+      "label": {
+        "case_id": "test-000-3",
+        "component_id": "test-component-000-1",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              5,
+              7,
+              19,
+              8
+            ],
+            "defect_id": "test-000-3-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "significant",
+            "size_m": 0.007,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": true,
+        "stratum": "faint"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "multimodal",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.4085344414,
+          "regions": [],
+          "telemetry": 0.4085344414,
+          "visual": 0.0
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.3,
+        "regions": [],
+        "review_required": false,
+        "route": "no_anomaly_found"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "uncertainty",
+      "case_id": "test-000-3",
+      "error_type": "missed_significant",
+      "label": {
+        "case_id": "test-000-3",
+        "component_id": "test-component-000-1",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              5,
+              7,
+              19,
+              8
+            ],
+            "defect_id": "test-000-3-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "significant",
+            "size_m": 0.007,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": true,
+        "stratum": "faint"
+      },
+      "prediction": {
+        "abstained": true,
+        "arm": "uncertainty",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.4085344414,
+          "regions": [],
+          "telemetry": 0.4085344414,
+          "visual": 0.0
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.3,
+        "regions": [],
+        "review_required": true,
+        "route": "review"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "visual",
+      "case_id": "test-000-6",
+      "error_type": "missed_significant",
+      "label": {
+        "case_id": "test-000-6",
+        "component_id": "test-component-000-3",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              10,
+              6,
+              25,
+              7
+            ],
+            "defect_id": "test-000-6-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "significant",
+            "size_m": 0.0075,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": true,
+        "stratum": "occluded"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "visual",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.8929452129,
+          "regions": [],
+          "telemetry": 0.8929452129,
+          "visual": 0.0
+        },
+        "flagged": false,
+        "missing": [
+          "coverage",
+          "image_quality"
+        ],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.3902439024390244,
+        "regions": [],
+        "review_required": true,
+        "route": "review"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "checklist",
+      "case_id": "test-000-7",
+      "error_type": "false_component_call",
+      "label": {
+        "case_id": "test-000-7",
+        "component_id": "test-component-000-3",
+        "defects": [],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "negative"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "checklist",
+        "calibration_applicable": true,
+        "confidence_semantics": "uncalibrated checklist",
+        "features": {
+          "multimodal": 1.0,
+          "regions": [
+            {
+              "box_px": [
+                5,
+                24,
+                21,
+                25
+              ],
+              "score": 0.7333333333
+            }
+          ],
+          "telemetry": 1.0,
+          "visual": 0.7333333333
+        },
+        "flagged": true,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": null,
+        "regions": [
+          {
+            "box_px": [
+              5,
+              24,
+              21,
+              25
+            ],
+            "score": 0.7333333333
+          }
+        ],
+        "review_required": true,
+        "route": "investigate"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "visual",
+      "case_id": "test-000-7",
+      "error_type": "false_component_call",
+      "label": {
+        "case_id": "test-000-7",
+        "component_id": "test-component-000-3",
+        "defects": [],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "negative"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "visual",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 1.0,
+          "regions": [
+            {
+              "box_px": [
+                5,
+                24,
+                21,
+                25
+              ],
+              "score": 0.7333333333
+            }
+          ],
+          "telemetry": 1.0,
+          "visual": 0.7333333333
+        },
+        "flagged": true,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.8333333333333334,
+        "regions": [
+          {
+            "box_px": [
+              5,
+              24,
+              21,
+              25
+            ],
+            "score": 0.7333333333
+          }
+        ],
+        "review_required": true,
+        "route": "investigate"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "telemetry",
+      "case_id": "test-000-7",
+      "error_type": "false_component_call",
+      "label": {
+        "case_id": "test-000-7",
+        "component_id": "test-component-000-3",
+        "defects": [],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "negative"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "telemetry",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 1.0,
+          "regions": [
+            {
+              "box_px": [
+                5,
+                24,
+                21,
+                25
+              ],
+              "score": 0.7333333333
+            }
+          ],
+          "telemetry": 1.0,
+          "visual": 0.7333333333
+        },
+        "flagged": true,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.5714285714285714,
+        "regions": [],
+        "review_required": true,
+        "route": "investigate"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "checklist",
+      "case_id": "test-001-0",
+      "error_type": "domain_shift",
+      "label": {
+        "case_id": "test-001-0",
+        "component_id": "test-component-001-0",
+        "defects": [],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "negative"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "checklist",
+        "calibration_applicable": false,
+        "confidence_semantics": "uncalibrated checklist",
+        "features": {
+          "multimodal": 0.0,
+          "regions": [],
+          "telemetry": 0.0,
+          "visual": 0.0
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": true,
+        "probability": null,
+        "regions": [],
+        "review_required": true,
+        "route": "review"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "visual",
+      "case_id": "test-001-0",
+      "error_type": "domain_shift",
+      "label": {
+        "case_id": "test-001-0",
+        "component_id": "test-component-001-0",
+        "defects": [],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "negative"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "visual",
+        "calibration_applicable": false,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.0,
+          "regions": [],
+          "telemetry": 0.0,
+          "visual": 0.0
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": true,
+        "probability": 0.3902439024390244,
+        "regions": [],
+        "review_required": false,
+        "route": "no_anomaly_found"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "telemetry",
+      "case_id": "test-001-0",
+      "error_type": "domain_shift",
+      "label": {
+        "case_id": "test-001-0",
+        "component_id": "test-component-001-0",
+        "defects": [],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "negative"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "telemetry",
+        "calibration_applicable": false,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.0,
+          "regions": [],
+          "telemetry": 0.0,
+          "visual": 0.0
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": true,
+        "probability": 0.06666666666666667,
+        "regions": [],
+        "review_required": false,
+        "route": "no_anomaly_found"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "multimodal",
+      "case_id": "test-001-0",
+      "error_type": "domain_shift",
+      "label": {
+        "case_id": "test-001-0",
+        "component_id": "test-component-001-0",
+        "defects": [],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "negative"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "multimodal",
+        "calibration_applicable": false,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.0,
+          "regions": [],
+          "telemetry": 0.0,
+          "visual": 0.0
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": true,
+        "probability": 0.14285714285714285,
+        "regions": [],
+        "review_required": false,
+        "route": "no_anomaly_found"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "uncertainty",
+      "case_id": "test-001-0",
+      "error_type": "domain_shift",
+      "label": {
+        "case_id": "test-001-0",
+        "component_id": "test-component-001-0",
+        "defects": [],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "negative"
+      },
+      "prediction": {
+        "abstained": true,
+        "arm": "uncertainty",
+        "calibration_applicable": false,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.0,
+          "regions": [],
+          "telemetry": 0.0,
+          "visual": 0.0
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": true,
+        "probability": 0.14285714285714285,
+        "regions": [],
+        "review_required": true,
+        "route": "review"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "checklist",
+      "case_id": "test-001-1",
+      "error_type": "domain_shift",
+      "label": {
+        "case_id": "test-001-1",
+        "component_id": "test-component-001-0",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              2,
+              7,
+              6,
+              8
+            ],
+            "defect_id": "test-001-1-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "minor",
+            "size_m": 0.002,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "minor"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "checklist",
+        "calibration_applicable": false,
+        "confidence_semantics": "uncalibrated checklist",
+        "features": {
+          "multimodal": 0.4659704783,
+          "regions": [
+            {
+              "box_px": [
+                2,
+                7,
+                6,
+                8
+              ],
+              "score": 0.1555555556
+            }
+          ],
+          "telemetry": 0.367596619,
+          "visual": 0.1555555556
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": true,
+        "probability": null,
+        "regions": [],
+        "review_required": true,
+        "route": "review"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "visual",
+      "case_id": "test-001-1",
+      "error_type": "domain_shift",
+      "label": {
+        "case_id": "test-001-1",
+        "component_id": "test-component-001-0",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              2,
+              7,
+              6,
+              8
+            ],
+            "defect_id": "test-001-1-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "minor",
+            "size_m": 0.002,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "minor"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "visual",
+        "calibration_applicable": false,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.4659704783,
+          "regions": [
+            {
+              "box_px": [
+                2,
+                7,
+                6,
+                8
+              ],
+              "score": 0.1555555556
+            }
+          ],
+          "telemetry": 0.367596619,
+          "visual": 0.1555555556
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": true,
+        "probability": 0.3902439024390244,
+        "regions": [],
+        "review_required": false,
+        "route": "no_anomaly_found"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "telemetry",
+      "case_id": "test-001-1",
+      "error_type": "domain_shift",
+      "label": {
+        "case_id": "test-001-1",
+        "component_id": "test-component-001-0",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              2,
+              7,
+              6,
+              8
+            ],
+            "defect_id": "test-001-1-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "minor",
+            "size_m": 0.002,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "minor"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "telemetry",
+        "calibration_applicable": false,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.4659704783,
+          "regions": [
+            {
+              "box_px": [
+                2,
+                7,
+                6,
+                8
+              ],
+              "score": 0.1555555556
+            }
+          ],
+          "telemetry": 0.367596619,
+          "visual": 0.1555555556
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": true,
+        "probability": 0.08333333333333333,
+        "regions": [],
+        "review_required": false,
+        "route": "no_anomaly_found"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "multimodal",
+      "case_id": "test-001-1",
+      "error_type": "domain_shift",
+      "label": {
+        "case_id": "test-001-1",
+        "component_id": "test-component-001-0",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              2,
+              7,
+              6,
+              8
+            ],
+            "defect_id": "test-001-1-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "minor",
+            "size_m": 0.002,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "minor"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "multimodal",
+        "calibration_applicable": false,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.4659704783,
+          "regions": [
+            {
+              "box_px": [
+                2,
+                7,
+                6,
+                8
+              ],
+              "score": 0.1555555556
+            }
+          ],
+          "telemetry": 0.367596619,
+          "visual": 0.1555555556
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": true,
+        "probability": 0.3,
+        "regions": [],
+        "review_required": false,
+        "route": "no_anomaly_found"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "uncertainty",
+      "case_id": "test-001-1",
+      "error_type": "domain_shift",
+      "label": {
+        "case_id": "test-001-1",
+        "component_id": "test-component-001-0",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              2,
+              7,
+              6,
+              8
+            ],
+            "defect_id": "test-001-1-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "minor",
+            "size_m": 0.002,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "minor"
+      },
+      "prediction": {
+        "abstained": true,
+        "arm": "uncertainty",
+        "calibration_applicable": false,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.4659704783,
+          "regions": [
+            {
+              "box_px": [
+                2,
+                7,
+                6,
+                8
+              ],
+              "score": 0.1555555556
+            }
+          ],
+          "telemetry": 0.367596619,
+          "visual": 0.1555555556
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": true,
+        "probability": 0.3,
+        "regions": [],
+        "review_required": true,
+        "route": "review"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "checklist",
+      "case_id": "test-001-7",
+      "error_type": "false_component_call",
+      "label": {
+        "case_id": "test-001-7",
+        "component_id": "test-component-001-3",
+        "defects": [],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "negative"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "checklist",
+        "calibration_applicable": false,
+        "confidence_semantics": "uncalibrated checklist",
+        "features": {
+          "multimodal": 0.874878793,
+          "regions": [],
+          "telemetry": 0.874878793,
+          "visual": 0.0
+        },
+        "flagged": true,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": true,
+        "probability": null,
+        "regions": [],
+        "review_required": true,
+        "route": "investigate"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "visual",
+      "case_id": "test-002-7",
+      "error_type": "false_component_call",
+      "label": {
+        "case_id": "test-002-7",
+        "component_id": "test-component-002-3",
+        "defects": [],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "negative"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "visual",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 1.0,
+          "regions": [
+            {
+              "box_px": [
+                5,
+                24,
+                21,
+                25
+              ],
+              "score": 0.7444444444
+            }
+          ],
+          "telemetry": 1.0,
+          "visual": 0.7444444444
+        },
+        "flagged": true,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.8333333333333334,
+        "regions": [
+          {
+            "box_px": [
+              5,
+              24,
+              21,
+              25
+            ],
+            "score": 0.7444444444
+          }
+        ],
+        "review_required": true,
+        "route": "investigate"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "telemetry",
+      "case_id": "test-002-7",
+      "error_type": "false_component_call",
+      "label": {
+        "case_id": "test-002-7",
+        "component_id": "test-component-002-3",
+        "defects": [],
+        "evidence_class": "synthetic_fixture",
+        "significant": false,
+        "stratum": "negative"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "telemetry",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 1.0,
+          "regions": [
+            {
+              "box_px": [
+                5,
+                24,
+                21,
+                25
+              ],
+              "score": 0.7444444444
+            }
+          ],
+          "telemetry": 1.0,
+          "visual": 0.7444444444
+        },
+        "flagged": true,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.5714285714285714,
+        "regions": [],
+        "review_required": true,
+        "route": "investigate"
+      },
+      "synthetic_only": true
+    },
+    {
+      "arm": "checklist",
+      "case_id": "test-005-4",
+      "error_type": "missed_significant",
+      "label": {
+        "case_id": "test-005-4",
+        "component_id": "test-component-005-2",
+        "defects": [
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              10,
+              9,
+              18,
+              10
+            ],
+            "defect_id": "test-005-4-d0",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "significant",
+            "size_m": 0.004,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          },
+          {
+            "assessor_ref": "authored-fixture-generator-v1",
+            "box_px": [
+              11,
+              24,
+              24,
+              25
+            ],
+            "defect_id": "test-005-4-d1",
+            "disagreement": "none_synthetic",
+            "ground_truth_method": "generator geometry, not NDE",
+            "severity": "significant",
+            "size_m": 0.006500000000000001,
+            "type": "synthetic_visible_linear_indication",
+            "uncertainty_m": 0.0
+          }
+        ],
+        "evidence_class": "synthetic_fixture",
+        "significant": true,
+        "stratum": "visible"
+      },
+      "prediction": {
+        "abstained": false,
+        "arm": "checklist",
+        "calibration_applicable": false,
+        "confidence_semantics": "uncalibrated checklist",
+        "features": {
+          "multimodal": 0.6271849764,
+          "regions": [
+            {
+              "box_px": [
+                11,
+                24,
+                24,
+                25
+              ],
+              "score": 0.3472222222
+            },
+            {
+              "box_px": [
+                10,
+                9,
+                18,
+                10
+              ],
+              "score": 0.3013888889
+            }
+          ],
+          "telemetry": 0.4288791129,
+          "visual": 0.3472222222
+        },
+        "flagged": false,
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": true,
+        "probability": null,
+        "regions": [],
+        "review_required": true,
+        "route": "review"
+      },
+      "synthetic_only": true
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "asset_id": "test-uas-000",
+  "case_id": "test-000-6",
+  "component_id": "test-component-000-3",
+  "configuration": "cover-v1",
+  "events": [
+    {
+      "body": {
+        "evidence_sha256": "d8a39dd5586c8059dd3eefa8e2cd0be6940518af87a6aea9a115e95c388f2d6d"
+      },
+      "kind": "ingested",
+      "previous_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sequence": 0,
+      "sha256": "5c6ccc96987f5de1173c25c6142fcd1adda9e64cac139d7727197be59844071c"
+    },
+    {
+      "body": {
+        "model_version": "ae07-transparent-v1",
+        "prediction_sha256": "81115c6f4f6deddf6ebc5ebd98f8c53c4582d1a905253b8e231607bc318a8282"
+      },
+      "kind": "triaged",
+      "previous_sha256": "5c6ccc96987f5de1173c25c6142fcd1adda9e64cac139d7727197be59844071c",
+      "sequence": 1,
+      "sha256": "71fa922e002405e2ee2e321296419a0cffa6dc75590460044e9a860b67eb77fe"
+    },
+    {
+      "body": {
+        "packet_sha256": "843103ab1fec95646cfe4929677652f62c647663364972360620879331d79058"
+      },
+      "kind": "packet_created",
+      "previous_sha256": "71fa922e002405e2ee2e321296419a0cffa6dc75590460044e9a860b67eb77fe",
+      "sequence": 2,
+      "sha256": "61f7eb44af62aedddd52a3861e1ec7cd8efbf28e7a99e08794293514634a978d"
+    }
+  ],
+  "evidence_complete": false,
+  "evidence_sha256": "d8a39dd5586c8059dd3eefa8e2cd0be6940518af87a6aea9a115e95c388f2d6d",
+  "findings": [],
+  "inspection_time": "2026-04-11T06:00:00+00:00",
+  "limitations": [
+    "Synthetic calibration; no probability-of-detection or airworthiness claim",
+    "Evidence completeness is distinct from detection and maintenance authorization",
+    "Telemetry flags are component-level signals without defect localization"
+  ],
+  "maintenance_release": "not_authorized",
+  "missing_required_evidence": [
+    "coverage",
+    "image_quality"
+  ],
+  "observations": {
+    "available_history": [],
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "test-component-000-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/test-000-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "454e217b232e465bbddc8b48644f06bf5b3536849bc6a2e89eb3996575c80e78",
+      "timestamp": "2026-04-11T06:00:00+00:00"
+    },
+    "telemetry": {
+      "path": "data/telemetry/test-000-6.json",
+      "sha256": "a26d2056863989e415f818f96efb2d20b75c98a545f44883954006b014acff54"
+    }
+  },
+  "procedure_ref": "urn:ae07:research-checklist:v1",
+  "reviewer_disposition": "pending",
+  "reviewer_ref": null,
+  "schema_version": "ae07-packet-v1",
+  "summary": "No anomaly detected by this comparator. Evidence incomplete; required review.",
+  "triage": {
+    "abstained": false,
+    "arm": "uncertainty",
+    "calibration_applicable": true,
+    "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+    "features": {
+      "multimodal": 0.8929452129,
+      "regions": [],
+      "telemetry": 0.8929452129,
+      "visual": 0.0
+    },
+    "flagged": false,
+    "missing": [
+      "coverage",
+      "image_quality"
+    ],
+    "model_version": "ae07-transparent-v1",
+    "out_of_domain": false,
+    "probability": 0.7096774193548387,
+    "regions": [],
+    "review_required": true,
+    "route": "review"
+  },
+  "whole_component_clearance": "not_assessed"
+}

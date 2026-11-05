@@ -13,12 +13,11 @@ from common import ROOT, write
 
 def verify():
     commands = [["-m", "unittest", "discover", "-s", "tests/unit"],
-                ["scripts/study.py", "replay", "pilot"], ["scripts/study.py", "replay", "main"],
-                ["scripts/analyze.py", "pilot", "--check"], ["scripts/analyze.py", "main", "--check"],
-                ["scripts/analyze.py", "plan", "--check"], ["scripts/deliver.py", "--check"],
+                ["scripts/replay_original.py"], ["scripts/study.py", "replay", "main-v2"],
+                ["scripts/analyze.py", "main-v2", "--check"], ["scripts/deliver.py", "--check"],
                 ["scripts/export.py", "--check"], ["scripts/verify.py"],
                 ["scripts/splits.py", "pilot", "threshold", "calibration", "test"],
-                ["-m", "reflight_inspection", "--root", ".", "--case", "examples/case.json", "--model", "results/main/model.json", "--output", "cli-packet.json"]]
+                ["-m", "reflight_inspection", "--root", ".", "--case", "examples/case-v2.json", "--model", "results/main-v2/model.json", "--output", "cli-packet.json"]]
     with tempfile.TemporaryDirectory(prefix="ae07-source-") as temp:
         checkout = Path(temp) / "source"; checkout.mkdir()
         for folder in ("src", "scripts", "tests", "experiments", "data", "results", "reports", "examples", "model_cards", "data_cards"):
@@ -37,7 +36,7 @@ def verify():
             receipt = {"command": [Path(sys.executable).name, *command], "exit_code": output.returncode, "stdout": output.stdout, "stderr": output.stderr}
             receipts.append(receipt)
             if output.returncode: raise ValueError(receipt)
-        if (checkout / "cli-packet.json").read_bytes() != (checkout / "examples/packet.json").read_bytes(): raise ValueError("CLI packet differs")
+        if (checkout / "cli-packet.json").read_bytes() != (checkout / "examples/packet-v2.json").read_bytes(): raise ValueError("CLI packet differs")
     return {"verified_at": datetime.now(timezone.utc).isoformat(), "gitless": True, "network_denial_probe": "PASS", "commands": receipts,
             "fresh_installation": False, "external_schema_validator_in_export": False, "temporary_resources_removed": True}
 

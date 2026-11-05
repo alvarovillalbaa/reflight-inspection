@@ -125,7 +125,7 @@ def contrast(rows, a, b, metric, level=0.95, domain=None):
 def analyze(stage):
     check_freeze(stage)
     rows = records(stage)
-    output = {"study": f"ae07-{stage}-v1", "evidence_class": "synthetic_fixture", "arms": {}, "strata": [], "calibration_bins": []}
+    output = {"study": read(f"experiments/{stage}-protocol.json")["protocol_id"], "evidence_class": "synthetic_fixture", "arms": {}, "strata": [], "calibration_bins": []}
     for arm in ARMS:
         selected = [r for r in rows if r["arm"] == arm]
         output["arms"][arm] = {metric: estimate(selected, *keys) for metric, keys in METRICS.items()}
@@ -142,7 +142,7 @@ def analyze(stage):
                                                 "observed_frequency": mean(r["sig"] for r in members) if members else None,
                                                 "out_of_domain_count": sum(not r["calibration_applicable"] for r in members)})
     h1 = [contrast(rows, "multimodal", baseline, "component_sensitivity", level=0.975) for baseline in ("visual", "telemetry")]
-    h2 = contrast(rows, "uncertainty", "multimodal", "unrouted_missed_significant_fraction", domain="shifted" if stage == "main" else None)
+    h2 = contrast(rows, "uncertainty", "multimodal", "unrouted_missed_significant_fraction", domain="shifted" if stage.startswith("main") else None)
     workload = contrast(rows, "uncertainty", "checklist", "review_fraction_estimate")
     output["hypotheses"] = {"H1": {"contrasts": h1, "fixed_false_call_budget_met_on_test": all(output["arms"][a]["false_call_fraction"]["value"] <= 0.1 for a in ("visual", "telemetry", "multimodal")),
                                       "useful_superiority": all(c["interval"][0] >= 0.05 for c in h1)},
@@ -178,7 +178,7 @@ def planning():
 
 
 if __name__ == "__main__":
-    p = argparse.ArgumentParser(); p.add_argument("stage", choices=("pilot", "main", "plan")); p.add_argument("--check", action="store_true"); a = p.parse_args()
+    p = argparse.ArgumentParser(); p.add_argument("stage", choices=("main-v2",)); p.add_argument("--check", action="store_true"); a = p.parse_args()
     if a.stage == "plan": checked("experiments/sample-size.json", planning(), a.check)
     else:
         obj = analyze(a.stage); checked(f"reports/{a.stage}/analysis.json", obj, a.check)

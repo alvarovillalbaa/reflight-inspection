@@ -144,6 +144,16 @@ class EvidenceTests(unittest.TestCase):
         self.case["private_ground_truth"] = {"significant": True, "size_m": 100}
         self.assertEqual(before, predict(self.evidence(), self.model, "multimodal"))
 
+    def test_unflagged_region_cannot_be_emitted_as_finding(self):
+        raw = b"P2 8 8 255 " + b"20 " * 8 + b"180 " * 56
+        (self.root / "image.pgm").write_bytes(raw)
+        self.case["image"]["sha256"] = digest(raw)
+        self.model["thresholds"]["multimodal"] = 1.0000001
+        result = predict(self.evidence(), self.model, "multimodal")
+        self.assertFalse(result["flagged"])
+        self.assertGreater(len(result["features"]["regions"]), 0)
+        self.assertEqual(result["regions"], [])
+
     def test_threshold_respects_false_call_budget(self):
         rows = [{"features": {"visual": score}, "significant": positive} for score, positive in ((0.1, False), (0.8, False), (0.7, True), (0.9, True))]
         self.assertGreater(fit_threshold(rows, "visual", 0), 0.8)
