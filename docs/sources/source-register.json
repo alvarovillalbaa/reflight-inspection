@@ -1,0 +1,49 @@
+{
+  "archive": "eng-research-specs-2026-10-28.zip",
+  "files": [
+    {
+      "archive_path": "00-portfolio-architecture.md",
+      "local_path": "docs/sources/00-portfolio-architecture.md",
+      "sha256": "3c79b0a4d580bace246c7db63966c065fb0a7d6c00088673fd5c8b7f83bfe9d8"
+    },
+    {
+      "archive_path": "01-research-method.md",
+      "local_path": "docs/sources/01-research-method.md",
+      "sha256": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e"
+    },
+    {
+      "archive_path": "02-interface-contracts.md",
+      "local_path": "docs/sources/02-interface-contracts.md",
+      "sha256": "0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499"
+    },
+    {
+      "archive_path": "03-execution-plan.md",
+      "local_path": "docs/sources/03-execution-plan.md",
+      "sha256": "53847ec5dfab0ce285f18b45ec6d4ddf0dfa150ff4a448a9abf910d7a1d08945"
+    },
+    {
+      "archive_path": "04-decisions-and-assumptions.md",
+      "local_path": "docs/sources/04-decisions-and-assumptions.md",
+      "sha256": "c5c77633caeb37dd08b634dbc6995ed200e6d2405234691d02e07e5b97c2ec55"
+    },
+    {
+      "archive_path": "specs/aerospace/AE-07-reflight-inspection.md",
+      "local_path": "docs/sources/AE-07-reflight-inspection.md",
+      "sha256": "2b58b634a89d067244d6ac18815d4fe994fb02e7b72c7237a071394c3498b46c"
+    }
+  ],
+  "external_metadata_inspected": [
+    {
+      "url": "https://ntrs.nasa.gov/citations/20220013822",
+      "scope": "catalog abstract and rights, not full PDF"
+    },
+    {
+      "url": "https://www.mvtec.com/company/research/datasets/mvtec-ad",
+      "scope": "publisher dataset/license metadata, no images"
+    },
+    {
+      "url": "https://github.com/amazon-science/spot-diff",
+      "scope": "publisher README dataset/license metadata, no images"
+    }
+  ]
+}

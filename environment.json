@@ -1,0 +1,8 @@
+{
+  "runtime": "CPython >=3.11,<3.15",
+  "runtime_dependencies": [],
+  "validation_dependency": "FND-01 research-contracts 0.1.0, existing environment read-only",
+  "installation_performed": false,
+  "external_calls": 0,
+  "purchased_spend_EUR": 0
+}

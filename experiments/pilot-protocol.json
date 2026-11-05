@@ -1,0 +1,19 @@
+{
+  "protocol_id": "ae07-pilot-v1",
+  "evidence_class": "synthetic_fixture",
+  "splits": ["pilot", "pilot", "pilot"],
+  "known_domains": ["camera-A/diffuse"],
+  "false_call_limit": 0.1,
+  "calibration_review_cap": 0.5,
+  "review_width_candidates": [0, 0.1, 0.2, 0.3, 0.4],
+  "independent_unit": "synthetic acquisition campaign; repeated specimens nested within campaign",
+  "stage": "exploratory; threshold and calibration reuse is allowed only in pilot",
+  "target_sensitivity": 0.95,
+  "planned_main_precision": 0.1,
+  "maximum_main_campaigns": 64,
+  "minimum_main_campaigns": 32,
+  "power_assumptions": "normal planning approximation using pilot campaign SD; limited selected synthetic mixture, not rare physical failures",
+  "failure_policy": "retain all scheduled rows, failures and missing evidence; no retries or exclusions",
+  "stopping": "six pilot campaigns, eight cases each; no outcome-dependent early stopping",
+  "budget": {"max_provider_calls": 0, "max_spend_EUR": 0, "max_cpu_s": 120}
+}

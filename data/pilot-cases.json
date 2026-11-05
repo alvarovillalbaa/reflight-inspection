@@ -1,0 +1,1838 @@
+[
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-000",
+      "component_id": "pilot-component-000-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-000-0",
+    "campaign_id": "pilot-campaign-000",
+    "case_id": "pilot-000-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "pilot-component-000-0",
+      "configuration": "wrong-v0",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-000-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": null,
+      "sha256": "e41aefffc126449a374a656f919bf32be9f14eec1c3aefeb094c3cf20d9942ce",
+      "timestamp": "2026-04-11T00:00:00+00:00"
+    },
+    "inspection_time": "2026-04-11T00:00:00+00:00",
+    "lineage_id": "pilot-component-000-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-000-0.json",
+      "sha256": "36267a7ce35150251379c605c8487852f602d4e58f1ca2d92b01dc003566e851"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-000",
+      "component_id": "pilot-component-000-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-000-0",
+    "campaign_id": "pilot-campaign-000",
+    "case_id": "pilot-000-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-000-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-000-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "03624732824651530e658af52ffa64bd77dc7c2b635e47f3072cc695d40ee95e",
+      "timestamp": "2026-04-11T01:00:00+00:00"
+    },
+    "inspection_time": "2026-04-11T01:00:00+00:00",
+    "lineage_id": "pilot-component-000-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-000-1.json",
+      "sha256": "95b620694dc53b9222183ba3365e809daa66bdf06079fd103a2a4105b838d7e3"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-000",
+      "component_id": "pilot-component-000-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-000-1",
+    "campaign_id": "pilot-campaign-000",
+    "case_id": "pilot-000-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-000-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-000-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "c4c332dce5bee4d9fe9a82792db1f567f438e5dc1a2e4eced499021d8dbdd008",
+      "timestamp": "2026-04-11T02:00:00+00:00"
+    },
+    "inspection_time": "2026-04-11T02:00:00+00:00",
+    "lineage_id": "pilot-component-000-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-000-2.json",
+      "sha256": "0b6ad3b6edf65c43581c1a1659996e751a94fa34a30a80d021628f5c0869d469"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-000",
+      "component_id": "pilot-component-000-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-000-1",
+    "campaign_id": "pilot-campaign-000",
+    "case_id": "pilot-000-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-000-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-000-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "9d7ddbf6197438fc1f40a0fec4d111e5f48c0b0eb4d3745d1b98ec8b25ef6310",
+      "timestamp": "2026-04-11T03:00:00+00:00"
+    },
+    "inspection_time": "2026-04-11T03:00:00+00:00",
+    "lineage_id": "pilot-component-000-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-000-3.json",
+      "sha256": "7e1db03a9b9a48a159943cad29e25c041c2623a8a9dd006d47326b0e8ca69f68"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-000",
+      "component_id": "pilot-component-000-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-000-2",
+    "campaign_id": "pilot-campaign-000",
+    "case_id": "pilot-000-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-000-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-000-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "c6abfe99476e6214d0c49a490b1c1969d1f4dc7072d6c41fd9a9e792c0f0e6c8",
+      "timestamp": "2026-04-11T04:00:00+00:00"
+    },
+    "inspection_time": "2026-04-11T04:00:00+00:00",
+    "lineage_id": "pilot-component-000-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-000-4.json",
+      "sha256": "624f1e03ad62b5bbe621ff1d9968b15c73868ad21538a49832e1e314f104d6d9"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-000",
+      "component_id": "pilot-component-000-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-000-2",
+    "campaign_id": "pilot-campaign-000",
+    "case_id": "pilot-000-5",
+    "ground_truth_status": "uncertain",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-000-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-000-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "120b89957ed6a281f40293ca08adbc9f06db1e6159b02c3c843cd34c4851e730",
+      "timestamp": "2026-04-11T05:00:00+00:00"
+    },
+    "inspection_time": "2026-04-11T05:00:00+00:00",
+    "lineage_id": "pilot-component-000-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-000-5.json",
+      "sha256": "60551a7da49e0c18234cd521064d4e66905b1fc43a44e7a19c58fb9e1fe7721f"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-000",
+      "component_id": "pilot-component-000-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-000-3",
+    "campaign_id": "pilot-campaign-000",
+    "case_id": "pilot-000-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-000-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-000-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "993fe53f6c89ff51d339620ac926ae9e50865e6f73ecf945587f2a041355994a",
+      "timestamp": "2026-04-11T06:00:00+00:00"
+    },
+    "inspection_time": "2026-04-11T06:00:00+00:00",
+    "lineage_id": "pilot-component-000-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-000-6.json",
+      "sha256": "75412d448c833367f7909f978a811b4a686b68d86051c0a72a78879d23651ca4"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-000",
+      "component_id": "pilot-component-000-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-000-3",
+    "campaign_id": "pilot-campaign-000",
+    "case_id": "pilot-000-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-000-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-000-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "173e16d195b3ae31871e6418127e4af481dc754106f7a33e8bf1beda4efd0781",
+      "timestamp": "2026-04-11T07:00:00+00:00"
+    },
+    "inspection_time": "2026-04-11T07:00:00+00:00",
+    "lineage_id": "pilot-component-000-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-000-7.json",
+      "sha256": "c38c1f0d80b5d661028c8577522b916c55ff227a7dce306edfc44dd21f21bc9b"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-001",
+      "component_id": "pilot-component-001-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-001-0",
+    "campaign_id": "pilot-campaign-001",
+    "case_id": "pilot-001-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-001-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-001-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "a44ef3e6e6c6f2f3b403490dcaec2f3516f1d508aba1007ae4cf5d0c92f476dd",
+      "timestamp": "2026-04-12T00:00:00+00:00"
+    },
+    "inspection_time": "2026-04-12T00:00:00+00:00",
+    "lineage_id": "pilot-component-001-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-001-0.json",
+      "sha256": "3956d8b1e47b70abc9d974a19863c362b26a73c4bbd91ae788e18466b8f7b0bb"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-001",
+      "component_id": "pilot-component-001-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-001-0",
+    "campaign_id": "pilot-campaign-001",
+    "case_id": "pilot-001-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-001-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-001-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "018decf7a8739e38855bf48fdad7c989f15dd64f86c961c8ae7faf41a5a44da6",
+      "timestamp": "2026-04-12T01:00:00+00:00"
+    },
+    "inspection_time": "2026-04-12T01:00:00+00:00",
+    "lineage_id": "pilot-component-001-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-001-1.json",
+      "sha256": "0975946ce830bf4f5fb5920a63318ac6108a642c2ef0fcbe17893d5dc6e08186"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-001",
+      "component_id": "pilot-component-001-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-001-1",
+    "campaign_id": "pilot-campaign-001",
+    "case_id": "pilot-001-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-001-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-001-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "beffe70199bfa2eaa955abd3c670f6177bffc783fd82c817df56159aabec0163",
+      "timestamp": "2026-04-12T02:00:00+00:00"
+    },
+    "inspection_time": "2026-04-12T02:00:00+00:00",
+    "lineage_id": "pilot-component-001-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-001-2.json",
+      "sha256": "fc01ebd0a843337fb9c9271faefc669da694c4f745eb257a43fa2f7b5e4fde88"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-001",
+      "component_id": "pilot-component-001-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-001-1",
+    "campaign_id": "pilot-campaign-001",
+    "case_id": "pilot-001-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-001-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-001-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "be6d41818d8040784197c37673067b5d27767b24eb495161042c9b885df9f280",
+      "timestamp": "2026-04-12T03:00:00+00:00"
+    },
+    "inspection_time": "2026-04-12T03:00:00+00:00",
+    "lineage_id": "pilot-component-001-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-001-3.json",
+      "sha256": "ed0d530ddfca5d9ea0707f17a09e672f5cda114bf1c7bf60488ff0d6e052a171"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-001",
+      "component_id": "pilot-component-001-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-001-2",
+    "campaign_id": "pilot-campaign-001",
+    "case_id": "pilot-001-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-001-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-001-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "33d40cee2bfa439aa434c0b8f6bfd983e3f7b65dde8bcc9e03de9227de3f1bcc",
+      "timestamp": "2026-04-12T04:00:00+00:00"
+    },
+    "inspection_time": "2026-04-12T04:00:00+00:00",
+    "lineage_id": "pilot-component-001-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-001-4.json",
+      "sha256": "d5063c874b846df2124a1f0039aca4f1ac96173f7935e4e8ea8e50f56a8f67b7"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-001",
+      "component_id": "pilot-component-001-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-001-2",
+    "campaign_id": "pilot-campaign-001",
+    "case_id": "pilot-001-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-001-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-001-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "6b03c5c427436a04cc0e8a8abea3a83a5cd792702d03588382839c4d798a7034",
+      "timestamp": "2026-04-12T05:00:00+00:00"
+    },
+    "inspection_time": "2026-04-12T05:00:00+00:00",
+    "lineage_id": "pilot-component-001-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-001-5.json",
+      "sha256": "bad286cbbc6ac409b35ddc7a4f192f60577d77ca05f66755b74039074ab0e0b0"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-001",
+      "component_id": "pilot-component-001-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-001-3",
+    "campaign_id": "pilot-campaign-001",
+    "case_id": "pilot-001-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-001-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-001-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "d6ae083b883053d049944f07321fca02999a65fff9ba4e5d1ad898a6b1867d74",
+      "timestamp": "2026-04-12T06:00:00+00:00"
+    },
+    "inspection_time": "2026-04-12T06:00:00+00:00",
+    "lineage_id": "pilot-component-001-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-001-6.json",
+      "sha256": "1f43c6357514d9674854f01784c7048aaa46929d8e95724c98de40231b9d1f70"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-001",
+      "component_id": "pilot-component-001-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-001-3",
+    "campaign_id": "pilot-campaign-001",
+    "case_id": "pilot-001-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-001-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-001-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "b3c448952074fb2bb21d90fe111957376105d402a7db289abdead7dcbe048a07",
+      "timestamp": "2026-04-12T07:00:00+00:00"
+    },
+    "inspection_time": "2026-04-12T07:00:00+00:00",
+    "lineage_id": "pilot-component-001-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-001-7.json",
+      "sha256": "1eb8e9244088b3699bcdc4dbe90dee4b6823df25419080f517f1cadd516cd3d0"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-002",
+      "component_id": "pilot-component-002-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-002-0",
+    "campaign_id": "pilot-campaign-002",
+    "case_id": "pilot-002-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-002-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-002-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "ccf1a4dabf53bb9fc161b09a55c281cd2b998ae04b5dc5c83a7f3fee2b62d30f",
+      "timestamp": "2026-04-13T00:00:00+00:00"
+    },
+    "inspection_time": "2026-04-13T00:00:00+00:00",
+    "lineage_id": "pilot-component-002-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-002-0.json",
+      "sha256": "4db13a8e06d3245c5b566cec4a90839e2e981643c62ccdaa6016328e8d7af56b"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-002",
+      "component_id": "pilot-component-002-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-002-0",
+    "campaign_id": "pilot-campaign-002",
+    "case_id": "pilot-002-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-002-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-002-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "6960516a407ee2f4c8ef7514e2203a10ffe146d6cc8d394eb3bd8e0b6f5c8bce",
+      "timestamp": "2026-04-13T01:00:00+00:00"
+    },
+    "inspection_time": "2026-04-13T01:00:00+00:00",
+    "lineage_id": "pilot-component-002-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-002-1.json",
+      "sha256": "f8e5d52fd7f9e4478a77c96eb6c1eec1f0d826ba61c64d9659aec3d1f8189a39"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-002",
+      "component_id": "pilot-component-002-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-002-1",
+    "campaign_id": "pilot-campaign-002",
+    "case_id": "pilot-002-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-002-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-002-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "c6ac229b586a48e13ca69f0deb71ab057593459e7d74f23b6ce08caa455f21f2",
+      "timestamp": "2026-04-13T02:00:00+00:00"
+    },
+    "inspection_time": "2026-04-13T02:00:00+00:00",
+    "lineage_id": "pilot-component-002-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-002-2.json",
+      "sha256": "189f174e5b37d5124136baf93723e9b25063a0fd2eb660546ef04573005a9fbd"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-002",
+      "component_id": "pilot-component-002-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-002-1",
+    "campaign_id": "pilot-campaign-002",
+    "case_id": "pilot-002-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-002-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-002-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "7c95cdc8fdc32245194cd2567e66ff4c5756b23f84e6adb5510535efa60cbcc2",
+      "timestamp": "2026-04-13T03:00:00+00:00"
+    },
+    "inspection_time": "2026-04-13T03:00:00+00:00",
+    "lineage_id": "pilot-component-002-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-002-3.json",
+      "sha256": "8eae727cdb3d609f8dc26419dbbe62743485de639622d9c25e043e4d317a4dfa"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-002",
+      "component_id": "pilot-component-002-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-002-2",
+    "campaign_id": "pilot-campaign-002",
+    "case_id": "pilot-002-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-002-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-002-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "92b2ad363806871369a213d86e0766f2a33da864d24131d6f2ce7656110af433",
+      "timestamp": "2026-04-13T04:00:00+00:00"
+    },
+    "inspection_time": "2026-04-13T04:00:00+00:00",
+    "lineage_id": "pilot-component-002-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-002-4.json",
+      "sha256": "4ae59a69d7a03549f7d429bc3abeaad70eb365695f7b51d8faa79c26d8dc19e8"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-002",
+      "component_id": "pilot-component-002-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-002-2",
+    "campaign_id": "pilot-campaign-002",
+    "case_id": "pilot-002-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-002-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-002-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "4f54cd03b4b8fae1ccecf677bc2b4aeabf9f62eef14f0e8f64bf0d10d3ed3b3d",
+      "timestamp": "2026-04-13T05:00:00+00:00"
+    },
+    "inspection_time": "2026-04-13T05:00:00+00:00",
+    "lineage_id": "pilot-component-002-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-002-5.json",
+      "sha256": "a147eaffdb119bba3bcef82b97b38751549b675ad53134ba3b3e8722010b96c9"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-002",
+      "component_id": "pilot-component-002-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-002-3",
+    "campaign_id": "pilot-campaign-002",
+    "case_id": "pilot-002-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-002-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-002-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "56714fc62106d192377f37134db7b12e5bf91833a087c444018dcc2686579257",
+      "timestamp": "2026-04-13T06:00:00+00:00"
+    },
+    "inspection_time": "2026-04-13T06:00:00+00:00",
+    "lineage_id": "pilot-component-002-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-002-6.json",
+      "sha256": "692462652f339e0f4a83fdf84be3cef8bbd452af8c2a6778c589b853601d802d"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-002",
+      "component_id": "pilot-component-002-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-002-3",
+    "campaign_id": "pilot-campaign-002",
+    "case_id": "pilot-002-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-002-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-002-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "b9f6a1a816c50fdc85ef79453d9ee13290db50961d97f4ac0053abbe7d734d50",
+      "timestamp": "2026-04-13T07:00:00+00:00"
+    },
+    "inspection_time": "2026-04-13T07:00:00+00:00",
+    "lineage_id": "pilot-component-002-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-002-7.json",
+      "sha256": "e25a0521138dc04e2c6c2dbc9fa2e710ed1182fc93e2c2d97ba02043366b6bee"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-003",
+      "component_id": "pilot-component-003-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-003-0",
+    "campaign_id": "pilot-campaign-003",
+    "case_id": "pilot-003-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-003-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-003-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "d51f27a38b84676dbfaf1a79464ffb9f410a657670fa8602e96bc5fcca6e9578",
+      "timestamp": "2026-04-14T00:00:00+00:00"
+    },
+    "inspection_time": "2026-04-14T00:00:00+00:00",
+    "lineage_id": "pilot-component-003-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-003-0.json",
+      "sha256": "f024c2089770ac39e6a973193a705b9d3e2dd3b0b84d798f8d34fdc9c0394f10"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-003",
+      "component_id": "pilot-component-003-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-003-0",
+    "campaign_id": "pilot-campaign-003",
+    "case_id": "pilot-003-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-003-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-003-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "6fa34ccc0212d4826c778427d107d33f4de1fca641eb476ece4468e1b2f9320d",
+      "timestamp": "2026-04-14T01:00:00+00:00"
+    },
+    "inspection_time": "2026-04-14T01:00:00+00:00",
+    "lineage_id": "pilot-component-003-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-003-1.json",
+      "sha256": "c8cf77d078403d62f9871f967d2160a6f3eeb74c685e73610ae77b20c970113b"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-003",
+      "component_id": "pilot-component-003-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-003-1",
+    "campaign_id": "pilot-campaign-003",
+    "case_id": "pilot-003-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-003-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-003-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "1b46e943bb7f6277b3b513c47b819bdc476b4cab43b2632bb8c1cd82dd3cfa9e",
+      "timestamp": "2026-04-14T02:00:00+00:00"
+    },
+    "inspection_time": "2026-04-14T02:00:00+00:00",
+    "lineage_id": "pilot-component-003-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-003-2.json",
+      "sha256": "e008ef2462e6a96a6718e4a368733acc120a92286531934324b1efacc074849b"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-003",
+      "component_id": "pilot-component-003-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-003-1",
+    "campaign_id": "pilot-campaign-003",
+    "case_id": "pilot-003-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-003-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-003-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "b9a4d6a1deed751a2d35c442b894e2ccc2f2c5c50a111e22c27ffd8ecda3a4ee",
+      "timestamp": "2026-04-14T03:00:00+00:00"
+    },
+    "inspection_time": "2026-04-14T03:00:00+00:00",
+    "lineage_id": "pilot-component-003-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-003-3.json",
+      "sha256": "4e5ed18c21e73acd2eeb4f783cd33329f255a773498ec2a8c1b3b1f3518034c6"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-003",
+      "component_id": "pilot-component-003-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-003-2",
+    "campaign_id": "pilot-campaign-003",
+    "case_id": "pilot-003-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-003-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-003-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "00da442c36f48873bf62edfe3f6b30dd3a90d57c2692b53597781675062a1291",
+      "timestamp": "2026-04-14T04:00:00+00:00"
+    },
+    "inspection_time": "2026-04-14T04:00:00+00:00",
+    "lineage_id": "pilot-component-003-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-003-4.json",
+      "sha256": "0107af072e36fc6ecfc0a041f3cd88d40c3b992cef6564466db522cad020c18b"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-003",
+      "component_id": "pilot-component-003-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-003-2",
+    "campaign_id": "pilot-campaign-003",
+    "case_id": "pilot-003-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-003-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-003-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "8e4914067f1b3b1f60c06ea0696a5628b4cc7ec1d635050b2903c98cff5172ea",
+      "timestamp": "2026-04-14T05:00:00+00:00"
+    },
+    "inspection_time": "2026-04-14T05:00:00+00:00",
+    "lineage_id": "pilot-component-003-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-003-5.json",
+      "sha256": "9a9badbef3981fa8d4aaf2c02d7a8411250f09dbc9adb6f3416b934489a38616"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-003",
+      "component_id": "pilot-component-003-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-003-3",
+    "campaign_id": "pilot-campaign-003",
+    "case_id": "pilot-003-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-003-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-003-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "3426518c96b224fb8f0d42129a81db027b866e095da62bfdbb22eb1599c3c5eb",
+      "timestamp": "2026-04-14T06:00:00+00:00"
+    },
+    "inspection_time": "2026-04-14T06:00:00+00:00",
+    "lineage_id": "pilot-component-003-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-003-6.json",
+      "sha256": "a575a24c574211e9bfbfd0e2ae468068c4dd2773fb0b4e00449918918df35b9e"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-003",
+      "component_id": "pilot-component-003-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-003-3",
+    "campaign_id": "pilot-campaign-003",
+    "case_id": "pilot-003-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-003-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-003-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "e4937bd5cd9eef13512c765c57a7dda681299e2b4d25fea8b63c839f7ca97743",
+      "timestamp": "2026-04-14T07:00:00+00:00"
+    },
+    "inspection_time": "2026-04-14T07:00:00+00:00",
+    "lineage_id": "pilot-component-003-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-003-7.json",
+      "sha256": "a652e5567cba3da4cf01cc7015210624806a41bd411ab45c045c840cecf6eafd"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-004",
+      "component_id": "pilot-component-004-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-004-0",
+    "campaign_id": "pilot-campaign-004",
+    "case_id": "pilot-004-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-004-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-004-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "b0ba05bbe06eaa1525a4b6383e10c85f40ce9f16242bfc99eaf8a2a0f486620a",
+      "timestamp": "2026-04-15T00:00:00+00:00"
+    },
+    "inspection_time": "2026-04-15T00:00:00+00:00",
+    "lineage_id": "pilot-component-004-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-004-0.json",
+      "sha256": "b808a2323d492d751a191854c592a8248b4754f28e695f045e698f4d4bbf9f3f"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-004",
+      "component_id": "pilot-component-004-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-004-0",
+    "campaign_id": "pilot-campaign-004",
+    "case_id": "pilot-004-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-004-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-004-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "3f9400adc3151dfba1ec1245ad93687311f37142ccd604813a253f80c88e439a",
+      "timestamp": "2026-04-15T01:00:00+00:00"
+    },
+    "inspection_time": "2026-04-15T01:00:00+00:00",
+    "lineage_id": "pilot-component-004-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-004-1.json",
+      "sha256": "5b19d4ba138683963ae1365357f1c4ee5f01d8f0a5ad77109b68fccdb4eadc41"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-004",
+      "component_id": "pilot-component-004-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-004-1",
+    "campaign_id": "pilot-campaign-004",
+    "case_id": "pilot-004-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-004-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-004-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "59d56f09c8a973841a36652ea677a902604ecf401780e996be985201c68b1d08",
+      "timestamp": "2026-04-15T02:00:00+00:00"
+    },
+    "inspection_time": "2026-04-15T02:00:00+00:00",
+    "lineage_id": "pilot-component-004-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-004-2.json",
+      "sha256": "f8ef2fefc3168aee026a9ef95a3743681683a6e7f1a2c12725d2be402cdc9542"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-004",
+      "component_id": "pilot-component-004-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-004-1",
+    "campaign_id": "pilot-campaign-004",
+    "case_id": "pilot-004-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-004-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-004-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "dede4b452c0dc42e13faa467c609caf27f3f26c713b5a516d6d8f1dead009ee5",
+      "timestamp": "2026-04-15T03:00:00+00:00"
+    },
+    "inspection_time": "2026-04-15T03:00:00+00:00",
+    "lineage_id": "pilot-component-004-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-004-3.json",
+      "sha256": "737d383d3bfb0178fd8cb830e30cb97ae06ad1bd29feeb7a4bd6359218352d79"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-004",
+      "component_id": "pilot-component-004-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-004-2",
+    "campaign_id": "pilot-campaign-004",
+    "case_id": "pilot-004-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-004-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-004-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "1c7cac0c0f0de0a41b5663697aa4c42c3776c82d6a78cfde7e7fa6ce284c4736",
+      "timestamp": "2026-04-15T04:00:00+00:00"
+    },
+    "inspection_time": "2026-04-15T04:00:00+00:00",
+    "lineage_id": "pilot-component-004-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-004-4.json",
+      "sha256": "d3b478c25057967b55544eec347da9fcd1e59d2f46d8e968d7654936206dafa4"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-004",
+      "component_id": "pilot-component-004-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-004-2",
+    "campaign_id": "pilot-campaign-004",
+    "case_id": "pilot-004-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-004-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-004-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "7caf3480cdb3daf535f3b8bb780d8925bbf875c2fb2d07128090a54398b0c2c7",
+      "timestamp": "2026-04-15T05:00:00+00:00"
+    },
+    "inspection_time": "2026-04-15T05:00:00+00:00",
+    "lineage_id": "pilot-component-004-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-004-5.json",
+      "sha256": "e867e98bb2be07974b58b4709842db3bd5e8d846fac8995f5e21f649d71598d8"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-004",
+      "component_id": "pilot-component-004-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-004-3",
+    "campaign_id": "pilot-campaign-004",
+    "case_id": "pilot-004-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-004-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-004-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "adb28f0d9a0630195ec29bc32936c6d3b19f0e3596afa1a490af64a777f31a55",
+      "timestamp": "2026-04-15T06:00:00+00:00"
+    },
+    "inspection_time": "2026-04-15T06:00:00+00:00",
+    "lineage_id": "pilot-component-004-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-004-6.json",
+      "sha256": "f066740ca00cf3d13e768bccc085db07799126ae32923c4827e21dac3fcc1535"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-004",
+      "component_id": "pilot-component-004-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-004-3",
+    "campaign_id": "pilot-campaign-004",
+    "case_id": "pilot-004-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "pilot-component-004-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-004-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": null,
+      "sha256": "ed47c0737a82662778d3e8d9241981c7d61b6c091094adfad4c91c9e2b07a839",
+      "timestamp": "2026-04-15T07:00:00+00:00"
+    },
+    "inspection_time": "2026-04-15T07:00:00+00:00",
+    "lineage_id": "pilot-component-004-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-004-7.json",
+      "sha256": "8e9864fc0f6c7dedf4b960eb39eef3749e48a6c4ef92923fcf6272affb25b77d"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-005",
+      "component_id": "pilot-component-005-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-005-0",
+    "campaign_id": "pilot-campaign-005",
+    "case_id": "pilot-005-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-005-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-005-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "583924e24e2a45a65e02536eba231134dad64893118aa6adbd93aac4fcab52a0",
+      "timestamp": "2026-04-16T00:00:00+00:00"
+    },
+    "inspection_time": "2026-04-16T00:00:00+00:00",
+    "lineage_id": "pilot-component-005-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-005-0.json",
+      "sha256": "2bdffff97607619d424658ea3a4f25c7fff24306a65c93ba35e6ea32939b2387"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-005",
+      "component_id": "pilot-component-005-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-005-0",
+    "campaign_id": "pilot-campaign-005",
+    "case_id": "pilot-005-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-005-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-005-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "bec1be41ee4b609bf69eb02b5b2c3d31e875d65165ef76b039faab5edf5fbf8d",
+      "timestamp": "2026-04-16T01:00:00+00:00"
+    },
+    "inspection_time": "2026-04-16T01:00:00+00:00",
+    "lineage_id": "pilot-component-005-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-005-1.json",
+      "sha256": "2b8546d1b3f43ae8f9f44162230cd2c4967140ed43c5b06bb7e0fb4139bbb101"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-005",
+      "component_id": "pilot-component-005-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-005-1",
+    "campaign_id": "pilot-campaign-005",
+    "case_id": "pilot-005-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-005-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-005-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "c55f321980f5e8eebf545ee63012276f71ea640eab17d6415cd63d8bb8620f2e",
+      "timestamp": "2026-04-16T02:00:00+00:00"
+    },
+    "inspection_time": "2026-04-16T02:00:00+00:00",
+    "lineage_id": "pilot-component-005-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-005-2.json",
+      "sha256": "dcbff885d706781f0922111fc389dde2662ea0d1733da39de666b86970d6635a"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-005",
+      "component_id": "pilot-component-005-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-005-1",
+    "campaign_id": "pilot-campaign-005",
+    "case_id": "pilot-005-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-005-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-005-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "5cfe099cd8522d8fb1548c27b3660680c4bec765bafc9ff8df581db6ff8f1121",
+      "timestamp": "2026-04-16T03:00:00+00:00"
+    },
+    "inspection_time": "2026-04-16T03:00:00+00:00",
+    "lineage_id": "pilot-component-005-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-005-3.json",
+      "sha256": "5e45e4b5fff8d807ffe3fe674702b4459473b687cec4459cfd1a47f404cf48c3"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-005",
+      "component_id": "pilot-component-005-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-005-2",
+    "campaign_id": "pilot-campaign-005",
+    "case_id": "pilot-005-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-005-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-005-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "66c0f70ce02d39f8de0e8febd4068beddeac96e47863b41cb9623727423c7979",
+      "timestamp": "2026-04-16T04:00:00+00:00"
+    },
+    "inspection_time": "2026-04-16T04:00:00+00:00",
+    "lineage_id": "pilot-component-005-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-005-4.json",
+      "sha256": "f947c1108ed5fc1c680beb67916dd347309dca9327c25117287137ead5a02233"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-005",
+      "component_id": "pilot-component-005-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-005-2",
+    "campaign_id": "pilot-campaign-005",
+    "case_id": "pilot-005-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-005-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-005-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "b853124e17afcbf146a50803284b65b5718e6d65f9ebdc70ba3f1dfdb2d80401",
+      "timestamp": "2026-04-16T05:00:00+00:00"
+    },
+    "inspection_time": "2026-04-16T05:00:00+00:00",
+    "lineage_id": "pilot-component-005-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-005-5.json",
+      "sha256": "0fc8d4d3161527deffe711d9655e3a3b4a1e1e416e9f7072e246707781672152"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-005",
+      "component_id": "pilot-component-005-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-005-3",
+    "campaign_id": "pilot-campaign-005",
+    "case_id": "pilot-005-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "pilot-component-005-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-005-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": null,
+      "sha256": "ca6a0d7f3296c611b485ffed93dbf23488b135717a8f5f6139dbf13aa359f768",
+      "timestamp": "2026-04-16T06:00:00+00:00"
+    },
+    "inspection_time": "2026-04-16T06:00:00+00:00",
+    "lineage_id": "pilot-component-005-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-005-6.json",
+      "sha256": "af147681b3cd887faa9ba6d5d6ac74b538652d2f1f5c748c683e6222e66f678c"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "pilot-uas-005",
+      "component_id": "pilot-component-005-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "pilot-component-005-3",
+    "campaign_id": "pilot-campaign-005",
+    "case_id": "pilot-005-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "pilot-component-005-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-005-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "00e42513fcfdb21759ce5aabd492a775983947dde164c7015bd4834f977a1b1b",
+      "timestamp": "2026-04-16T07:00:00+00:00"
+    },
+    "inspection_time": "2026-04-16T07:00:00+00:00",
+    "lineage_id": "pilot-component-005-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "pilot",
+    "telemetry": {
+      "path": "data/telemetry/pilot-005-7.json",
+      "sha256": "549b525ea5d47b3df258fcd20f1fd7cd0b0b026fe593b3e0eb99125e30e43d82"
+    }
+  }
+]

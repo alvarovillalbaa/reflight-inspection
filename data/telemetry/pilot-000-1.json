@@ -1,0 +1,26 @@
+{
+  "component_id": "pilot-component-000-0",
+  "configuration": "cover-v1",
+  "fidelity": "authored correlation; no validated link between surface indication and telemetry",
+  "samples": [
+    {
+      "temperature": 309.15542714,
+      "timestamp": "2026-04-11T00:59:40+00:00",
+      "vibration": 3.26837536
+    },
+    {
+      "temperature": 310.0614627,
+      "timestamp": "2026-04-11T00:59:50+00:00",
+      "vibration": 3.25787523
+    },
+    {
+      "temperature": 308.82543835,
+      "timestamp": "2026-04-11T01:00:00+00:00",
+      "vibration": 3.26454566
+    }
+  ],
+  "units": {
+    "temperature": "K",
+    "vibration": "m/s2"
+  }
+}

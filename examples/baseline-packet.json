@@ -1,0 +1,102 @@
+{
+  "asset_id": "pilot-uas-000",
+  "case_id": "pilot-000-0",
+  "component_id": "pilot-component-000-0",
+  "configuration": "cover-v1",
+  "events": [
+    {
+      "body": {
+        "evidence_sha256": "14a4255ccb856ac483205a3e4e64f8072b433c9137deff67279530ba089f90ff"
+      },
+      "kind": "ingested",
+      "previous_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sequence": 0,
+      "sha256": "2bc1a5326a362080b70034d2cbb0c178acde46cff0cbec3769aca6148c404aed"
+    },
+    {
+      "body": {
+        "model_version": "ae07-transparent-v1",
+        "prediction_sha256": "cd804c40525f19a4606631825dfb395fdf50e5adf4ba5c9895dcc46a95475e89"
+      },
+      "kind": "triaged",
+      "previous_sha256": "2bc1a5326a362080b70034d2cbb0c178acde46cff0cbec3769aca6148c404aed",
+      "sequence": 1,
+      "sha256": "a9178b047866a87cf415928d5694289d57890dffc8571276235160ae89e782ee"
+    },
+    {
+      "body": {
+        "packet_sha256": "8645c803d2a103b988c67f757cb45a8c7e9a33a8704bc462b902022a92373382"
+      },
+      "kind": "packet_created",
+      "previous_sha256": "a9178b047866a87cf415928d5694289d57890dffc8571276235160ae89e782ee",
+      "sequence": 2,
+      "sha256": "b5b2bd1af08a87af3f20c405a5f8eb6db38405311c9d5001e4f25a13946773ef"
+    }
+  ],
+  "evidence_complete": false,
+  "evidence_sha256": "14a4255ccb856ac483205a3e4e64f8072b433c9137deff67279530ba089f90ff",
+  "findings": [],
+  "inspection_time": "2026-04-11T00:00:00+00:00",
+  "limitations": [
+    "Synthetic calibration; no probability-of-detection or airworthiness claim",
+    "Evidence completeness is distinct from detection and maintenance authorization",
+    "Telemetry flags are component-level signals without defect localization"
+  ],
+  "maintenance_release": "not_authorized",
+  "missing_required_evidence": [
+    "calibration_ref",
+    "configuration",
+    "scale"
+  ],
+  "observations": {
+    "available_history": [],
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "pilot-component-000-0",
+      "configuration": "wrong-v0",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/pilot-000-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": null,
+      "sha256": "e41aefffc126449a374a656f919bf32be9f14eec1c3aefeb094c3cf20d9942ce",
+      "timestamp": "2026-04-11T00:00:00+00:00"
+    },
+    "telemetry": {
+      "path": "data/telemetry/pilot-000-0.json",
+      "sha256": "36267a7ce35150251379c605c8487852f602d4e58f1ca2d92b01dc003566e851"
+    }
+  },
+  "procedure_ref": "urn:ae07:research-checklist:v1",
+  "reviewer_disposition": "pending",
+  "reviewer_ref": null,
+  "schema_version": "ae07-packet-v1",
+  "summary": "No anomaly detected by this comparator. Evidence incomplete; required review.",
+  "triage": {
+    "abstained": false,
+    "arm": "checklist",
+    "calibration_applicable": true,
+    "confidence_semantics": "uncalibrated checklist",
+    "features": {
+      "multimodal": 0.3484327067,
+      "regions": [],
+      "telemetry": 0.3484327067,
+      "visual": 0.0
+    },
+    "flagged": false,
+    "missing": [
+      "calibration_ref",
+      "configuration",
+      "scale"
+    ],
+    "model_version": "ae07-transparent-v1",
+    "out_of_domain": false,
+    "probability": null,
+    "regions": [],
+    "review_required": true,
+    "route": "review"
+  },
+  "whole_component_clearance": "not_assessed"
+}
