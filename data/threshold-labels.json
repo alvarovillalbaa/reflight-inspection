@@ -1,0 +1,1322 @@
+[
+  {
+    "case_id": "threshold-000-0",
+    "component_id": "threshold-component-000-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-000-1",
+    "component_id": "threshold-component-000-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          8,
+          14,
+          9
+        ],
+        "defect_id": "threshold-000-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "threshold-000-2",
+    "component_id": "threshold-component-000-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          7,
+          15,
+          8
+        ],
+        "defect_id": "threshold-000-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-000-3",
+    "component_id": "threshold-component-000-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          8,
+          17,
+          9
+        ],
+        "defect_id": "threshold-000-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "threshold-000-4",
+    "component_id": "threshold-component-000-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          8,
+          16,
+          9
+        ],
+        "defect_id": "threshold-000-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          20,
+          25,
+          21
+        ],
+        "defect_id": "threshold-000-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-000-5",
+    "component_id": "threshold-component-000-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-000-6",
+    "component_id": "threshold-component-000-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          5,
+          17,
+          6
+        ],
+        "defect_id": "threshold-000-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "threshold-000-7",
+    "component_id": "threshold-component-000-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-001-0",
+    "component_id": "threshold-component-001-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-001-1",
+    "component_id": "threshold-component-001-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          6,
+          10,
+          7
+        ],
+        "defect_id": "threshold-001-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "threshold-001-2",
+    "component_id": "threshold-component-001-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          9,
+          18,
+          10
+        ],
+        "defect_id": "threshold-001-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.007,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-001-3",
+    "component_id": "threshold-component-001-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          9,
+          19,
+          10
+        ],
+        "defect_id": "threshold-001-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "threshold-001-4",
+    "component_id": "threshold-component-001-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          5,
+          17,
+          6
+        ],
+        "defect_id": "threshold-001-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          23,
+          23,
+          24
+        ],
+        "defect_id": "threshold-001-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-001-5",
+    "component_id": "threshold-component-001-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-001-6",
+    "component_id": "threshold-component-001-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          9,
+          24,
+          10
+        ],
+        "defect_id": "threshold-001-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "threshold-001-7",
+    "component_id": "threshold-component-001-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-002-0",
+    "component_id": "threshold-component-002-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-002-1",
+    "component_id": "threshold-component-002-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          9,
+          13,
+          10
+        ],
+        "defect_id": "threshold-002-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "threshold-002-2",
+    "component_id": "threshold-component-002-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          5,
+          23,
+          6
+        ],
+        "defect_id": "threshold-002-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-002-3",
+    "component_id": "threshold-component-002-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          9,
+          16,
+          10
+        ],
+        "defect_id": "threshold-002-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "threshold-002-4",
+    "component_id": "threshold-component-002-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          6,
+          10,
+          7
+        ],
+        "defect_id": "threshold-002-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          20,
+          20,
+          21
+        ],
+        "defect_id": "threshold-002-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-002-5",
+    "component_id": "threshold-component-002-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-002-6",
+    "component_id": "threshold-component-002-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          8,
+          21,
+          9
+        ],
+        "defect_id": "threshold-002-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0045000000000000005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "threshold-002-7",
+    "component_id": "threshold-component-002-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-003-0",
+    "component_id": "threshold-component-003-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-003-1",
+    "component_id": "threshold-component-003-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          5,
+          9,
+          6
+        ],
+        "defect_id": "threshold-003-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "threshold-003-2",
+    "component_id": "threshold-component-003-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          8,
+          18,
+          9
+        ],
+        "defect_id": "threshold-003-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-003-3",
+    "component_id": "threshold-component-003-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          5,
+          17,
+          6
+        ],
+        "defect_id": "threshold-003-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "threshold-003-4",
+    "component_id": "threshold-component-003-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          6,
+          16,
+          7
+        ],
+        "defect_id": "threshold-003-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          22,
+          23,
+          23
+        ],
+        "defect_id": "threshold-003-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-003-5",
+    "component_id": "threshold-component-003-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-003-6",
+    "component_id": "threshold-component-003-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          8,
+          17,
+          9
+        ],
+        "defect_id": "threshold-003-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "threshold-003-7",
+    "component_id": "threshold-component-003-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-004-0",
+    "component_id": "threshold-component-004-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-004-1",
+    "component_id": "threshold-component-004-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          9,
+          7,
+          10
+        ],
+        "defect_id": "threshold-004-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "threshold-004-2",
+    "component_id": "threshold-component-004-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          8,
+          22,
+          9
+        ],
+        "defect_id": "threshold-004-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-004-3",
+    "component_id": "threshold-component-004-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          8,
+          19,
+          9
+        ],
+        "defect_id": "threshold-004-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.008,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "threshold-004-4",
+    "component_id": "threshold-component-004-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          5,
+          20,
+          6
+        ],
+        "defect_id": "threshold-004-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          22,
+          21,
+          23
+        ],
+        "defect_id": "threshold-004-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-004-5",
+    "component_id": "threshold-component-004-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-004-6",
+    "component_id": "threshold-component-004-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          9,
+          16,
+          10
+        ],
+        "defect_id": "threshold-004-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "threshold-004-7",
+    "component_id": "threshold-component-004-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-005-0",
+    "component_id": "threshold-component-005-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-005-1",
+    "component_id": "threshold-component-005-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          8,
+          16,
+          9
+        ],
+        "defect_id": "threshold-005-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "threshold-005-2",
+    "component_id": "threshold-component-005-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          8,
+          22,
+          9
+        ],
+        "defect_id": "threshold-005-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-005-3",
+    "component_id": "threshold-component-005-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          6,
+          25,
+          7
+        ],
+        "defect_id": "threshold-005-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.008,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "threshold-005-4",
+    "component_id": "threshold-component-005-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          6,
+          12,
+          7
+        ],
+        "defect_id": "threshold-005-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          21,
+          17,
+          22
+        ],
+        "defect_id": "threshold-005-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-005-5",
+    "component_id": "threshold-component-005-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-005-6",
+    "component_id": "threshold-component-005-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          7,
+          18,
+          8
+        ],
+        "defect_id": "threshold-005-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "threshold-005-7",
+    "component_id": "threshold-component-005-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-006-0",
+    "component_id": "threshold-component-006-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-006-1",
+    "component_id": "threshold-component-006-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          8,
+          12,
+          9
+        ],
+        "defect_id": "threshold-006-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "threshold-006-2",
+    "component_id": "threshold-component-006-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          8,
+          21,
+          9
+        ],
+        "defect_id": "threshold-006-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-006-3",
+    "component_id": "threshold-component-006-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          6,
+          12,
+          7
+        ],
+        "defect_id": "threshold-006-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0045000000000000005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "threshold-006-4",
+    "component_id": "threshold-component-006-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          6,
+          16,
+          7
+        ],
+        "defect_id": "threshold-006-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          20,
+          15,
+          21
+        ],
+        "defect_id": "threshold-006-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-006-5",
+    "component_id": "threshold-component-006-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-006-6",
+    "component_id": "threshold-component-006-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          9,
+          21,
+          10
+        ],
+        "defect_id": "threshold-006-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "threshold-006-7",
+    "component_id": "threshold-component-006-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-007-0",
+    "component_id": "threshold-component-007-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-007-1",
+    "component_id": "threshold-component-007-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          5,
+          9,
+          6
+        ],
+        "defect_id": "threshold-007-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "threshold-007-2",
+    "component_id": "threshold-component-007-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          9,
+          12,
+          10
+        ],
+        "defect_id": "threshold-007-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0045000000000000005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-007-3",
+    "component_id": "threshold-component-007-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          9,
+          25,
+          10
+        ],
+        "defect_id": "threshold-007-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "threshold-007-4",
+    "component_id": "threshold-component-007-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          7,
+          13,
+          8
+        ],
+        "defect_id": "threshold-007-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          23,
+          16,
+          24
+        ],
+        "defect_id": "threshold-007-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "threshold-007-5",
+    "component_id": "threshold-component-007-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "threshold-007-6",
+    "component_id": "threshold-component-007-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          5,
+          22,
+          6
+        ],
+        "defect_id": "threshold-007-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "threshold-007-7",
+    "component_id": "threshold-component-007-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  }
+]

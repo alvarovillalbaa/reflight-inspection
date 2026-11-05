@@ -1,0 +1,100 @@
+{
+  "calibration": {
+    "multimodal": [
+      {
+        "count": 7,
+        "positives": 0,
+        "probability": 0.1111111111111111
+      },
+      {
+        "count": 9,
+        "positives": 1,
+        "probability": 0.18181818181818182
+      },
+      {
+        "count": 6,
+        "positives": 3,
+        "probability": 0.5
+      },
+      {
+        "count": 6,
+        "positives": 6,
+        "probability": 0.875
+      },
+      {
+        "count": 20,
+        "positives": 14,
+        "probability": 0.6818181818181818
+      }
+    ],
+    "telemetry": [
+      {
+        "count": 11,
+        "positives": 0,
+        "probability": 0.07692307692307693
+      },
+      {
+        "count": 9,
+        "positives": 2,
+        "probability": 0.2727272727272727
+      },
+      {
+        "count": 7,
+        "positives": 7,
+        "probability": 0.8888888888888888
+      },
+      {
+        "count": 7,
+        "positives": 7,
+        "probability": 0.8888888888888888
+      },
+      {
+        "count": 14,
+        "positives": 8,
+        "probability": 0.5625
+      }
+    ],
+    "visual": [
+      {
+        "count": 27,
+        "positives": 9,
+        "probability": 0.3448275862068966
+      },
+      {
+        "count": 7,
+        "positives": 3,
+        "probability": 0.4444444444444444
+      },
+      {
+        "count": 3,
+        "positives": 3,
+        "probability": 0.8
+      },
+      {
+        "count": 9,
+        "positives": 7,
+        "probability": 0.7272727272727273
+      },
+      {
+        "count": 2,
+        "positives": 2,
+        "probability": 0.75
+      }
+    ]
+  },
+  "false_call_limit": 0.1,
+  "known_domains": [
+    "camera-A/diffuse"
+  ],
+  "model_version": "ae07-transparent-v1",
+  "protocol_sha256": "5b9d0269ae01029f33fa115dc4653eeb7d303d9cbd4170db700fd321da6c1dfa",
+  "review_probability_interval": [
+    0.5,
+    0.5
+  ],
+  "thresholds": {
+    "multimodal": 0.9793683133,
+    "telemetry": 0.9230543643,
+    "visual": 0.2534722222
+  }
+}

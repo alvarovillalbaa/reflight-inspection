@@ -1,0 +1,26 @@
+{
+  "component_id": "test-component-028-3",
+  "configuration": "cover-v1",
+  "fidelity": "authored correlation; no validated link between surface indication and telemetry",
+  "samples": [
+    {
+      "temperature": 337.82994789,
+      "timestamp": "2026-05-09T05:59:40+00:00",
+      "vibration": 7.37871902
+    },
+    {
+      "temperature": 338.80606758,
+      "timestamp": "2026-05-09T05:59:50+00:00",
+      "vibration": 7.48756713
+    },
+    {
+      "temperature": 338.6079356,
+      "timestamp": "2026-05-09T06:00:00+00:00",
+      "vibration": 7.48350698
+    }
+  ],
+  "units": {
+    "temperature": "K",
+    "vibration": "m/s2"
+  }
+}
