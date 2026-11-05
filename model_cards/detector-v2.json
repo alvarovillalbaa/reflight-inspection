@@ -1,0 +1,112 @@
+{
+  "calibration": {
+    "multimodal": [
+      {
+        "count": 5,
+        "positives": 0,
+        "probability": 0.14285714285714285
+      },
+      {
+        "count": 13,
+        "positives": 0,
+        "probability": 0.06666666666666667
+      },
+      {
+        "count": 8,
+        "positives": 2,
+        "probability": 0.3
+      },
+      {
+        "count": 9,
+        "positives": 9,
+        "probability": 0.9090909090909091
+      },
+      {
+        "count": 29,
+        "positives": 21,
+        "probability": 0.7096774193548387
+      }
+    ],
+    "telemetry": [
+      {
+        "count": 13,
+        "positives": 0,
+        "probability": 0.06666666666666667
+      },
+      {
+        "count": 10,
+        "positives": 0,
+        "probability": 0.08333333333333333
+      },
+      {
+        "count": 6,
+        "positives": 5,
+        "probability": 0.75
+      },
+      {
+        "count": 16,
+        "positives": 16,
+        "probability": 0.9444444444444444
+      },
+      {
+        "count": 19,
+        "positives": 11,
+        "probability": 0.5714285714285714
+      }
+    ],
+    "visual": [
+      {
+        "count": 39,
+        "positives": 15,
+        "probability": 0.3902439024390244
+      },
+      {
+        "count": 8,
+        "positives": 1,
+        "probability": 0.2
+      },
+      {
+        "count": 2,
+        "positives": 2,
+        "probability": 0.75
+      },
+      {
+        "count": 10,
+        "positives": 9,
+        "probability": 0.8333333333333334
+      },
+      {
+        "count": 5,
+        "positives": 5,
+        "probability": 0.8571428571428571
+      }
+    ]
+  },
+  "domain_shift_policy": "uncertainty comparator abstains; calibration_applicable false; other arms report flags diagnostically",
+  "evidence_card": "data_cards/synthetic-v2.json",
+  "inference_version": "ae07-triage-v2",
+  "input": "8-bit grayscale P2 PGM plus component-bound timestamped K/m/s2 telemetry and causal history",
+  "intended_use": "offline inspection-evidence triage research on authored visible motor-cover surrogate indications",
+  "known_domains": [
+    "camera-A/diffuse"
+  ],
+  "limitations": [
+    "no real defects, qualified assessor, POD/a90/95 or maintenance authority",
+    "telemetry correlation is authored and no localized defect evidence",
+    "PGM only; no pretrained models, downloaded images or empirical training",
+    "workload is a fraction/field-count estimate, no measured human saving"
+  ],
+  "model_version": "ae07-transparent-v1",
+  "results": "reports/main-v2/analysis.json",
+  "schema_version": "ae07-detector-card-v1",
+  "significant_definition": "generator indication extent >=0.004 m; not a physical significance threshold",
+  "taxonomy": [
+    "synthetic visible linear surface indication"
+  ],
+  "thresholds": {
+    "multimodal": 1.0000001,
+    "telemetry": 0.95687326,
+    "visual": 0.3145833333
+  },
+  "training": "no learned image weights; authored features; separate threshold and probability-calibration campaigns"
+}

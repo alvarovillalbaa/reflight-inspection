@@ -18,10 +18,10 @@ python3 scripts/replay_original.py
 python3 scripts/study.py replay main-v2
 python3 scripts/analyze.py main-v2 --check
 python3 scripts/deliver.py --check
-python3 scripts/export.py --check
+python3 scripts/export_v2.py --check
 python3 scripts/verify.py
 python3 scripts/splits.py pilot threshold calibration test
-python3 scripts/source_export.py
+python3 scripts/source_export_v2.py
 ```
 
 The CLI example is deliberately incomplete: its packet preserves occlusion and
@@ -61,3 +61,9 @@ pilot/main ledgers, packets and analyses remain reproducible through the bounded
 `source-v1.tar.gz` snapshot. V2 reuses the same test evidence and all thresholds;
 it is a corrected replay, not an independent confirmation. The candidate fails
 the 95% sensitivity target; it is not promoted as a useful detector.
+
+Use CPython 3.14 for byte-identical analysis reproduction. Python 3.11 reproduced
+the full ledger exactly but differed in a few analysis floating-point fields;
+the failed strict check is preserved in the verification evidence. Original
+`export.py`/`source_export.py` are retained source-bound tooling; use the `_v2`
+commands above, which isolate corrected exports under `results/contracts-v2/`.

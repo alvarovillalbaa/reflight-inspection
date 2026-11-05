@@ -1,0 +1,10 @@
+{
+  "envelopes": {
+    "results/contracts": 16,
+    "results/contracts-v2": 16
+  },
+  "linked_bundles": 2,
+  "current_tamper_rejections": 3,
+  "validator": "existing read-only FND-01 0.1.0 with jsonschema 4.24.0; CPython 3.12",
+  "fresh_installation": false
+}
