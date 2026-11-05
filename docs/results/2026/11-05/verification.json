@@ -1,0 +1,149 @@
+{
+  "verified_at": "2026-11-05T22:47:58.337344+00:00",
+  "scope": "AE-07 only",
+  "current_study": "ae07-main-v2",
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "..........................\n----------------------------------------------------------------------\nRan 26 tests in 0.015s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/replay_original.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{'superseded_pilot_slots': 240, 'superseded_main_slots': 1280, 'analysis_and_sample_plan': 'exact', 'temporary_snapshot_removed': True}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/study.py",
+        "replay",
+        "main-v2"
+      ],
+      "exit_code": 0,
+      "stdout": "{'stage': 'main-v2', 'rows': 1280, 'packets': 1280, 'replay': True, 'status': 'PASS'}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/analyze.py",
+        "main-v2",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "{'scheduled': 1280, 'attempted': 1280, 'unattempted': 0, 'failed': 0, 'independent_campaigns': 32, 'case_count': 256}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/deliver.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "examples/cards/counterexamples reproduced\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/export_v2.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "FND-01 envelopes reproduced\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"packets\": 1280,\n  \"incomplete_packets_preserved\": 325,\n  \"decimal_size_checks\": 166,\n  \"out_of_domain_packets\": 640,\n  \"claim_tamper_rejections\": 3,\n  \"unsupported_release_claims\": 0,\n  \"fresh_installation\": false,\n  \"physical_validation\": false\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/splits.py",
+        "pilot",
+        "threshold",
+        "calibration",
+        "test"
+      ],
+      "exit_code": 0,
+      "stdout": "{'splits': ['pilot', 'threshold', 'calibration', 'test'], 'cases': 432, 'cross_split_pixel_pairs': 55296, 'near_duplicate_rule': 'same dimensions; mean-centered pixel MAE <= 1 DN rejected', 'lineage_policy': 'unlisted crops/rotations forbidden; every descendant inherits specimen/campaign split', 'status': 'PASS'}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "main",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "regression_ablation": {
+    "original_source_test_exit_code": 1,
+    "stderr": "F\n======================================================================\nFAIL: test_unflagged_region_cannot_be_emitted_as_finding (test_workbench.EvidenceTests.test_unflagged_region_cannot_be_emitted_as_finding)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private<temporary-original-source>/tests/unit/test_workbench.py\", line 155, in test_unflagged_region_cannot_be_emitted_as_finding\n    self.assertEqual(result[\"regions\"], [])\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Lists differ: [{'box_px': [0, 0, 8, 1], 'score': 0.8888888889}] != []\n\nFirst list contains 1 additional elements.\nFirst extra element 0:\n{'box_px': [0, 0, 8, 1], 'score': 0.8888888889}\n\n- [{'box_px': [0, 0, 8, 1], 'score': 0.8888888889}]\n+ []\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+    "current_source_suite": "26 tests pass",
+    "temporary_source_removed": true
+  },
+  "source_sha256": {
+    "src/reflight_inspection/__init__.py": "e051e248de2ca91e898dddaad58106af5fe4bc5ab20015612c4b249df50dc090",
+    "src/reflight_inspection/triage.py": "bb4d443a97f9e412529921d39578c2978afdc0839f2bc12228ddca9be4e4f075",
+    "src/reflight_inspection/packet.py": "08782e9f15cf10b54a5c8d2633e9f14e3bc8bed52c4a54ca6b726421b34f204c",
+    "src/reflight_inspection/evidence.py": "bbd88445af2488d16c15bbc20b0c378493db484e601c3ef0a512f496fa7f41db",
+    "src/reflight_inspection/__main__.py": "6a8e1550b654da4b93c5641cf44a6fdab8c2d942165fb919333666d236c4aa50",
+    "scripts/source_export_v2.py": "66e324fe410d7fa4bcdbf4cb6146605b177cb79470659d3556e268b890d3d8c0",
+    "scripts/export.py": "79d7160994ae3557917ec804e6e09330a9ef07e2ea89e910e1e5cd97d3e0780e",
+    "scripts/source_export.py": "54b6f9ecf6219b0c29dc4320a24549a011dd0d03a33ac8c36c0c04db6c022f03",
+    "scripts/common.py": "e323b34ef5a74c1709ebc769b65ee00e36d8ed2e5550d91603e7d64794842a67",
+    "scripts/check_contracts.py": "ef578b175e4394ac7d2d5558947744c9729b26b2261a188ea5976060319e6acf",
+    "scripts/export_v2.py": "577567d162df2cb241e609c77c58285755b5e7ba1476f4061537cf06d0e4b95c",
+    "scripts/splits.py": "f68f53c1131fde5102e27dd4c718ccf753ff21b43d80f9824619899784f786b3",
+    "scripts/verify.py": "dfb1b82cc5c685b3a408bdd22119657809a4bf137510508114d53dd25727b892",
+    "scripts/replay_original.py": "dbf7b529d156c1f20a21b7d22407cfbf964be9ec9dd4b84c08bf7fa2bed9bf72",
+    "scripts/deliver.py": "2adc34a3a3943df69e880dccb168efdb4f3191960ac0779a13502d559e27fe1c",
+    "scripts/study.py": "ddb8fd39ad55b1308bd1bd7033a834e23da0bf8ea3303395865a87d34012089f",
+    "scripts/analyze.py": "4f5bef641503c9a6dadb624153d400a2bf8e30e7e44e8a69c0c5adf3254cec8f",
+    "scripts/fixtures.py": "5d94b0f548de817db79e87746e8170876fb79b2948559076f039dc0964e7a881",
+    "tests/unit/test_workbench.py": "156d51ee431811289f8e610251b7876182ff94989aaad804c1599a5fa306e675",
+    "tests/unit/test_analysis.py": "bd9a21a19ba42ce448b9acedb82e2ecc9cf9e5f537fe61077808541e84d450c7"
+  },
+  "unit_test_count": 26,
+  "source_export": "source-export.json",
+  "cross_interpreter_diagnostic": "cross-interpreter.json",
+  "fresh_installation": false,
+  "hosted_CI": false,
+  "physical_validation": false,
+  "human_review_study": false,
+  "storage_guard": {
+    "free_GiB": 17.5,
+    "required_GiB": 34,
+    "result": "FAIL; no installs or large builds performed",
+    "bounded_runtime_and_source_MB": 11
+  },
+  "notes": [
+    "Original supplied Markdown has intentional two-space line breaks; preserved byte-for-byte. Initial baseline diff check noted those lines; full implementation diff against main passes.",
+    "Exporter v2 corrects an output path only; original contract experiment restored and retained. Scientific source and frozen computation unchanged."
+  ]
+}

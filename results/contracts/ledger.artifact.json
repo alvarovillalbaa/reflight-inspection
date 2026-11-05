@@ -1,0 +1,32 @@
+{
+  "artifact_id": "ae07-ledger",
+  "artifact_type": "inspection-ledger",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Authored synthetic inspection evidence; no physical probability of detection or a90/95",
+    "Review units/fractions are workflow estimates, not human time savings",
+    "No maintenance release, airworthiness, hidden-defect or whole-component clearance authority"
+  ],
+  "payload_path": "results/main/ledger.json",
+  "payload_schema": "urn:ae07:ledger:v1",
+  "payload_sha256": "d34704cb47c28f787e77ff1e97833390d269d585ab1fb96d899892a6057eff75",
+  "producer_version": "0.1.0",
+  "project_id": "AE-07",
+  "provenance": {
+    "created_at": "2026-11-05T22:41:03.526647+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "38e60078e9a90076f2f8d3a9bd7bef7e2ff22fcf",
+    "source_refs": [
+      "docs/sources/AE-07-reflight-inspection.md",
+      "docs/models/decisions/data-acquisition.md"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "image": "pixel",
+    "size": "m",
+    "temperature": "K",
+    "time": "s",
+    "vibration": "m/s2"
+  }
+}

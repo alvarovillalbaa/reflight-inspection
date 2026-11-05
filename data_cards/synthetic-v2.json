@@ -1,0 +1,35 @@
+{
+  "deletion": "any future rights withdrawal requires a new dataset version and derived artifact invalidation; no revocable private observations in this fixture",
+  "evidence_class": "synthetic_fixture",
+  "ground_truth": "generator geometry and declared SI scale; not physical inspection; automated assessor fixture-generator-v1",
+  "grouping": "specimen, aircraft and campaign disjoint across splits; repeat visits and augmentation descendants nested",
+  "limitations": [
+    "no real defects, qualified assessor, POD/a90/95 or maintenance authority",
+    "telemetry correlation is authored and no localized defect evidence",
+    "PGM only; no pretrained models, downloaded images or empirical training",
+    "workload is a fraction/field-count estimate, no measured human saving"
+  ],
+  "origin": "authored scripts/fixtures.py",
+  "retention": "versioned fixture lineage retained with release; no real people/assets; no external observations redistributed",
+  "rights": {
+    "allowed_uses": [
+      "private research",
+      "reproduction"
+    ],
+    "basis": "authored private research",
+    "redistribution": "requires_review"
+  },
+  "schema_version": "ae07-data-card-v1",
+  "sensitivity": "synthetic_only",
+  "splits": {
+    "calibration": 64,
+    "pilot": 48,
+    "test": 256,
+    "threshold": 64
+  },
+  "units": {
+    "size": "m",
+    "temperature": "K",
+    "vibration": "m/s2"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "approximation_only": true,
+  "halfwidth_goal": 0.1,
+  "maximum_resource_cap": 64,
+  "minimum_diversity_floor": 32,
+  "normal_approximation_campaigns": 14,
+  "pilot_campaigns": 6,
+  "pilot_paired_review_difference_sd": 0.1839950180484968,
+  "precision_capped": false,
+  "rare_defect_sensitivity_power": "not established; selected mixture and target failure retained",
+  "selected_main_campaigns": 32
+}

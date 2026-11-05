@@ -1,0 +1,32 @@
+{
+  "artifact_id": "ae07-detector-card",
+  "artifact_type": "inspection-detector-card",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Authored synthetic inspection evidence; no physical probability of detection or a90/95",
+    "Review units/fractions are workflow estimates, not human time savings",
+    "No maintenance release, airworthiness, hidden-defect or whole-component clearance authority"
+  ],
+  "payload_path": "model_cards/detector-v2.json",
+  "payload_schema": "urn:ae07:detector-card:v1",
+  "payload_sha256": "12c6c0f7ec0ffc41c253e3e5b99ca8191059f0fdf8a000ae3023b8c9456bb31c",
+  "producer_version": "0.1.1",
+  "project_id": "AE-07",
+  "provenance": {
+    "created_at": "2026-11-05T22:44:56.353059+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "09b6bc0b513c70f1f7998ccd4d11b165aa271ff4",
+    "source_refs": [
+      "docs/sources/AE-07-reflight-inspection.md",
+      "docs/models/decisions/data-acquisition.md"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "image": "pixel",
+    "size": "m",
+    "temperature": "K",
+    "time": "s",
+    "vibration": "m/s2"
+  }
+}

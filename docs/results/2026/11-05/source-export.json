@@ -1,0 +1,114 @@
+{
+  "commands": [
+    {
+      "command": [
+        "python3.14",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit"
+      ],
+      "exit_code": 0,
+      "stderr": "..........................\n----------------------------------------------------------------------\nRan 26 tests in 0.016s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/replay_original.py"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{'superseded_pilot_slots': 240, 'superseded_main_slots': 1280, 'analysis_and_sample_plan': 'exact', 'temporary_snapshot_removed': True}\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/study.py",
+        "replay",
+        "main-v2"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{'stage': 'main-v2', 'rows': 1280, 'packets': 1280, 'replay': True, 'status': 'PASS'}\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/analyze.py",
+        "main-v2",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{'scheduled': 1280, 'attempted': 1280, 'unattempted': 0, 'failed': 0, 'independent_campaigns': 32, 'case_count': 256}\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/deliver.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "examples/cards/counterexamples reproduced\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/export_v2.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "FND-01 envelopes reproduced\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/verify.py"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"packets\": 1280,\n  \"incomplete_packets_preserved\": 325,\n  \"decimal_size_checks\": 166,\n  \"out_of_domain_packets\": 640,\n  \"claim_tamper_rejections\": 3,\n  \"unsupported_release_claims\": 0,\n  \"fresh_installation\": false,\n  \"physical_validation\": false\n}\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/splits.py",
+        "pilot",
+        "threshold",
+        "calibration",
+        "test"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{'splits': ['pilot', 'threshold', 'calibration', 'test'], 'cases': 432, 'cross_split_pixel_pairs': 55296, 'near_duplicate_rule': 'same dimensions; mean-centered pixel MAE <= 1 DN rejected', 'lineage_policy': 'unlisted crops/rotations forbidden; every descendant inherits specimen/campaign split', 'status': 'PASS'}\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "-m",
+        "reflight_inspection",
+        "--root",
+        ".",
+        "--case",
+        "examples/case-v2.json",
+        "--model",
+        "results/main-v2/model.json",
+        "--output",
+        "cli-packet.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "No anomaly detected by this comparator. Evidence incomplete; required review.\n"
+    }
+  ],
+  "external_schema_validator_in_export": false,
+  "fresh_installation": false,
+  "gitless": true,
+  "network_denial_probe": "PASS",
+  "temporary_resources_removed": true,
+  "verified_at": "2026-11-05T22:45:47.900306+00:00"
+}

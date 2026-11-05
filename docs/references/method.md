@@ -36,7 +36,8 @@ Defect sensitivity uses one-to-one greedy matching by descending IoU ≥0.3,
 restricted to significant labels; each prediction/defect matches once. Telemetry
 has no localized predictions and thus zero defect-localization sensitivity,
 while its component sensitivity remains meaningful in the synthetic model.
-False-call fraction is flagged negative inspections / all negative inspections;
+False-call fraction is flagged non-significant inspections / all non-significant
+inspections, including minor indications under the primary significant-only task;
 false localized calls are unmatched regions / all inspections. Separate strata
 show minor, visible, faint, occluded, negative, size and acquisition domain.
 
@@ -55,3 +56,10 @@ sensitivity target is assessed with an interval and paired workload analysis;
 it may fail. H2 reports unflagged significant referrals and unresolved significant
 cases, without assuming reviewers find defects. H3 checks packet grounding;
 actual documentation time remains unmeasured. No a90/95 fit is attempted.
+
+V2 correction: localization and packet findings are emitted only for flagged
+inspections; raw image region proposals remain diagnostic features. Main-v1
+mistakenly counted those proposals independently of the component decision.
+V2 retains the same evidence and threshold/calibration values; it is a corrected
+replay with a declared post-outcome deviation. The source snapshot and original
+results remain available. No conclusion is upgraded into independent evidence.

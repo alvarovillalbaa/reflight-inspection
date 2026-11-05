@@ -1,0 +1,32 @@
+{
+  "artifact_id": "ae07-model",
+  "artifact_type": "inspection-model",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Authored synthetic inspection evidence; no physical probability of detection or a90/95",
+    "Review units/fractions are workflow estimates, not human time savings",
+    "No maintenance release, airworthiness, hidden-defect or whole-component clearance authority"
+  ],
+  "payload_path": "results/main/model.json",
+  "payload_schema": "urn:ae07:model:v1",
+  "payload_sha256": "233a1f112d900e1008d89b96c927e54f7bd1efd090b1f36adbda3b41b7ceb217",
+  "producer_version": "0.1.0",
+  "project_id": "AE-07",
+  "provenance": {
+    "created_at": "2026-11-05T22:41:03.526647+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "38e60078e9a90076f2f8d3a9bd7bef7e2ff22fcf",
+    "source_refs": [
+      "docs/sources/AE-07-reflight-inspection.md",
+      "docs/models/decisions/data-acquisition.md"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "image": "pixel",
+    "size": "m",
+    "temperature": "K",
+    "time": "s",
+    "vibration": "m/s2"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "component_id": "threshold-component-004-2",
+  "configuration": "cover-v1",
+  "fidelity": "authored correlation; no validated link between surface indication and telemetry",
+  "samples": [
+    {
+      "temperature": 313.85994586,
+      "timestamp": "2026-07-24T04:59:40+00:00",
+      "vibration": 1.78019615
+    },
+    {
+      "temperature": 312.14037642,
+      "timestamp": "2026-07-24T04:59:50+00:00",
+      "vibration": 1.72989057
+    },
+    {
+      "temperature": 313.95365827,
+      "timestamp": "2026-07-24T05:00:00+00:00",
+      "vibration": 1.71105115
+    }
+  ],
+  "units": {
+    "temperature": "K",
+    "vibration": "m/s2"
+  }
+}

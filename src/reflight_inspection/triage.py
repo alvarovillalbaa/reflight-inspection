@@ -123,10 +123,10 @@ def predict(evidence, model, arm):
     uncertain = arm == "uncertainty" and (ood or p is None or low <= p <= high)
     review = bool(evidence["missing"]) or uncertain or arm == "checklist"
     regions = []
-    if arm != "telemetry":
+    if arm != "telemetry" and flagged:
         threshold = 0.35 if arm == "checklist" else model["thresholds"]["visual"]
         regions = [r for r in f["regions"] if r["score"] >= threshold]
-    return {"arm": arm, "model_version": model["model_version"], "flagged": bool(flagged),
+    return {"arm": arm, "model_version": model["model_version"], "inference_version": "ae07-triage-v2", "flagged": bool(flagged),
             "probability": p, "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency" if p is not None else "uncalibrated checklist",
             "calibration_applicable": not ood, "out_of_domain": ood, "features": f,
             "regions": regions, "abstained": bool(uncertain), "review_required": bool(flagged or review),

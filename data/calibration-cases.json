@@ -1,0 +1,2450 @@
+[
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-000",
+      "component_id": "calibration-component-000-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-000-0",
+    "campaign_id": "calibration-campaign-000",
+    "case_id": "calibration-000-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "calibration-component-000-0",
+      "configuration": "wrong-v0",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-000-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": null,
+      "sha256": "846c7719f3b8c43fbce98e8ffcd65229800be6ab6de4fc3811fb1a5af4abf612",
+      "timestamp": "2026-01-01T00:00:00+00:00"
+    },
+    "inspection_time": "2026-01-01T00:00:00+00:00",
+    "lineage_id": "calibration-component-000-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-000-0.json",
+      "sha256": "a58e83a220b32c8ffad1921cbb4a6a99b316168734f564a78af46d6f2e8905ea"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-000",
+      "component_id": "calibration-component-000-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-000-0",
+    "campaign_id": "calibration-campaign-000",
+    "case_id": "calibration-000-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-000-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-000-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "3fe6b256f70ba5bcc363279b73f93b304e9f7c907422ecbd422026c2babfac09",
+      "timestamp": "2026-01-01T01:00:00+00:00"
+    },
+    "inspection_time": "2026-01-01T01:00:00+00:00",
+    "lineage_id": "calibration-component-000-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-000-1.json",
+      "sha256": "a4db401c7c437125ebdd0d0c5a87a13cdae4d2a9a290ce155b851b487a02de0e"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-000",
+      "component_id": "calibration-component-000-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-000-1",
+    "campaign_id": "calibration-campaign-000",
+    "case_id": "calibration-000-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-000-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-000-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "c44f973c7a9bb065e9922b0f4300a783c50df51177b8ad669e997390cb4347f3",
+      "timestamp": "2026-01-01T02:00:00+00:00"
+    },
+    "inspection_time": "2026-01-01T02:00:00+00:00",
+    "lineage_id": "calibration-component-000-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-000-2.json",
+      "sha256": "c53e8dc9b399e1e5cc0b6deaf39dec61281d3b45e7a9705124ba656a3c4c1842"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-000",
+      "component_id": "calibration-component-000-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-000-1",
+    "campaign_id": "calibration-campaign-000",
+    "case_id": "calibration-000-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-000-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-000-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "2601bf333a33ae5e59282b94c4e0161dce4af9baa5f556594e342fe564864096",
+      "timestamp": "2026-01-01T03:00:00+00:00"
+    },
+    "inspection_time": "2026-01-01T03:00:00+00:00",
+    "lineage_id": "calibration-component-000-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-000-3.json",
+      "sha256": "f768aa12d03b13200c92558487b1a1cc842224d7cd73b0492451a2b3960c3d64"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-000",
+      "component_id": "calibration-component-000-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-000-2",
+    "campaign_id": "calibration-campaign-000",
+    "case_id": "calibration-000-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-000-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-000-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "673e2f9a029f1ee112b35ee16ea595548ea8e69c1a1207e11250c3aef188bf5f",
+      "timestamp": "2026-01-01T04:00:00+00:00"
+    },
+    "inspection_time": "2026-01-01T04:00:00+00:00",
+    "lineage_id": "calibration-component-000-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-000-4.json",
+      "sha256": "10a335294a1e7a4bf521dc89e82a38d46ecadd329702103d00d5ff3eb3331d3a"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-000",
+      "component_id": "calibration-component-000-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-000-2",
+    "campaign_id": "calibration-campaign-000",
+    "case_id": "calibration-000-5",
+    "ground_truth_status": "uncertain",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-000-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-000-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "8e5d5d515fc05a673a0961b73a8fc5614235f361d3d767fcb3daf0abbf62de9e",
+      "timestamp": "2026-01-01T05:00:00+00:00"
+    },
+    "inspection_time": "2026-01-01T05:00:00+00:00",
+    "lineage_id": "calibration-component-000-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-000-5.json",
+      "sha256": "1b3c5f9e2087ae47a02ad2b456c4ac013e0ec6b90a157d6f32862d1662be0c4e"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-000",
+      "component_id": "calibration-component-000-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-000-3",
+    "campaign_id": "calibration-campaign-000",
+    "case_id": "calibration-000-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-000-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-000-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "0d0c104f240fc8f2e34e1eb5faa94f8ce60f60069257ac23cd33dc18afc91c9d",
+      "timestamp": "2026-01-01T06:00:00+00:00"
+    },
+    "inspection_time": "2026-01-01T06:00:00+00:00",
+    "lineage_id": "calibration-component-000-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-000-6.json",
+      "sha256": "ca03668063bc19925972c4d0fab5fc2166c4c94280227a2bff4e7f0873878468"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-000",
+      "component_id": "calibration-component-000-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-000-3",
+    "campaign_id": "calibration-campaign-000",
+    "case_id": "calibration-000-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-000-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-000-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "6c7feb36340e50acfa60f2cbd53ad937aff3438a3afa750ef3f456ddb91f3a99",
+      "timestamp": "2026-01-01T07:00:00+00:00"
+    },
+    "inspection_time": "2026-01-01T07:00:00+00:00",
+    "lineage_id": "calibration-component-000-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-000-7.json",
+      "sha256": "1f7f1cb7fda35a16eff7221fc61db06da4735a519bd81c7fa0e4572843dc8b7b"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-001",
+      "component_id": "calibration-component-001-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-001-0",
+    "campaign_id": "calibration-campaign-001",
+    "case_id": "calibration-001-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-001-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-001-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "53914c23a565d56c8550c0318d64e0538e6707a2e943b12702caa604cd6887d2",
+      "timestamp": "2026-01-02T00:00:00+00:00"
+    },
+    "inspection_time": "2026-01-02T00:00:00+00:00",
+    "lineage_id": "calibration-component-001-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-001-0.json",
+      "sha256": "f8f1cfe57a2a342e4484b040292b90723ff85298181e3fef2a7c7b0d678dc916"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-001",
+      "component_id": "calibration-component-001-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-001-0",
+    "campaign_id": "calibration-campaign-001",
+    "case_id": "calibration-001-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-001-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-001-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "4edd73b897684e325badcbb485d3a5121cb3fba1e506534245894e3c6815500a",
+      "timestamp": "2026-01-02T01:00:00+00:00"
+    },
+    "inspection_time": "2026-01-02T01:00:00+00:00",
+    "lineage_id": "calibration-component-001-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-001-1.json",
+      "sha256": "4f9231f5e77ad39f98120ff2a8bbf3133de4771533a2940b9eeca90d5767f5fb"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-001",
+      "component_id": "calibration-component-001-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-001-1",
+    "campaign_id": "calibration-campaign-001",
+    "case_id": "calibration-001-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-001-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-001-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "60626b95eb5272549ff03f3d89f85c13d7005b1fb832308d9ca0152022a765c5",
+      "timestamp": "2026-01-02T02:00:00+00:00"
+    },
+    "inspection_time": "2026-01-02T02:00:00+00:00",
+    "lineage_id": "calibration-component-001-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-001-2.json",
+      "sha256": "b74bceeb4177e52b61e6055ba3ca21a5917566c41ff7f339df7dee74ab9ff6f6"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-001",
+      "component_id": "calibration-component-001-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-001-1",
+    "campaign_id": "calibration-campaign-001",
+    "case_id": "calibration-001-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-001-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-001-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "74e4886f80f39f9fd4e965ba4ca0da58453597d27c4f76c4b5ab568c1a32cfce",
+      "timestamp": "2026-01-02T03:00:00+00:00"
+    },
+    "inspection_time": "2026-01-02T03:00:00+00:00",
+    "lineage_id": "calibration-component-001-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-001-3.json",
+      "sha256": "a6cf8794a584bf468ec5173437b0e99820a81c0b3e4f6488ef201f1109781f0b"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-001",
+      "component_id": "calibration-component-001-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-001-2",
+    "campaign_id": "calibration-campaign-001",
+    "case_id": "calibration-001-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-001-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-001-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "a021bc3d85eef80db2ac4943565c9f5b09efbbdcf55bb0df68bed2bb44b0202e",
+      "timestamp": "2026-01-02T04:00:00+00:00"
+    },
+    "inspection_time": "2026-01-02T04:00:00+00:00",
+    "lineage_id": "calibration-component-001-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-001-4.json",
+      "sha256": "595d0f1371512b3ba72d2f60db1a11bc82bcdb8eebe0eb00c0396b810c1ba062"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-001",
+      "component_id": "calibration-component-001-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-001-2",
+    "campaign_id": "calibration-campaign-001",
+    "case_id": "calibration-001-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-001-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-001-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "950add957d80dbcbd69e35fe425d9388ecd476c104dac69860b60dfb9df38c2a",
+      "timestamp": "2026-01-02T05:00:00+00:00"
+    },
+    "inspection_time": "2026-01-02T05:00:00+00:00",
+    "lineage_id": "calibration-component-001-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-001-5.json",
+      "sha256": "46a8bc78b57ad2681c95218a8e2e711bec409222cbe36533be1a79b1a6f596cc"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-001",
+      "component_id": "calibration-component-001-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-001-3",
+    "campaign_id": "calibration-campaign-001",
+    "case_id": "calibration-001-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-001-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-001-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "a240382c7faf48cdfb8b200ccbf61a3711945f826b37325151e722c0f059c1f9",
+      "timestamp": "2026-01-02T06:00:00+00:00"
+    },
+    "inspection_time": "2026-01-02T06:00:00+00:00",
+    "lineage_id": "calibration-component-001-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-001-6.json",
+      "sha256": "2e88b30fcc63112c72eadfd932aa5b47504a6b70bd99f068c425ed61ce3aa222"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-001",
+      "component_id": "calibration-component-001-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-001-3",
+    "campaign_id": "calibration-campaign-001",
+    "case_id": "calibration-001-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-001-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-001-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "a139d99e798110d7e7d84c588879fde1bd19c99c52f0cedaf85f297521cce6fa",
+      "timestamp": "2026-01-02T07:00:00+00:00"
+    },
+    "inspection_time": "2026-01-02T07:00:00+00:00",
+    "lineage_id": "calibration-component-001-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-001-7.json",
+      "sha256": "1e00b4d18b97edd925b46149f5efbf05e2c2d64ecd7c83f82dbd846db18d3517"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-002",
+      "component_id": "calibration-component-002-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-002-0",
+    "campaign_id": "calibration-campaign-002",
+    "case_id": "calibration-002-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-002-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-002-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "5f5fcb0d3811dca9f35765fe0fbaaf13f020b2bd7b2e21c5be90ea0b383b78e0",
+      "timestamp": "2026-01-03T00:00:00+00:00"
+    },
+    "inspection_time": "2026-01-03T00:00:00+00:00",
+    "lineage_id": "calibration-component-002-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-002-0.json",
+      "sha256": "90a7f67713fe156e5cf97ee4e4a72f1956c11e1a0b7d79c7636ff2a719b49d55"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-002",
+      "component_id": "calibration-component-002-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-002-0",
+    "campaign_id": "calibration-campaign-002",
+    "case_id": "calibration-002-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-002-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-002-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "05064d7fb923479883932bd63f1ea4bb80f3b5109a3a260789256775e88f0870",
+      "timestamp": "2026-01-03T01:00:00+00:00"
+    },
+    "inspection_time": "2026-01-03T01:00:00+00:00",
+    "lineage_id": "calibration-component-002-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-002-1.json",
+      "sha256": "761a66cef484fe51e63a0224633e267e51cf3fc943c8ec9ef65a423ba20c5682"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-002",
+      "component_id": "calibration-component-002-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-002-1",
+    "campaign_id": "calibration-campaign-002",
+    "case_id": "calibration-002-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-002-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-002-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "829cc2775c48ea8a17eae84556ea6dc90d17ae7c6b910d073ebd063f8009a72b",
+      "timestamp": "2026-01-03T02:00:00+00:00"
+    },
+    "inspection_time": "2026-01-03T02:00:00+00:00",
+    "lineage_id": "calibration-component-002-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-002-2.json",
+      "sha256": "638b159fe1595e39b752a99837b639e5284f891f99e0b4671d8903cdbd0ca05c"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-002",
+      "component_id": "calibration-component-002-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-002-1",
+    "campaign_id": "calibration-campaign-002",
+    "case_id": "calibration-002-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-002-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-002-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "37c3541ecd2f1a952c82d8888f98553d462733525c09c7f866a37b056c6b55bd",
+      "timestamp": "2026-01-03T03:00:00+00:00"
+    },
+    "inspection_time": "2026-01-03T03:00:00+00:00",
+    "lineage_id": "calibration-component-002-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-002-3.json",
+      "sha256": "ae1a84f5a48545610584dfaaafef2d0d0778ed165700d96b337b357684aea319"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-002",
+      "component_id": "calibration-component-002-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-002-2",
+    "campaign_id": "calibration-campaign-002",
+    "case_id": "calibration-002-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-002-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-002-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "74e345e3f982b98c17b6bd5f2f02e1257f96566becc4b8d344aa553d3cf9c85a",
+      "timestamp": "2026-01-03T04:00:00+00:00"
+    },
+    "inspection_time": "2026-01-03T04:00:00+00:00",
+    "lineage_id": "calibration-component-002-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-002-4.json",
+      "sha256": "3fa6d66361ad3fef00ed2d3e9699b83bbe6ccd210cbe6294dd5a88e63495989d"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-002",
+      "component_id": "calibration-component-002-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-002-2",
+    "campaign_id": "calibration-campaign-002",
+    "case_id": "calibration-002-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-002-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-002-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "6c1ba028a3e300c9f8dfd6428c76667da8643a9912ab600341f0846edeccc3ff",
+      "timestamp": "2026-01-03T05:00:00+00:00"
+    },
+    "inspection_time": "2026-01-03T05:00:00+00:00",
+    "lineage_id": "calibration-component-002-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-002-5.json",
+      "sha256": "d71f4c1695b9b76e9dfdc5216f67cfbc5c84f90963d62c771f66a579f99af533"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-002",
+      "component_id": "calibration-component-002-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-002-3",
+    "campaign_id": "calibration-campaign-002",
+    "case_id": "calibration-002-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-002-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-002-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "ae3fec48dee73c5daeca0f3b239dadc1dba87cb4dd3ac32b4152eb81978307cc",
+      "timestamp": "2026-01-03T06:00:00+00:00"
+    },
+    "inspection_time": "2026-01-03T06:00:00+00:00",
+    "lineage_id": "calibration-component-002-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-002-6.json",
+      "sha256": "2369623621c01f0e2a7809ea07ab8d75641fcdeefc32f1e4fc01a35ce0d36aa4"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-002",
+      "component_id": "calibration-component-002-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-002-3",
+    "campaign_id": "calibration-campaign-002",
+    "case_id": "calibration-002-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-002-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-002-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "9cb1d712475cd086b6b3440fe110c1e558b0b07c84a9669327aca8d7f0a38fb4",
+      "timestamp": "2026-01-03T07:00:00+00:00"
+    },
+    "inspection_time": "2026-01-03T07:00:00+00:00",
+    "lineage_id": "calibration-component-002-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-002-7.json",
+      "sha256": "f934db3dd8b05a60f6f8675641c99b940a9ad94946995d2c0aa90badd5d423a9"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-003",
+      "component_id": "calibration-component-003-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-003-0",
+    "campaign_id": "calibration-campaign-003",
+    "case_id": "calibration-003-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-003-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-003-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "b4764f55da9b15ac4a1a40c0541d0140de967f8a6e37a7f07e5375117de179da",
+      "timestamp": "2026-01-04T00:00:00+00:00"
+    },
+    "inspection_time": "2026-01-04T00:00:00+00:00",
+    "lineage_id": "calibration-component-003-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-003-0.json",
+      "sha256": "7a02ddfa62084895a49204dcdfbca388a702cbe721e251f003e3456faf761edf"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-003",
+      "component_id": "calibration-component-003-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-003-0",
+    "campaign_id": "calibration-campaign-003",
+    "case_id": "calibration-003-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-003-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-003-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "78e9a76e5de9224c896f51d13e6b2d7079e78831ebe1da96155a9a48c643c871",
+      "timestamp": "2026-01-04T01:00:00+00:00"
+    },
+    "inspection_time": "2026-01-04T01:00:00+00:00",
+    "lineage_id": "calibration-component-003-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-003-1.json",
+      "sha256": "f858e17a41a1690cee49fc02ddac0ce38e56bc59fb187b365cc21d572e381fc0"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-003",
+      "component_id": "calibration-component-003-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-003-1",
+    "campaign_id": "calibration-campaign-003",
+    "case_id": "calibration-003-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-003-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-003-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "8c947262feb35156effe80b5951cb2313f69ab2ca1fa6091d4e448966d889bf1",
+      "timestamp": "2026-01-04T02:00:00+00:00"
+    },
+    "inspection_time": "2026-01-04T02:00:00+00:00",
+    "lineage_id": "calibration-component-003-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-003-2.json",
+      "sha256": "1ef304fc94761a2ffab9bb7818824399ad95a73077edc8639527a4a0cc35d5f4"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-003",
+      "component_id": "calibration-component-003-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-003-1",
+    "campaign_id": "calibration-campaign-003",
+    "case_id": "calibration-003-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-003-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-003-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "57ba08b5ae1ed9831b0e3f534443af147f0aaacf377685612d8b3b6349c98077",
+      "timestamp": "2026-01-04T03:00:00+00:00"
+    },
+    "inspection_time": "2026-01-04T03:00:00+00:00",
+    "lineage_id": "calibration-component-003-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-003-3.json",
+      "sha256": "e9ef8e7c7c655417eeb54b5237f4151bf51e1ec74a46676136fed44ba987c15b"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-003",
+      "component_id": "calibration-component-003-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-003-2",
+    "campaign_id": "calibration-campaign-003",
+    "case_id": "calibration-003-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-003-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-003-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "77f4793c1a2ffe46f87aab603c4b8a0e7d296dc1ebcab42237be82b822494053",
+      "timestamp": "2026-01-04T04:00:00+00:00"
+    },
+    "inspection_time": "2026-01-04T04:00:00+00:00",
+    "lineage_id": "calibration-component-003-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-003-4.json",
+      "sha256": "b56816c2eedaac54b1ce327d042aacbde63a506ecb1a5585503bdab1eaa71edd"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-003",
+      "component_id": "calibration-component-003-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-003-2",
+    "campaign_id": "calibration-campaign-003",
+    "case_id": "calibration-003-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-003-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-003-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "0a130b31cf03d3ae3d867f343c157742f3bf4972c9fdc23e268d8cff3ddb0d64",
+      "timestamp": "2026-01-04T05:00:00+00:00"
+    },
+    "inspection_time": "2026-01-04T05:00:00+00:00",
+    "lineage_id": "calibration-component-003-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-003-5.json",
+      "sha256": "a3cba8080b4fcebd4abe2127c98aa4cf422b26566e3f172563d076e4a3e3183e"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-003",
+      "component_id": "calibration-component-003-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-003-3",
+    "campaign_id": "calibration-campaign-003",
+    "case_id": "calibration-003-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-003-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-003-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "a021a89b0fc5bcd283beb5f1d3aa6d39cf3965bae7e6b28a2feba8266ac4a246",
+      "timestamp": "2026-01-04T06:00:00+00:00"
+    },
+    "inspection_time": "2026-01-04T06:00:00+00:00",
+    "lineage_id": "calibration-component-003-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-003-6.json",
+      "sha256": "bc39ccf3893b58377cff11e2c3d3faf735970a0643ae4a7e7eee7143d0af9bbd"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-003",
+      "component_id": "calibration-component-003-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-003-3",
+    "campaign_id": "calibration-campaign-003",
+    "case_id": "calibration-003-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-003-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-003-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "843d68186ea71adad07cb40620163fb8dca4142f706d12c116c9904620be1341",
+      "timestamp": "2026-01-04T07:00:00+00:00"
+    },
+    "inspection_time": "2026-01-04T07:00:00+00:00",
+    "lineage_id": "calibration-component-003-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-003-7.json",
+      "sha256": "b3b574037f77a8f84899486d2533bcd8ac5c63a267def96402ab4c2ba06f054c"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-004",
+      "component_id": "calibration-component-004-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-004-0",
+    "campaign_id": "calibration-campaign-004",
+    "case_id": "calibration-004-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-004-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-004-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "94ce0e6e0b00f3a74f7b7a73d8cce40301419c6ed7bc6d584e8a00626881fcbb",
+      "timestamp": "2026-01-05T00:00:00+00:00"
+    },
+    "inspection_time": "2026-01-05T00:00:00+00:00",
+    "lineage_id": "calibration-component-004-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-004-0.json",
+      "sha256": "04c5ac99244bb73facdf48233a8ba40d7a8e6be6117d4efe2cf93b0f57989a4f"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-004",
+      "component_id": "calibration-component-004-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-004-0",
+    "campaign_id": "calibration-campaign-004",
+    "case_id": "calibration-004-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-004-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-004-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "d557e2f1bfbe5c28483a0663d1f9925e995dce0b95cfe47ce9d5a2156392f532",
+      "timestamp": "2026-01-05T01:00:00+00:00"
+    },
+    "inspection_time": "2026-01-05T01:00:00+00:00",
+    "lineage_id": "calibration-component-004-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-004-1.json",
+      "sha256": "c9425897659391414e3497e9bda4860f3873056a12a9763866badd414fbc4d85"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-004",
+      "component_id": "calibration-component-004-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-004-1",
+    "campaign_id": "calibration-campaign-004",
+    "case_id": "calibration-004-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-004-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-004-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "d4016c604cc086f60a77cd074ffb74a96afd4e77e5319afcbf42c84ed1d27692",
+      "timestamp": "2026-01-05T02:00:00+00:00"
+    },
+    "inspection_time": "2026-01-05T02:00:00+00:00",
+    "lineage_id": "calibration-component-004-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-004-2.json",
+      "sha256": "242c4dac42bfc2bbef184a6ab160f219643dcade275399d1ed25931560b9c2fb"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-004",
+      "component_id": "calibration-component-004-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-004-1",
+    "campaign_id": "calibration-campaign-004",
+    "case_id": "calibration-004-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-004-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-004-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "0b9774ab6d07d9e1d08ea8df5ac95a6dd8e8b4f54516f81c409f3ca51d79ce4c",
+      "timestamp": "2026-01-05T03:00:00+00:00"
+    },
+    "inspection_time": "2026-01-05T03:00:00+00:00",
+    "lineage_id": "calibration-component-004-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-004-3.json",
+      "sha256": "335c96349e35591ae5c1189aa72199380eb1b0387b2331c07c056d8adc5bbab3"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-004",
+      "component_id": "calibration-component-004-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-004-2",
+    "campaign_id": "calibration-campaign-004",
+    "case_id": "calibration-004-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-004-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-004-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "d38a8e84efdceaf105884f04913adaa7a522fb4435fb2ee47b136f46fdfab452",
+      "timestamp": "2026-01-05T04:00:00+00:00"
+    },
+    "inspection_time": "2026-01-05T04:00:00+00:00",
+    "lineage_id": "calibration-component-004-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-004-4.json",
+      "sha256": "b9045f5cbdf0fe73c22d0366ff2e976247d7bd6b3670811b3d420fb009d48791"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-004",
+      "component_id": "calibration-component-004-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-004-2",
+    "campaign_id": "calibration-campaign-004",
+    "case_id": "calibration-004-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-004-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-004-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "f9e2ec1921a35e01270a1e3435d68897b604d13e688e08d476cd66c2b9681620",
+      "timestamp": "2026-01-05T05:00:00+00:00"
+    },
+    "inspection_time": "2026-01-05T05:00:00+00:00",
+    "lineage_id": "calibration-component-004-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-004-5.json",
+      "sha256": "d058e73a8fc44e89b893e049111d53bb822f1890286cfe7a879f6e7c26405da2"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-004",
+      "component_id": "calibration-component-004-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-004-3",
+    "campaign_id": "calibration-campaign-004",
+    "case_id": "calibration-004-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-004-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-004-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "07aaf931cf2913774b98213c6b15dde30edc17221058affd12f9111504504f9d",
+      "timestamp": "2026-01-05T06:00:00+00:00"
+    },
+    "inspection_time": "2026-01-05T06:00:00+00:00",
+    "lineage_id": "calibration-component-004-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-004-6.json",
+      "sha256": "7f4803e4da981032ce8909a3067246b940aeb1fec6976a3970e849113ad0ae67"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-004",
+      "component_id": "calibration-component-004-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-004-3",
+    "campaign_id": "calibration-campaign-004",
+    "case_id": "calibration-004-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "calibration-component-004-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-004-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": null,
+      "sha256": "25f0b7df4c84060e2ab84d5c2b9b1a0ad91ac54d43e33bee63fa85e590905b34",
+      "timestamp": "2026-01-05T07:00:00+00:00"
+    },
+    "inspection_time": "2026-01-05T07:00:00+00:00",
+    "lineage_id": "calibration-component-004-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-004-7.json",
+      "sha256": "8b3d01d2afbde8c2d4832c236872026e0b7ef28608c0a9c76c4c9511214202aa"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-005",
+      "component_id": "calibration-component-005-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-005-0",
+    "campaign_id": "calibration-campaign-005",
+    "case_id": "calibration-005-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-005-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-005-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "27c51edd8646c9698d03af628a03c49afcbd633006fa42b6837fb1f8a9249c51",
+      "timestamp": "2026-01-06T00:00:00+00:00"
+    },
+    "inspection_time": "2026-01-06T00:00:00+00:00",
+    "lineage_id": "calibration-component-005-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-005-0.json",
+      "sha256": "f76dae2d2d977e774efba1053635201ac68a61d8870a6e78a77005e3dadc5d59"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-005",
+      "component_id": "calibration-component-005-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-005-0",
+    "campaign_id": "calibration-campaign-005",
+    "case_id": "calibration-005-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-005-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-005-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "c1c601603280411aa5a3d732c94f7859d287dbb2b4ac5be9189498af90238a13",
+      "timestamp": "2026-01-06T01:00:00+00:00"
+    },
+    "inspection_time": "2026-01-06T01:00:00+00:00",
+    "lineage_id": "calibration-component-005-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-005-1.json",
+      "sha256": "139cfeddfe423f2899126980d867ef8622fbedec19e482c5f8e241984e017530"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-005",
+      "component_id": "calibration-component-005-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-005-1",
+    "campaign_id": "calibration-campaign-005",
+    "case_id": "calibration-005-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-005-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-005-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "69db6511bb46e8d5a855c27a1a14688bab18fb67655b80565e054f9a0fbb5cac",
+      "timestamp": "2026-01-06T02:00:00+00:00"
+    },
+    "inspection_time": "2026-01-06T02:00:00+00:00",
+    "lineage_id": "calibration-component-005-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-005-2.json",
+      "sha256": "60190e0da05abdd105b551dfd3c98af7d5f345a4bf0e0274a4db28ccebc724f5"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-005",
+      "component_id": "calibration-component-005-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-005-1",
+    "campaign_id": "calibration-campaign-005",
+    "case_id": "calibration-005-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-005-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-005-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "6493db58d688ef073c380858998f19e5ee0d58c6d87a7edbbeecdd3b79cf3282",
+      "timestamp": "2026-01-06T03:00:00+00:00"
+    },
+    "inspection_time": "2026-01-06T03:00:00+00:00",
+    "lineage_id": "calibration-component-005-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-005-3.json",
+      "sha256": "94b18c2845d1127bbbf14a772452c37c03600cc35204a93b2c59558ce7776849"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-005",
+      "component_id": "calibration-component-005-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-005-2",
+    "campaign_id": "calibration-campaign-005",
+    "case_id": "calibration-005-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-005-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-005-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "fff3b215eb6f937ef86240c78d8b8eb14e60ece921d9280bce2052a834ab83f9",
+      "timestamp": "2026-01-06T04:00:00+00:00"
+    },
+    "inspection_time": "2026-01-06T04:00:00+00:00",
+    "lineage_id": "calibration-component-005-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-005-4.json",
+      "sha256": "de8d2b7748743511db2f4ad1f0a6251e0928b64599898c9606e5ea3b5913c362"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-005",
+      "component_id": "calibration-component-005-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-005-2",
+    "campaign_id": "calibration-campaign-005",
+    "case_id": "calibration-005-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-005-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-005-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "0ecb09cfac45be5e43a990b9b9ec611bddef361f512f74a7fcd8fc231bada7ac",
+      "timestamp": "2026-01-06T05:00:00+00:00"
+    },
+    "inspection_time": "2026-01-06T05:00:00+00:00",
+    "lineage_id": "calibration-component-005-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-005-5.json",
+      "sha256": "d49d44dcf642a7bd2f01ee805a7fac123be5f2baf7224264566b33e3ff998d01"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-005",
+      "component_id": "calibration-component-005-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-005-3",
+    "campaign_id": "calibration-campaign-005",
+    "case_id": "calibration-005-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "calibration-component-005-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-005-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": null,
+      "sha256": "28c3dda854205a878fa416222e58a5f7e9dfa75fb4a6806c5064ab56eb7d730d",
+      "timestamp": "2026-01-06T06:00:00+00:00"
+    },
+    "inspection_time": "2026-01-06T06:00:00+00:00",
+    "lineage_id": "calibration-component-005-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-005-6.json",
+      "sha256": "bb053d00909110274d25244702cadeb32406aebaf4eb92064627b9f050283e9f"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-005",
+      "component_id": "calibration-component-005-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-005-3",
+    "campaign_id": "calibration-campaign-005",
+    "case_id": "calibration-005-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-005-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-005-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "b85e54f7158f36239bf13b078dbdedf9d033028e2dfc9a7c9bebcff6d284c69a",
+      "timestamp": "2026-01-06T07:00:00+00:00"
+    },
+    "inspection_time": "2026-01-06T07:00:00+00:00",
+    "lineage_id": "calibration-component-005-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-005-7.json",
+      "sha256": "ec4ff998bd42be24bd74e9bd715c032e47953ebd224d05175082df4a71588ec5"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-006",
+      "component_id": "calibration-component-006-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-006-0",
+    "campaign_id": "calibration-campaign-006",
+    "case_id": "calibration-006-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-006-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-006-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "fc8741afd2faa21b94d7d98d497e573e463c33c0b452fe87e880dc0530c7fc1c",
+      "timestamp": "2026-01-07T00:00:00+00:00"
+    },
+    "inspection_time": "2026-01-07T00:00:00+00:00",
+    "lineage_id": "calibration-component-006-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-006-0.json",
+      "sha256": "ac27e33b0d3aeab2b43df8a72f0986634e2f84dbaaca9a329516d8ff303410a9"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-006",
+      "component_id": "calibration-component-006-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-006-0",
+    "campaign_id": "calibration-campaign-006",
+    "case_id": "calibration-006-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-006-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-006-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "3633873543bf65e74961f6ca70955afa8cb2f93d2c46031424155ac0f999a519",
+      "timestamp": "2026-01-07T01:00:00+00:00"
+    },
+    "inspection_time": "2026-01-07T01:00:00+00:00",
+    "lineage_id": "calibration-component-006-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-006-1.json",
+      "sha256": "234fcbc5c4bfa5e33158374e366311cbbb43683b53584ced59110c9ac3bfef65"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-006",
+      "component_id": "calibration-component-006-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-006-1",
+    "campaign_id": "calibration-campaign-006",
+    "case_id": "calibration-006-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-006-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-006-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "6a4e2145bd2ec91f8d3e25d8051cb99fc1f15c52c0fe9a824da0cf848fbe2acd",
+      "timestamp": "2026-01-07T02:00:00+00:00"
+    },
+    "inspection_time": "2026-01-07T02:00:00+00:00",
+    "lineage_id": "calibration-component-006-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-006-2.json",
+      "sha256": "efd52c3ac0da8fd95bfd3ff00b9bb9c5cda07f6bb522f8a4c0ad3b9d1e8c1a12"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-006",
+      "component_id": "calibration-component-006-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-006-1",
+    "campaign_id": "calibration-campaign-006",
+    "case_id": "calibration-006-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-006-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-006-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "3801f103fc375c8ab5cbf8380b0e7c4fe35c8299561d54ee87008c81ec82bd50",
+      "timestamp": "2026-01-07T03:00:00+00:00"
+    },
+    "inspection_time": "2026-01-07T03:00:00+00:00",
+    "lineage_id": "calibration-component-006-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-006-3.json",
+      "sha256": "a23de565dc43e0839343ca5b1dd3b8f2a2a127b34684c15ccf7a5bd53ffd9e87"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-006",
+      "component_id": "calibration-component-006-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-006-2",
+    "campaign_id": "calibration-campaign-006",
+    "case_id": "calibration-006-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-006-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-006-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "5c34443dca4c728b9081aaa51e02e303d4d234b6b48443c7280ee0a38811b75e",
+      "timestamp": "2026-01-07T04:00:00+00:00"
+    },
+    "inspection_time": "2026-01-07T04:00:00+00:00",
+    "lineage_id": "calibration-component-006-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-006-4.json",
+      "sha256": "bee5ccefbd26a4a772852b555903d5576aa1fb216d61fae1526b7045bdb73ff2"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-006",
+      "component_id": "calibration-component-006-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-006-2",
+    "campaign_id": "calibration-campaign-006",
+    "case_id": "calibration-006-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "calibration-component-006-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-006-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": null,
+      "sha256": "275a224f7fd4ae0de615632848fdbd5b0c3bf6149df121840d2c3d15b1b1f0f3",
+      "timestamp": "2026-01-07T05:00:00+00:00"
+    },
+    "inspection_time": "2026-01-07T05:00:00+00:00",
+    "lineage_id": "calibration-component-006-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-006-5.json",
+      "sha256": "ad4ba70e071fce2910f7450d9f8280b548d4a378e5c74c1dcc456e2772966c34"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-006",
+      "component_id": "calibration-component-006-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-006-3",
+    "campaign_id": "calibration-campaign-006",
+    "case_id": "calibration-006-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-006-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-006-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "b8f70d9a2c5c3720907742d2106ded67107eaadeccbb27b2e819ffb44b6b658e",
+      "timestamp": "2026-01-07T06:00:00+00:00"
+    },
+    "inspection_time": "2026-01-07T06:00:00+00:00",
+    "lineage_id": "calibration-component-006-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-006-6.json",
+      "sha256": "b26e3e6c12b63434d0ac39866e64487003a759ff5910b152386369ae8d440be2"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-006",
+      "component_id": "calibration-component-006-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-006-3",
+    "campaign_id": "calibration-campaign-006",
+    "case_id": "calibration-006-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-006-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-006-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "ba0122fc51a2c0c2ac6ec0649435ae0176411f8b9feb72be96df7aa086afb96f",
+      "timestamp": "2026-01-07T07:00:00+00:00"
+    },
+    "inspection_time": "2026-01-07T07:00:00+00:00",
+    "lineage_id": "calibration-component-006-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-006-7.json",
+      "sha256": "804900d35d0a95ea4885c71e50c4e048009e52acefd9637914f8550e86b72057"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-007",
+      "component_id": "calibration-component-007-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-007-0",
+    "campaign_id": "calibration-campaign-007",
+    "case_id": "calibration-007-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-007-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-007-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "6bc82200e751b087b164bff061e4cbb6c5b84ae772893aa8b2325dbddd48f2a4",
+      "timestamp": "2026-01-08T00:00:00+00:00"
+    },
+    "inspection_time": "2026-01-08T00:00:00+00:00",
+    "lineage_id": "calibration-component-007-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-007-0.json",
+      "sha256": "f4f7ede68a1bbc167f290f844e1b02766920642884964ab00bac7b9b054bc85b"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-007",
+      "component_id": "calibration-component-007-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-007-0",
+    "campaign_id": "calibration-campaign-007",
+    "case_id": "calibration-007-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-007-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-007-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "2e216c85dfe41bf825bb8c8a9cc43d2808571f102b75e46677f0692f66bd1a98",
+      "timestamp": "2026-01-08T01:00:00+00:00"
+    },
+    "inspection_time": "2026-01-08T01:00:00+00:00",
+    "lineage_id": "calibration-component-007-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-007-1.json",
+      "sha256": "0a37db3de25d13205e2f55fd74af73c34d157b71c2b730771585b8282f3c8ba1"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-007",
+      "component_id": "calibration-component-007-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-007-1",
+    "campaign_id": "calibration-campaign-007",
+    "case_id": "calibration-007-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-007-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-007-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "ed39c6282234993090183d72087c3cfcb364904a2e4232453f69fafce164e345",
+      "timestamp": "2026-01-08T02:00:00+00:00"
+    },
+    "inspection_time": "2026-01-08T02:00:00+00:00",
+    "lineage_id": "calibration-component-007-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-007-2.json",
+      "sha256": "2982766a4e9316e4db0b77f53b34409e1df7845a792a0ed37cb47bed6a30f614"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-007",
+      "component_id": "calibration-component-007-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-007-1",
+    "campaign_id": "calibration-campaign-007",
+    "case_id": "calibration-007-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-007-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-007-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "7cfa89cb7ab04394e089782bed58c7f500865c5f835772e4541f9df0e044ecc6",
+      "timestamp": "2026-01-08T03:00:00+00:00"
+    },
+    "inspection_time": "2026-01-08T03:00:00+00:00",
+    "lineage_id": "calibration-component-007-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-007-3.json",
+      "sha256": "fce4eb86a50a9cc882d991145fa04d70c613a9e5bed48ca8cfa6175f888dde3e"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-007",
+      "component_id": "calibration-component-007-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-007-2",
+    "campaign_id": "calibration-campaign-007",
+    "case_id": "calibration-007-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "calibration-component-007-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-007-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": null,
+      "sha256": "db48fbcd1806e668726fb6f7e626737b9a7a77b0125d025130e0af7cf5bb9328",
+      "timestamp": "2026-01-08T04:00:00+00:00"
+    },
+    "inspection_time": "2026-01-08T04:00:00+00:00",
+    "lineage_id": "calibration-component-007-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-007-4.json",
+      "sha256": "7baf4f74217afc45e9dc40da0a44ced72654ea603c85c4d52b2c2a88c047a259"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-007",
+      "component_id": "calibration-component-007-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-007-2",
+    "campaign_id": "calibration-campaign-007",
+    "case_id": "calibration-007-5",
+    "ground_truth_status": "uncertain",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-007-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-007-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "01767945e80b2c8a7cf2db9a5c27d8a10cfd375c22e7a3888c91037d77eb449b",
+      "timestamp": "2026-01-08T05:00:00+00:00"
+    },
+    "inspection_time": "2026-01-08T05:00:00+00:00",
+    "lineage_id": "calibration-component-007-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-007-5.json",
+      "sha256": "0b9628fad065927979cab7d6d72e206e20223db27175f3f213a73b5fc1b2745f"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-007",
+      "component_id": "calibration-component-007-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-007-3",
+    "campaign_id": "calibration-campaign-007",
+    "case_id": "calibration-007-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-007-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-007-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "3b32fcab921f53b8c29159166c65fd9fa008591ad1ed73981ff6e05ab8e3c22f",
+      "timestamp": "2026-01-08T06:00:00+00:00"
+    },
+    "inspection_time": "2026-01-08T06:00:00+00:00",
+    "lineage_id": "calibration-component-007-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-007-6.json",
+      "sha256": "b41fbee0881056c879bb0d6e877e8262fb1932cf225b172d8266c0b6687d003a"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "calibration-uas-007",
+      "component_id": "calibration-component-007-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "calibration-component-007-3",
+    "campaign_id": "calibration-campaign-007",
+    "case_id": "calibration-007-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "calibration-component-007-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/calibration-007-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "e451299bbffbc9f7673069c1ea07f8d5560f106c8e3872f1a66f66d282edb322",
+      "timestamp": "2026-01-08T07:00:00+00:00"
+    },
+    "inspection_time": "2026-01-08T07:00:00+00:00",
+    "lineage_id": "calibration-component-007-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "calibration",
+    "telemetry": {
+      "path": "data/telemetry/calibration-007-7.json",
+      "sha256": "93ceb674a9a63a21170485dbd436405dee9e14fbcd70dfbd56a7f60a5beb3e07"
+    }
+  }
+]

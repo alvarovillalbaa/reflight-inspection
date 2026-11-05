@@ -1,0 +1,2450 @@
+[
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-000",
+      "component_id": "threshold-component-000-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-000-0",
+    "campaign_id": "threshold-campaign-000",
+    "case_id": "threshold-000-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "threshold-component-000-0",
+      "configuration": "wrong-v0",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-000-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": null,
+      "sha256": "c295ff53a4527442683042fd2aa99b9d5d6eff39ab78e368bfe0aec1bc0327bd",
+      "timestamp": "2026-07-20T00:00:00+00:00"
+    },
+    "inspection_time": "2026-07-20T00:00:00+00:00",
+    "lineage_id": "threshold-component-000-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-000-0.json",
+      "sha256": "b7211248b7caeb74097df85e301d19ea3aaa7c914054a25545abe5a9827ba32e"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-000",
+      "component_id": "threshold-component-000-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-000-0",
+    "campaign_id": "threshold-campaign-000",
+    "case_id": "threshold-000-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-000-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-000-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "0682eee76590c886e587520e61dc15bc9069fbb95c0d5db9b4c9a7d08bc4ad49",
+      "timestamp": "2026-07-20T01:00:00+00:00"
+    },
+    "inspection_time": "2026-07-20T01:00:00+00:00",
+    "lineage_id": "threshold-component-000-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-000-1.json",
+      "sha256": "62b7ab033e872d2e8a5bcd3d0881e7655f526b51d032cec16e4b16f6660951ee"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-000",
+      "component_id": "threshold-component-000-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-000-1",
+    "campaign_id": "threshold-campaign-000",
+    "case_id": "threshold-000-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-000-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-000-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "94e33c656a08ed432402b2b52d58d9abcc4dac8d0ca2deaf19546a56fd2a41a5",
+      "timestamp": "2026-07-20T02:00:00+00:00"
+    },
+    "inspection_time": "2026-07-20T02:00:00+00:00",
+    "lineage_id": "threshold-component-000-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-000-2.json",
+      "sha256": "82f2c7e4ed3f117417a0d900a03db4225708de77a3635f7f0d58f6f2552ccff3"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-000",
+      "component_id": "threshold-component-000-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-000-1",
+    "campaign_id": "threshold-campaign-000",
+    "case_id": "threshold-000-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-000-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-000-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "bafbe48dd4f92a84bae961e6fadfd8627d8209fd99c8b698b51d83d278fca028",
+      "timestamp": "2026-07-20T03:00:00+00:00"
+    },
+    "inspection_time": "2026-07-20T03:00:00+00:00",
+    "lineage_id": "threshold-component-000-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-000-3.json",
+      "sha256": "810c5289f88831a2b60add025edfb8b872e53102aef5b18bb76a88a0cd371930"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-000",
+      "component_id": "threshold-component-000-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-000-2",
+    "campaign_id": "threshold-campaign-000",
+    "case_id": "threshold-000-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-000-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-000-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "43ea22163b94e986624805cc38fe3954dc8d023ef77d6ae423935cd7d82c9f2c",
+      "timestamp": "2026-07-20T04:00:00+00:00"
+    },
+    "inspection_time": "2026-07-20T04:00:00+00:00",
+    "lineage_id": "threshold-component-000-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-000-4.json",
+      "sha256": "9bb9111e7ace45c771ba892080e0738ba09ebcc388b5c0125a95c2b0a0c38a38"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-000",
+      "component_id": "threshold-component-000-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-000-2",
+    "campaign_id": "threshold-campaign-000",
+    "case_id": "threshold-000-5",
+    "ground_truth_status": "uncertain",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-000-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-000-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "caf9205fb6aa99b389738eac731b10dff9d4b18bd2dd8acb88dada2f9724ec0c",
+      "timestamp": "2026-07-20T05:00:00+00:00"
+    },
+    "inspection_time": "2026-07-20T05:00:00+00:00",
+    "lineage_id": "threshold-component-000-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-000-5.json",
+      "sha256": "2ce5588f1d614d48742a9ffcbacad7dd527749444dab5eb3c28c8118d3e119cf"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-000",
+      "component_id": "threshold-component-000-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-000-3",
+    "campaign_id": "threshold-campaign-000",
+    "case_id": "threshold-000-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-000-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-000-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "3cce8a9d9007e118a10d32c47620483db97f5611373ce86d4825f4714556d45d",
+      "timestamp": "2026-07-20T06:00:00+00:00"
+    },
+    "inspection_time": "2026-07-20T06:00:00+00:00",
+    "lineage_id": "threshold-component-000-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-000-6.json",
+      "sha256": "518acd3c01083d30774dc591db3924720370e7ca61cf97fdc5b80da69b6e879e"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-000",
+      "component_id": "threshold-component-000-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-000-3",
+    "campaign_id": "threshold-campaign-000",
+    "case_id": "threshold-000-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-000-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-000-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "d28f33e975084bc50db50b79863ffeec71d89ec0db7638eb27c7850c606e83d5",
+      "timestamp": "2026-07-20T07:00:00+00:00"
+    },
+    "inspection_time": "2026-07-20T07:00:00+00:00",
+    "lineage_id": "threshold-component-000-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-000-7.json",
+      "sha256": "988f04d2c34a84a4cb1964efdb5110143e15844bf6d9e0d4e058a7b160f13ceb"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-001",
+      "component_id": "threshold-component-001-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-001-0",
+    "campaign_id": "threshold-campaign-001",
+    "case_id": "threshold-001-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-001-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-001-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "f7660ebc63bd24642d87eae2872f1db572e217f0105dcc2ded319a7013d5283d",
+      "timestamp": "2026-07-21T00:00:00+00:00"
+    },
+    "inspection_time": "2026-07-21T00:00:00+00:00",
+    "lineage_id": "threshold-component-001-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-001-0.json",
+      "sha256": "1b32d47fb410dd2807521c0f43ee3cf1ee686def6b3e48720c8326bbeba9405d"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-001",
+      "component_id": "threshold-component-001-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-001-0",
+    "campaign_id": "threshold-campaign-001",
+    "case_id": "threshold-001-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-001-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-001-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "4442109a934b66688b9c733f99f900737c26d35a05ce029ba4c1c1c7b54044ec",
+      "timestamp": "2026-07-21T01:00:00+00:00"
+    },
+    "inspection_time": "2026-07-21T01:00:00+00:00",
+    "lineage_id": "threshold-component-001-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-001-1.json",
+      "sha256": "d68d6053a483a5aeb39d65747140bdb0f07ac509158e2538247d3b28750f1a43"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-001",
+      "component_id": "threshold-component-001-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-001-1",
+    "campaign_id": "threshold-campaign-001",
+    "case_id": "threshold-001-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-001-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-001-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "9581da093864bebef6fe526fc0971c4a072a891edd8a438339f95d34e94b72ba",
+      "timestamp": "2026-07-21T02:00:00+00:00"
+    },
+    "inspection_time": "2026-07-21T02:00:00+00:00",
+    "lineage_id": "threshold-component-001-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-001-2.json",
+      "sha256": "577b16ef7ec3519e173776f17fa2584aed2e4037fd99739c62f9a53529a40bfb"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-001",
+      "component_id": "threshold-component-001-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-001-1",
+    "campaign_id": "threshold-campaign-001",
+    "case_id": "threshold-001-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-001-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-001-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "290baa1806deaaa783c0c5b89a48b5babe9f2e2a50674e3560200e2d06f19f6c",
+      "timestamp": "2026-07-21T03:00:00+00:00"
+    },
+    "inspection_time": "2026-07-21T03:00:00+00:00",
+    "lineage_id": "threshold-component-001-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-001-3.json",
+      "sha256": "7392c3167f93a00bb5df543d6812e6058f115cbc03b798537c53814f5fc0e4e6"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-001",
+      "component_id": "threshold-component-001-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-001-2",
+    "campaign_id": "threshold-campaign-001",
+    "case_id": "threshold-001-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-001-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-001-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "73f04e760e707d97b6f5831eb65582e7cbbe66a4684d07f1804e2ef28b6977ba",
+      "timestamp": "2026-07-21T04:00:00+00:00"
+    },
+    "inspection_time": "2026-07-21T04:00:00+00:00",
+    "lineage_id": "threshold-component-001-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-001-4.json",
+      "sha256": "66be664136bfc9867ae7954cf22f307a86b535402c47f4920855a9ad6cff3d2f"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-001",
+      "component_id": "threshold-component-001-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-001-2",
+    "campaign_id": "threshold-campaign-001",
+    "case_id": "threshold-001-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-001-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-001-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "6a9fc72f6074b593ef6a57d17242b6ac97cde4cd47b42b955de65db8810c3158",
+      "timestamp": "2026-07-21T05:00:00+00:00"
+    },
+    "inspection_time": "2026-07-21T05:00:00+00:00",
+    "lineage_id": "threshold-component-001-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-001-5.json",
+      "sha256": "c0d2e6a2b5d16f871847ec06e13a3e69794814c452a45de79993473523bd74b2"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-001",
+      "component_id": "threshold-component-001-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-001-3",
+    "campaign_id": "threshold-campaign-001",
+    "case_id": "threshold-001-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-001-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-001-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "cfa429d7491eb3606a27efd068b6d52441e591a2d60322c5b38b9f86bb41137e",
+      "timestamp": "2026-07-21T06:00:00+00:00"
+    },
+    "inspection_time": "2026-07-21T06:00:00+00:00",
+    "lineage_id": "threshold-component-001-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-001-6.json",
+      "sha256": "14d145c6e4e28206f167313f754cb326eecc7da4893a22ab9f5b2bcdc0bb7d8d"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-001",
+      "component_id": "threshold-component-001-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-001-3",
+    "campaign_id": "threshold-campaign-001",
+    "case_id": "threshold-001-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-001-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-001-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "baffafea3eeffc7b1ef695bf198b7909ae91e96da7055c1a4d113d2ab74da6b4",
+      "timestamp": "2026-07-21T07:00:00+00:00"
+    },
+    "inspection_time": "2026-07-21T07:00:00+00:00",
+    "lineage_id": "threshold-component-001-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-001-7.json",
+      "sha256": "b8874bb1e2ecd86366185886a835dce0276c7f8a65693d03f70b1e35fe5879e6"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-002",
+      "component_id": "threshold-component-002-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-002-0",
+    "campaign_id": "threshold-campaign-002",
+    "case_id": "threshold-002-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-002-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-002-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "021aaff2cfe91274414dbb21ce153fc36c1771db2a6e681dd8886c44c6fb25c3",
+      "timestamp": "2026-07-22T00:00:00+00:00"
+    },
+    "inspection_time": "2026-07-22T00:00:00+00:00",
+    "lineage_id": "threshold-component-002-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-002-0.json",
+      "sha256": "ff53a2150deccbb842e833510e0a67808cd355acd6191d3ebcabfebcbabccb28"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-002",
+      "component_id": "threshold-component-002-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-002-0",
+    "campaign_id": "threshold-campaign-002",
+    "case_id": "threshold-002-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-002-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-002-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "a1da170e28e0a75910162a08db33f7b72ffe7e0a1c6cbaddb0653931f780ce33",
+      "timestamp": "2026-07-22T01:00:00+00:00"
+    },
+    "inspection_time": "2026-07-22T01:00:00+00:00",
+    "lineage_id": "threshold-component-002-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-002-1.json",
+      "sha256": "e2e017c9ca005957ff3926f74dff00947a8aee08c46b02cd48f728675de9ccb2"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-002",
+      "component_id": "threshold-component-002-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-002-1",
+    "campaign_id": "threshold-campaign-002",
+    "case_id": "threshold-002-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-002-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-002-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "4229c401b07eb0a53f104c64049071529bd05a2710ee29018fbf367f3b540fd5",
+      "timestamp": "2026-07-22T02:00:00+00:00"
+    },
+    "inspection_time": "2026-07-22T02:00:00+00:00",
+    "lineage_id": "threshold-component-002-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-002-2.json",
+      "sha256": "885078bc030c917bbf27620a12cabee07d512c3e05a7e465b077b96778c6d73b"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-002",
+      "component_id": "threshold-component-002-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-002-1",
+    "campaign_id": "threshold-campaign-002",
+    "case_id": "threshold-002-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-002-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-002-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "41466a84416409c77f3c3553f39dac09ac50ae77af62e12bac10fc09998cc8e0",
+      "timestamp": "2026-07-22T03:00:00+00:00"
+    },
+    "inspection_time": "2026-07-22T03:00:00+00:00",
+    "lineage_id": "threshold-component-002-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-002-3.json",
+      "sha256": "455fafd577723099d1eb3214a4bc307a5576f3e68f53c19ecde568b1bb961854"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-002",
+      "component_id": "threshold-component-002-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-002-2",
+    "campaign_id": "threshold-campaign-002",
+    "case_id": "threshold-002-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-002-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-002-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "97d633ae43de0831f9eb1dbe06c0e131ac742a824845a608fc38ca0f675a4bb1",
+      "timestamp": "2026-07-22T04:00:00+00:00"
+    },
+    "inspection_time": "2026-07-22T04:00:00+00:00",
+    "lineage_id": "threshold-component-002-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-002-4.json",
+      "sha256": "e24e2be3adfbcabad31aef5012ac56a05ab12f6828e0636a872724124212e6ce"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-002",
+      "component_id": "threshold-component-002-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-002-2",
+    "campaign_id": "threshold-campaign-002",
+    "case_id": "threshold-002-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-002-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-002-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "e382f0586cb69e9da182ab3d297602b1f6b11cb4bb8c8feb1ff0ce8fd934a255",
+      "timestamp": "2026-07-22T05:00:00+00:00"
+    },
+    "inspection_time": "2026-07-22T05:00:00+00:00",
+    "lineage_id": "threshold-component-002-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-002-5.json",
+      "sha256": "047cf5e8a8aa05fc04ec8e7c64520ec0ea533d4ae0edd9af32bfbfb150317f28"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-002",
+      "component_id": "threshold-component-002-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-002-3",
+    "campaign_id": "threshold-campaign-002",
+    "case_id": "threshold-002-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-002-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-002-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "813dcd0f5c7de24ff1fbb2c7439d6a117265c467087b0cf79ed10e266106e31c",
+      "timestamp": "2026-07-22T06:00:00+00:00"
+    },
+    "inspection_time": "2026-07-22T06:00:00+00:00",
+    "lineage_id": "threshold-component-002-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-002-6.json",
+      "sha256": "5d2833539b8fc8f4d8335fc4e171670e5ec37ad24c5bcfc00d9f05412c52e71f"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-002",
+      "component_id": "threshold-component-002-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-002-3",
+    "campaign_id": "threshold-campaign-002",
+    "case_id": "threshold-002-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-002-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-002-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "72cf3d07ebfa6cf57a9153642fd0b830f3e2853a1c9e684b2141735b330ead40",
+      "timestamp": "2026-07-22T07:00:00+00:00"
+    },
+    "inspection_time": "2026-07-22T07:00:00+00:00",
+    "lineage_id": "threshold-component-002-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-002-7.json",
+      "sha256": "42d2ca7701b19d9c25dbc7a8d7aa9dc8ec68b09ebfc90c77eb989934df261ab1"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-003",
+      "component_id": "threshold-component-003-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-003-0",
+    "campaign_id": "threshold-campaign-003",
+    "case_id": "threshold-003-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-003-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-003-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "25dd0ec7d037c931c83b3702e5e661b5187063c6020515139f20695851c3113d",
+      "timestamp": "2026-07-23T00:00:00+00:00"
+    },
+    "inspection_time": "2026-07-23T00:00:00+00:00",
+    "lineage_id": "threshold-component-003-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-003-0.json",
+      "sha256": "ce510f9f9973be648cb7d17acc254adbb278404ff54ffcd584da3b351877f30d"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-003",
+      "component_id": "threshold-component-003-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-003-0",
+    "campaign_id": "threshold-campaign-003",
+    "case_id": "threshold-003-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-003-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-003-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "74ce1eed5ab4152b5f8cc1d3fb425c45bd6d3d49c69a1e9958fada170015dcbf",
+      "timestamp": "2026-07-23T01:00:00+00:00"
+    },
+    "inspection_time": "2026-07-23T01:00:00+00:00",
+    "lineage_id": "threshold-component-003-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-003-1.json",
+      "sha256": "bf28b6c342cf6060bf98142751ebf943609b8b57c29de71cd5e8bddd326f41d0"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-003",
+      "component_id": "threshold-component-003-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-003-1",
+    "campaign_id": "threshold-campaign-003",
+    "case_id": "threshold-003-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-003-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-003-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "6d4765d3231bbd2768f80974a23bb37cc88fcc51802212ee196c5ed8fddc4af5",
+      "timestamp": "2026-07-23T02:00:00+00:00"
+    },
+    "inspection_time": "2026-07-23T02:00:00+00:00",
+    "lineage_id": "threshold-component-003-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-003-2.json",
+      "sha256": "2c476935e353caf19d10687c0d7d5081e87e6b507f71c4e06e73858ffdb80c4b"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-003",
+      "component_id": "threshold-component-003-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-003-1",
+    "campaign_id": "threshold-campaign-003",
+    "case_id": "threshold-003-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-003-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-003-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "5bda290b1f209202a34dec74a1b2739951622111473d1434624306cee7ac9615",
+      "timestamp": "2026-07-23T03:00:00+00:00"
+    },
+    "inspection_time": "2026-07-23T03:00:00+00:00",
+    "lineage_id": "threshold-component-003-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-003-3.json",
+      "sha256": "7b4f146561068f4abf54a12259db16e9232376717ac86d4ed021e9f8899467d4"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-003",
+      "component_id": "threshold-component-003-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-003-2",
+    "campaign_id": "threshold-campaign-003",
+    "case_id": "threshold-003-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-003-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-003-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "f42e37ee5a0db719037c64120739e91093e3bc860901d44c91244ccabaa21699",
+      "timestamp": "2026-07-23T04:00:00+00:00"
+    },
+    "inspection_time": "2026-07-23T04:00:00+00:00",
+    "lineage_id": "threshold-component-003-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-003-4.json",
+      "sha256": "657cd51fc95aed6d89b59e62ae5a1471775410da6ff26807d7f911d8c459b549"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-003",
+      "component_id": "threshold-component-003-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-003-2",
+    "campaign_id": "threshold-campaign-003",
+    "case_id": "threshold-003-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-003-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-003-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "ba03a9e1616938d618656ba2626fa91fa0679d02c6a54da0602d690bc5fa7ff6",
+      "timestamp": "2026-07-23T05:00:00+00:00"
+    },
+    "inspection_time": "2026-07-23T05:00:00+00:00",
+    "lineage_id": "threshold-component-003-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-003-5.json",
+      "sha256": "9e62278df3d7c1f60f0fc13451e476438430e324e4b9eaf3b8f9667aaf14b89c"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-003",
+      "component_id": "threshold-component-003-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-003-3",
+    "campaign_id": "threshold-campaign-003",
+    "case_id": "threshold-003-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-003-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-003-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "06331568a518f1b596e5aaa6496dbf8e8b6f4c83b9899da46361a8c7716b97b9",
+      "timestamp": "2026-07-23T06:00:00+00:00"
+    },
+    "inspection_time": "2026-07-23T06:00:00+00:00",
+    "lineage_id": "threshold-component-003-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-003-6.json",
+      "sha256": "92638210b50c4adafbedec85e9091eac46d3fcdd9ebce24fbbf0e029ec03badb"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-003",
+      "component_id": "threshold-component-003-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-003-3",
+    "campaign_id": "threshold-campaign-003",
+    "case_id": "threshold-003-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-003-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-003-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "707a4635efb69ced4cfafd4d3dbe5697205e8e6752d0c9ba59510ff2bceac3cb",
+      "timestamp": "2026-07-23T07:00:00+00:00"
+    },
+    "inspection_time": "2026-07-23T07:00:00+00:00",
+    "lineage_id": "threshold-component-003-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-003-7.json",
+      "sha256": "c399fa7e054cf7fcbebce4deae773000d08a00705979391b7d73be848d37bb8e"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-004",
+      "component_id": "threshold-component-004-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-004-0",
+    "campaign_id": "threshold-campaign-004",
+    "case_id": "threshold-004-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-004-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-004-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "db38ee5431ae83532fd3ba18d2158c789466a06fc26e887f2717c78c04a8b8ac",
+      "timestamp": "2026-07-24T00:00:00+00:00"
+    },
+    "inspection_time": "2026-07-24T00:00:00+00:00",
+    "lineage_id": "threshold-component-004-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-004-0.json",
+      "sha256": "828f183b9f6965357168785a60e0aa4e6d9ddc68fb4668cd2abcb65483ad6c8f"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-004",
+      "component_id": "threshold-component-004-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-004-0",
+    "campaign_id": "threshold-campaign-004",
+    "case_id": "threshold-004-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-004-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-004-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "f3e9d93283f2d5d61012a7e34b3021a2834e8863d7461ed90640b5c0db9e6344",
+      "timestamp": "2026-07-24T01:00:00+00:00"
+    },
+    "inspection_time": "2026-07-24T01:00:00+00:00",
+    "lineage_id": "threshold-component-004-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-004-1.json",
+      "sha256": "d6eea42b112cf8c4ce4f7cc451bae164e2a150639b323cfdac7a3fbd6477ca88"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-004",
+      "component_id": "threshold-component-004-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-004-1",
+    "campaign_id": "threshold-campaign-004",
+    "case_id": "threshold-004-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-004-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-004-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "a90bc52ebc73b907aca4ec9a2a45a39aca5e29181a3ca659d6924df9e96caf1e",
+      "timestamp": "2026-07-24T02:00:00+00:00"
+    },
+    "inspection_time": "2026-07-24T02:00:00+00:00",
+    "lineage_id": "threshold-component-004-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-004-2.json",
+      "sha256": "2a7cb655e1d2b310cbc331db30fb3c32cae4a8c2c7e399741bc44433cde6b4aa"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-004",
+      "component_id": "threshold-component-004-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-004-1",
+    "campaign_id": "threshold-campaign-004",
+    "case_id": "threshold-004-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-004-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-004-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "838b1d804197cbb51c24ef6ab9e26a4f7fb3105db6cb5f9ab3ecb0f880b27c70",
+      "timestamp": "2026-07-24T03:00:00+00:00"
+    },
+    "inspection_time": "2026-07-24T03:00:00+00:00",
+    "lineage_id": "threshold-component-004-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-004-3.json",
+      "sha256": "12b51b81380b93b1c3937e9d6b7ecd428e3d7d4179c522b2525dc2efb7c032d7"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-004",
+      "component_id": "threshold-component-004-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-004-2",
+    "campaign_id": "threshold-campaign-004",
+    "case_id": "threshold-004-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-004-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-004-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "c460d40a2eedc95f508b1db1b858f176ec706a30899e609e13c1aaa1e1561336",
+      "timestamp": "2026-07-24T04:00:00+00:00"
+    },
+    "inspection_time": "2026-07-24T04:00:00+00:00",
+    "lineage_id": "threshold-component-004-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-004-4.json",
+      "sha256": "34cb85b27396605b4bca7e1e99741982ce07db041166aa9ccb95efaaf6f15e58"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-004",
+      "component_id": "threshold-component-004-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-004-2",
+    "campaign_id": "threshold-campaign-004",
+    "case_id": "threshold-004-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-004-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-004-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "2182b85f66eda02d245ac5a63ed911f95f63fef6e9604c9da6e0640d82fd22c5",
+      "timestamp": "2026-07-24T05:00:00+00:00"
+    },
+    "inspection_time": "2026-07-24T05:00:00+00:00",
+    "lineage_id": "threshold-component-004-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-004-5.json",
+      "sha256": "1a4011a287a87643f719bd7e1913986afdc677dcd042d415b9686d2987c937cb"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-004",
+      "component_id": "threshold-component-004-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-004-3",
+    "campaign_id": "threshold-campaign-004",
+    "case_id": "threshold-004-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-004-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-004-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "e747403054e4c63d7b8f0986f710e13cf7411441ac6c040536097d0c418c8ff4",
+      "timestamp": "2026-07-24T06:00:00+00:00"
+    },
+    "inspection_time": "2026-07-24T06:00:00+00:00",
+    "lineage_id": "threshold-component-004-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-004-6.json",
+      "sha256": "ed094b9fb2a1b897cf8cc4042b37aea0d8d68caa69ee084cd1c13b45ce06708f"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-004",
+      "component_id": "threshold-component-004-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-004-3",
+    "campaign_id": "threshold-campaign-004",
+    "case_id": "threshold-004-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "threshold-component-004-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-004-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": null,
+      "sha256": "8e80fc418a309ac2e4e6bcc77cb4fb8123f5ac5e90729ae85df7a87213133fc4",
+      "timestamp": "2026-07-24T07:00:00+00:00"
+    },
+    "inspection_time": "2026-07-24T07:00:00+00:00",
+    "lineage_id": "threshold-component-004-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-004-7.json",
+      "sha256": "a50b7100fb1489db6cba4e921119ffdff36a808f9a54906172b7bb220aa66ece"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-005",
+      "component_id": "threshold-component-005-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-005-0",
+    "campaign_id": "threshold-campaign-005",
+    "case_id": "threshold-005-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-005-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-005-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "cff7da90f661051b1f75fa2873ab172a0bcae23973836a85510acbe0a424cae9",
+      "timestamp": "2026-07-25T00:00:00+00:00"
+    },
+    "inspection_time": "2026-07-25T00:00:00+00:00",
+    "lineage_id": "threshold-component-005-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-005-0.json",
+      "sha256": "52a762dcca0f9277def3e627d9b45d7aa07aba3ef5ae3774f0cd28f8e9852eb0"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-005",
+      "component_id": "threshold-component-005-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-005-0",
+    "campaign_id": "threshold-campaign-005",
+    "case_id": "threshold-005-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-005-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-005-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "e53b5366294ac0f75e131d4a2f8785c03f883012904809fba44a63ad36f2b835",
+      "timestamp": "2026-07-25T01:00:00+00:00"
+    },
+    "inspection_time": "2026-07-25T01:00:00+00:00",
+    "lineage_id": "threshold-component-005-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-005-1.json",
+      "sha256": "1558860d1a4051888c4b6b95dd88114c845704c7a54ed218084b5691a298bf29"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-005",
+      "component_id": "threshold-component-005-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-005-1",
+    "campaign_id": "threshold-campaign-005",
+    "case_id": "threshold-005-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-005-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-005-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "a219dfdc7f8a7902e2cbebfe885d3554642f5eb22332801f6ca74f1cc65d95e9",
+      "timestamp": "2026-07-25T02:00:00+00:00"
+    },
+    "inspection_time": "2026-07-25T02:00:00+00:00",
+    "lineage_id": "threshold-component-005-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-005-2.json",
+      "sha256": "5355ad614531a97767ba42e85eec8e47a439b67618c99538a94abf370a8eab70"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-005",
+      "component_id": "threshold-component-005-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-005-1",
+    "campaign_id": "threshold-campaign-005",
+    "case_id": "threshold-005-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-005-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-005-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "df1d30d66434f7a4a9a24551944466ac914646c1a0a6e6aeab7c62079e4203e4",
+      "timestamp": "2026-07-25T03:00:00+00:00"
+    },
+    "inspection_time": "2026-07-25T03:00:00+00:00",
+    "lineage_id": "threshold-component-005-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-005-3.json",
+      "sha256": "338e58dfb557152272d88b55d53ca930b95bf8ef20664fa0b4e025b7997a0c0d"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-005",
+      "component_id": "threshold-component-005-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-005-2",
+    "campaign_id": "threshold-campaign-005",
+    "case_id": "threshold-005-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-005-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-005-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "15edb058b18b2255c2140ec69916072f9a8a4e464e327642dd10ec136bcee017",
+      "timestamp": "2026-07-25T04:00:00+00:00"
+    },
+    "inspection_time": "2026-07-25T04:00:00+00:00",
+    "lineage_id": "threshold-component-005-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-005-4.json",
+      "sha256": "5636a098fbd20ff0de6df276b390dfbd35420aef58c3108f1e52a4d009c6e12b"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-005",
+      "component_id": "threshold-component-005-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-005-2",
+    "campaign_id": "threshold-campaign-005",
+    "case_id": "threshold-005-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-005-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-005-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "a979582e29c265c547addb60ba38ad4d9371f2aa021ec947729de981567e2caa",
+      "timestamp": "2026-07-25T05:00:00+00:00"
+    },
+    "inspection_time": "2026-07-25T05:00:00+00:00",
+    "lineage_id": "threshold-component-005-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-005-5.json",
+      "sha256": "f52471331a6c2d7891ae654d7586ed97a38b847c8cf243fe06769f2f500365e3"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-005",
+      "component_id": "threshold-component-005-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-005-3",
+    "campaign_id": "threshold-campaign-005",
+    "case_id": "threshold-005-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "threshold-component-005-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-005-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": null,
+      "sha256": "b8480f7647cfd9d29552893415c8aa36847e44eac2f553f2dc65535cc337234d",
+      "timestamp": "2026-07-25T06:00:00+00:00"
+    },
+    "inspection_time": "2026-07-25T06:00:00+00:00",
+    "lineage_id": "threshold-component-005-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-005-6.json",
+      "sha256": "bb29b3b8481dc32d63f69f56205a372e7e2b08728e508553740b64bb9e0e7ffd"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-005",
+      "component_id": "threshold-component-005-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-005-3",
+    "campaign_id": "threshold-campaign-005",
+    "case_id": "threshold-005-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-005-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-005-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "0c7aa6770081a03d6d5d892ecc4a93c2a9562499023022e3e9936798372ec428",
+      "timestamp": "2026-07-25T07:00:00+00:00"
+    },
+    "inspection_time": "2026-07-25T07:00:00+00:00",
+    "lineage_id": "threshold-component-005-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-005-7.json",
+      "sha256": "74b18b50ae75403751628a687892bf8683e92deba79c43800e0fa564ba89b5e4"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-006",
+      "component_id": "threshold-component-006-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-006-0",
+    "campaign_id": "threshold-campaign-006",
+    "case_id": "threshold-006-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-006-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-006-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "f946ac4e8145652f119002f267e6189badbe0cddd8ac4e8c5ddcf769e1e62ac4",
+      "timestamp": "2026-07-26T00:00:00+00:00"
+    },
+    "inspection_time": "2026-07-26T00:00:00+00:00",
+    "lineage_id": "threshold-component-006-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-006-0.json",
+      "sha256": "b40d52df716deceeac6ba43d286a600b876809c1ca1748fa87392062796445c4"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-006",
+      "component_id": "threshold-component-006-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-006-0",
+    "campaign_id": "threshold-campaign-006",
+    "case_id": "threshold-006-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-006-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-006-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "981946935846568fbfabe5b5a25a6bf75148981c4b8b3a058f51bcf715d98a75",
+      "timestamp": "2026-07-26T01:00:00+00:00"
+    },
+    "inspection_time": "2026-07-26T01:00:00+00:00",
+    "lineage_id": "threshold-component-006-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-006-1.json",
+      "sha256": "17bdeff736e034f67d7935bcc8ac18bd974294be662965b0482ca1766cf55131"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-006",
+      "component_id": "threshold-component-006-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-006-1",
+    "campaign_id": "threshold-campaign-006",
+    "case_id": "threshold-006-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-006-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-006-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "99a918f93d32f3415fb62ec89be59bfd6f56ba139ee2c1e442b1507c7117552b",
+      "timestamp": "2026-07-26T02:00:00+00:00"
+    },
+    "inspection_time": "2026-07-26T02:00:00+00:00",
+    "lineage_id": "threshold-component-006-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-006-2.json",
+      "sha256": "dd781aa398f87423bd3c6dbb8c3ad6c69a9eac470842a6690ddfd3be551a272b"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-006",
+      "component_id": "threshold-component-006-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-006-1",
+    "campaign_id": "threshold-campaign-006",
+    "case_id": "threshold-006-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-006-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-006-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "5f2e4a48f4a7a5fa289218c9ace44ba7a57ee79b2ccde04ba2c8c4c5d8c89e7c",
+      "timestamp": "2026-07-26T03:00:00+00:00"
+    },
+    "inspection_time": "2026-07-26T03:00:00+00:00",
+    "lineage_id": "threshold-component-006-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-006-3.json",
+      "sha256": "22a3aea4578a313ac50d9409d934fe5d262b46aed2ee8dec830948e0c22e8cf6"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-006",
+      "component_id": "threshold-component-006-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-006-2",
+    "campaign_id": "threshold-campaign-006",
+    "case_id": "threshold-006-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-006-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-006-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "2fc32f8e66c3ba3f59d2f4dbdebc65b616ee5d514b85beeb197fd44b305aadbf",
+      "timestamp": "2026-07-26T04:00:00+00:00"
+    },
+    "inspection_time": "2026-07-26T04:00:00+00:00",
+    "lineage_id": "threshold-component-006-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-006-4.json",
+      "sha256": "96a54e83f6abc18377cea1a585784987fce9cbdd38513e987312759de0ea3cb3"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-006",
+      "component_id": "threshold-component-006-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-006-2",
+    "campaign_id": "threshold-campaign-006",
+    "case_id": "threshold-006-5",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "threshold-component-006-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-006-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": null,
+      "sha256": "a4d4992613663c5fbe8285b61dde2f4236863e6f72f7cacb0b042b057f61acba",
+      "timestamp": "2026-07-26T05:00:00+00:00"
+    },
+    "inspection_time": "2026-07-26T05:00:00+00:00",
+    "lineage_id": "threshold-component-006-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-006-5.json",
+      "sha256": "ad0be46abf0c160eec5342203e8686a87bfa2823dbd75e35730bafafa0a26013"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-006",
+      "component_id": "threshold-component-006-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-006-3",
+    "campaign_id": "threshold-campaign-006",
+    "case_id": "threshold-006-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-006-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-006-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "7b435e4c457946e887cf816ff32698012780c85f7310c6b3b70e91bd8f8f5bd3",
+      "timestamp": "2026-07-26T06:00:00+00:00"
+    },
+    "inspection_time": "2026-07-26T06:00:00+00:00",
+    "lineage_id": "threshold-component-006-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-006-6.json",
+      "sha256": "58edb127b7cbcd60d5f9dc66162a97537eedfb214a4114180675da8eb1744f25"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-006",
+      "component_id": "threshold-component-006-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-006-3",
+    "campaign_id": "threshold-campaign-006",
+    "case_id": "threshold-006-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-006-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-006-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "15b842b732cc2a26aea8466e0292e49d6ea96998f61ca83a8a3fa1a4f7853d99",
+      "timestamp": "2026-07-26T07:00:00+00:00"
+    },
+    "inspection_time": "2026-07-26T07:00:00+00:00",
+    "lineage_id": "threshold-component-006-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-006-7.json",
+      "sha256": "ae0ca0b2fba0a4dcde011fb30289b3bd4cf36b5c1ab163e2563fb4ca76c66c44"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-007",
+      "component_id": "threshold-component-007-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-007-0",
+    "campaign_id": "threshold-campaign-007",
+    "case_id": "threshold-007-0",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-007-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-007-0.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "31601a76786362d86478b788154d4f48e23158b94af89adb0475501af8843761",
+      "timestamp": "2026-07-27T00:00:00+00:00"
+    },
+    "inspection_time": "2026-07-27T00:00:00+00:00",
+    "lineage_id": "threshold-component-007-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-007-0.json",
+      "sha256": "c3d89dc60dacc435fcd13deef8d0c81cf7f9d8b73b283dc731cac2dde228c901"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-007",
+      "component_id": "threshold-component-007-0",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-007-0",
+    "campaign_id": "threshold-campaign-007",
+    "case_id": "threshold-007-1",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-007-0",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-007-1.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "40b4ef9619ace3dfbc4c54c9493469c1173a74b06e42d88bc27999a05db95fe3",
+      "timestamp": "2026-07-27T01:00:00+00:00"
+    },
+    "inspection_time": "2026-07-27T01:00:00+00:00",
+    "lineage_id": "threshold-component-007-0",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-007-1.json",
+      "sha256": "7e15f7ebb1b14f24c44f21e3d66acfd89a8918d6f41fd4c29fd42ee5d2a62c02"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-007",
+      "component_id": "threshold-component-007-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-007-1",
+    "campaign_id": "threshold-campaign-007",
+    "case_id": "threshold-007-2",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-007-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-007-2.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "753f071b026102029bb93ab47036ec129fdcade53074331e39c68d37fb4140b1",
+      "timestamp": "2026-07-27T02:00:00+00:00"
+    },
+    "inspection_time": "2026-07-27T02:00:00+00:00",
+    "lineage_id": "threshold-component-007-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-007-2.json",
+      "sha256": "ebbe32c2f92b1798b738e9916a432cef4e5b5a4533cbfd91936e52979d016f01"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-007",
+      "component_id": "threshold-component-007-1",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-007-1",
+    "campaign_id": "threshold-campaign-007",
+    "case_id": "threshold-007-3",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-007-1",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-007-3.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "311eb73255f462ca728f8e77dfc4622fffe9dbcd72ca4040f904a2e846e339fb",
+      "timestamp": "2026-07-27T03:00:00+00:00"
+    },
+    "inspection_time": "2026-07-27T03:00:00+00:00",
+    "lineage_id": "threshold-component-007-1",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-007-3.json",
+      "sha256": "ebf0ece0894ca5c50d3e08f73cfbd935828ba36f6e9b56942a1e27d64ac5008c"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-007",
+      "component_id": "threshold-component-007-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-007-2",
+    "campaign_id": "threshold-campaign-007",
+    "case_id": "threshold-007-4",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": null,
+      "camera": "camera-A",
+      "component_id": "threshold-component-007-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-007-4.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": null,
+      "sha256": "a08dc619134217ab45bacbaa2b883026f09b059d57cd20928e2d5278fa0c2b19",
+      "timestamp": "2026-07-27T04:00:00+00:00"
+    },
+    "inspection_time": "2026-07-27T04:00:00+00:00",
+    "lineage_id": "threshold-component-007-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-007-4.json",
+      "sha256": "76e8daecba2478422cdd31bdc207892b123532bd698004166dec0b911db4dd41"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-007",
+      "component_id": "threshold-component-007-2",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-007-2",
+    "campaign_id": "threshold-campaign-007",
+    "case_id": "threshold-007-5",
+    "ground_truth_status": "uncertain",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-007-2",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-007-5.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "f4897c144e57c60a1be8441677ddd9a2fb18a2d7cbc59e03c4460eed19fddd95",
+      "timestamp": "2026-07-27T05:00:00+00:00"
+    },
+    "inspection_time": "2026-07-27T05:00:00+00:00",
+    "lineage_id": "threshold-component-007-2",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-007-5.json",
+      "sha256": "177bc6873ad9b8fbefb2622344d2d90534e9cc2c5c910f768d5151b45b01b1ea"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-007",
+      "component_id": "threshold-component-007-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-007-3",
+    "campaign_id": "threshold-campaign-007",
+    "case_id": "threshold-007-6",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-007-3",
+      "configuration": "cover-v1",
+      "coverage": "partial",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-007-6.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [
+        "occluded"
+      ],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "47bfeb3a10b326cdce3ce53544e33a4ef0f5c412cc1eb43a9be43f6aa753d1ca",
+      "timestamp": "2026-07-27T06:00:00+00:00"
+    },
+    "inspection_time": "2026-07-27T06:00:00+00:00",
+    "lineage_id": "threshold-component-007-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-007-6.json",
+      "sha256": "4fa343aea015d86da053c6c158bcaaf518cbc197566c0d7d6123d5958e8fbb5e"
+    }
+  },
+  {
+    "asset": {
+      "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+      "asset_id": "threshold-uas-007",
+      "component_id": "threshold-component-007-3",
+      "configuration": "cover-v1",
+      "material": "aluminum-surrogate",
+      "replacement_events": [],
+      "service_history": []
+    },
+    "augmentation_parent": "threshold-component-007-3",
+    "campaign_id": "threshold-campaign-007",
+    "case_id": "threshold-007-7",
+    "ground_truth_status": "resolved",
+    "image": {
+      "calibration_ref": "synthetic-grid-v1",
+      "camera": "camera-A",
+      "component_id": "threshold-component-007-3",
+      "configuration": "cover-v1",
+      "coverage": "declared_surface_complete",
+      "lighting": "diffuse",
+      "path": "data/images/threshold-007-7.pgm",
+      "pose": "normal_surface",
+      "quality_flags": [],
+      "scale_m_per_pixel": 0.0005,
+      "sha256": "9a273a97a816d9ff53738b010ae482fe5f6ccb39b84bb429cacde18e0049fba1",
+      "timestamp": "2026-07-27T07:00:00+00:00"
+    },
+    "inspection_time": "2026-07-27T07:00:00+00:00",
+    "lineage_id": "threshold-component-007-3",
+    "procedure_ref": "urn:ae07:research-checklist:v1",
+    "schema_version": "ae07-case-v1",
+    "split": "threshold",
+    "telemetry": {
+      "path": "data/telemetry/threshold-007-7.json",
+      "sha256": "b10d3be100c160cfdef66a6edc996b57a3a82d14ad7394d887d49851b3267a96"
+    }
+  }
+]

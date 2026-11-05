@@ -1,0 +1,4557 @@
+{
+  "accounting": {
+    "attempted": 1280,
+    "case_count": 256,
+    "failed": 0,
+    "independent_campaigns": 32,
+    "scheduled": 1280,
+    "unattempted": 0
+  },
+  "arms": {
+    "checklist": {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "brier": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.90625,
+          0.9765625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.9453125
+      },
+      "document_review_units_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          4.7734375,
+          4.91796875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 4.84375
+      },
+      "failed": 0,
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.25
+      },
+      "false_regions_per_inspection": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.0390625,
+          0.078125
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.05859375
+      },
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 160,
+        "interval": [
+          0.4123437500000001,
+          0.525
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.46875
+      },
+      "packet_completeness_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.7109375,
+          0.77734375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.74609375
+      },
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      },
+      "unflagged_significant_referral_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0234375,
+          0.09375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0546875
+      },
+      "unresolved_significant_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0234375,
+          0.09375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0546875
+      },
+      "unrouted_missed_significant_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      }
+    },
+    "multimodal": {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.12075941262685874,
+          0.14370336472163003
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.1316697577705414
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "document_review_units_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          4.44140625,
+          4.5430664062499995
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 4.4921875
+      },
+      "failed": 0,
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "false_regions_per_inspection": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 160,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "packet_completeness_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.7109375,
+          0.77734375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.74609375
+      },
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.22265625,
+          0.2890625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.25390625
+      },
+      "unflagged_significant_referral_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.3203125,
+          0.4140625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.3671875
+      },
+      "unresolved_significant_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      },
+      "unrouted_missed_significant_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.5859375,
+          0.6796875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6328125
+      }
+    },
+    "telemetry": {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.10346995360282424,
+          0.13770394919758994
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.1186394459404132
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.03125,
+          0.1171875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0703125
+      },
+      "document_review_units_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          4.44140625,
+          4.5430664062499995
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 4.4921875
+      },
+      "failed": 0,
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.1169921875000002,
+          0.1953125
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.15625
+      },
+      "false_regions_per_inspection": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 160,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "packet_completeness_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.7109375,
+          0.77734375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.74609375
+      },
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.29296875,
+          0.375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.33203125
+      },
+      "unflagged_significant_referral_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.2734375,
+          0.375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.3203125
+      },
+      "unresolved_significant_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.8828125,
+          0.96875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.9296875
+      },
+      "unrouted_missed_significant_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.5546875,
+          0.65625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.609375
+      }
+    },
+    "uncertainty": {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.4686523437500001,
+          0.74609375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.609375
+      },
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.12075941262685874,
+          0.14370336472163003
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.1316697577705414
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "document_review_units_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          4.44140625,
+          4.5430664062499995
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 4.4921875
+      },
+      "failed": 0,
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "false_regions_per_inspection": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 160,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "packet_completeness_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.7109375,
+          0.77734375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.74609375
+      },
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.58984375,
+          0.80859375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.703125
+      },
+      "unflagged_significant_referral_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.578125,
+          0.8046875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6953125
+      },
+      "unresolved_significant_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      },
+      "unrouted_missed_significant_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.1953125,
+          0.421875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.3046875
+      }
+    },
+    "visual": {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.21507396703540085,
+          0.26113989875243876
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.2373564101885983
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.4765625,
+          0.5390625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.5078125
+      },
+      "document_review_units_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          4.80078125,
+          4.9453125
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 4.875
+      },
+      "failed": 0,
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.078125,
+          0.15625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.1171875
+      },
+      "false_regions_per_inspection": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.0390625,
+          0.078125
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.05859375
+      },
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 160,
+        "interval": [
+          0.46875,
+          0.56875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.51875
+      },
+      "packet_completeness_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.7109375,
+          0.77734375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.74609375
+      },
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 256,
+        "interval": [
+          0.46875,
+          0.546875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.5078125
+      },
+      "unflagged_significant_referral_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.25,
+          0.29707031249999893
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.2734375
+      },
+      "unresolved_significant_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.4609375,
+          0.5234375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.4921875
+      },
+      "unrouted_missed_significant_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.1875,
+          0.25
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.21875
+      }
+    }
+  },
+  "calibration_bins": [
+    {
+      "arm": "checklist",
+      "bin": 0,
+      "count": 0,
+      "mean_probability": null,
+      "observed_frequency": null,
+      "out_of_domain_count": 0
+    },
+    {
+      "arm": "checklist",
+      "bin": 1,
+      "count": 0,
+      "mean_probability": null,
+      "observed_frequency": null,
+      "out_of_domain_count": 0
+    },
+    {
+      "arm": "checklist",
+      "bin": 2,
+      "count": 0,
+      "mean_probability": null,
+      "observed_frequency": null,
+      "out_of_domain_count": 0
+    },
+    {
+      "arm": "checklist",
+      "bin": 3,
+      "count": 0,
+      "mean_probability": null,
+      "observed_frequency": null,
+      "out_of_domain_count": 0
+    },
+    {
+      "arm": "checklist",
+      "bin": 4,
+      "count": 0,
+      "mean_probability": null,
+      "observed_frequency": null,
+      "out_of_domain_count": 0
+    },
+    {
+      "arm": "visual",
+      "bin": 0,
+      "count": 0,
+      "mean_probability": null,
+      "observed_frequency": null,
+      "out_of_domain_count": 0
+    },
+    {
+      "arm": "visual",
+      "bin": 1,
+      "count": 187,
+      "mean_probability": 0.3597234902830312,
+      "observed_frequency": 0.39572192513368987,
+      "out_of_domain_count": 100
+    },
+    {
+      "arm": "visual",
+      "bin": 2,
+      "count": 0,
+      "mean_probability": null,
+      "observed_frequency": null,
+      "out_of_domain_count": 0
+    },
+    {
+      "arm": "visual",
+      "bin": 3,
+      "count": 31,
+      "mean_probability": 0.75,
+      "observed_frequency": 1,
+      "out_of_domain_count": 21
+    },
+    {
+      "arm": "visual",
+      "bin": 4,
+      "count": 38,
+      "mean_probability": 0.8377192982456141,
+      "observed_frequency": 0.6052631578947368,
+      "out_of_domain_count": 7
+    },
+    {
+      "arm": "telemetry",
+      "bin": 0,
+      "count": 92,
+      "mean_probability": 0.07554347826086956,
+      "observed_frequency": 0.043478260869565216,
+      "out_of_domain_count": 46
+    },
+    {
+      "arm": "telemetry",
+      "bin": 1,
+      "count": 0,
+      "mean_probability": null,
+      "observed_frequency": null,
+      "out_of_domain_count": 0
+    },
+    {
+      "arm": "telemetry",
+      "bin": 2,
+      "count": 85,
+      "mean_probability": 0.5714285714285714,
+      "observed_frequency": 0.6235294117647059,
+      "out_of_domain_count": 48
+    },
+    {
+      "arm": "telemetry",
+      "bin": 3,
+      "count": 35,
+      "mean_probability": 0.75,
+      "observed_frequency": 0.7714285714285715,
+      "out_of_domain_count": 14
+    },
+    {
+      "arm": "telemetry",
+      "bin": 4,
+      "count": 44,
+      "mean_probability": 0.9444444444444444,
+      "observed_frequency": 1,
+      "out_of_domain_count": 20
+    },
+    {
+      "arm": "multimodal",
+      "bin": 0,
+      "count": 65,
+      "mean_probability": 0.09714285714285714,
+      "observed_frequency": 0.015384615384615385,
+      "out_of_domain_count": 36
+    },
+    {
+      "arm": "multimodal",
+      "bin": 1,
+      "count": 44,
+      "mean_probability": 0.3,
+      "observed_frequency": 0.2727272727272727,
+      "out_of_domain_count": 16
+    },
+    {
+      "arm": "multimodal",
+      "bin": 2,
+      "count": 0,
+      "mean_probability": null,
+      "observed_frequency": null,
+      "out_of_domain_count": 0
+    },
+    {
+      "arm": "multimodal",
+      "bin": 3,
+      "count": 115,
+      "mean_probability": 0.7096774193548387,
+      "observed_frequency": 0.7217391304347827,
+      "out_of_domain_count": 59
+    },
+    {
+      "arm": "multimodal",
+      "bin": 4,
+      "count": 32,
+      "mean_probability": 0.9090909090909091,
+      "observed_frequency": 1,
+      "out_of_domain_count": 17
+    },
+    {
+      "arm": "uncertainty",
+      "bin": 0,
+      "count": 65,
+      "mean_probability": 0.09714285714285714,
+      "observed_frequency": 0.015384615384615385,
+      "out_of_domain_count": 36
+    },
+    {
+      "arm": "uncertainty",
+      "bin": 1,
+      "count": 44,
+      "mean_probability": 0.3,
+      "observed_frequency": 0.2727272727272727,
+      "out_of_domain_count": 16
+    },
+    {
+      "arm": "uncertainty",
+      "bin": 2,
+      "count": 0,
+      "mean_probability": null,
+      "observed_frequency": null,
+      "out_of_domain_count": 0
+    },
+    {
+      "arm": "uncertainty",
+      "bin": 3,
+      "count": 115,
+      "mean_probability": 0.7096774193548387,
+      "observed_frequency": 0.7217391304347827,
+      "out_of_domain_count": 59
+    },
+    {
+      "arm": "uncertainty",
+      "bin": 4,
+      "count": 32,
+      "mean_probability": 0.9090909090909091,
+      "observed_frequency": 1,
+      "out_of_domain_count": 17
+    }
+  ],
+  "evidence_class": "synthetic_fixture",
+  "hypotheses": {
+    "H1": {
+      "contrasts": [
+        {
+          "a": "multimodal",
+          "b": "visual",
+          "confidence_level": 0.975,
+          "difference": -0.5078125,
+          "domain": "all",
+          "independent_campaigns": 32,
+          "interval": [
+            -0.546875,
+            -0.46875
+          ],
+          "metric": "component_sensitivity"
+        },
+        {
+          "a": "multimodal",
+          "b": "telemetry",
+          "confidence_level": 0.975,
+          "difference": -0.0703125,
+          "domain": "all",
+          "independent_campaigns": 32,
+          "interval": [
+            -0.125,
+            -0.0234375
+          ],
+          "metric": "component_sensitivity"
+        }
+      ],
+      "fixed_false_call_budget_met_on_test": false,
+      "useful_superiority": false
+    },
+    "H2": {
+      "interpretation": "routing proxy only; no reviewer defect-detection outcome",
+      "referral_contrast": {
+        "a": "uncertainty",
+        "b": "multimodal",
+        "confidence_level": 0.95,
+        "difference": -0.625,
+        "domain": "shifted",
+        "independent_campaigns": 16,
+        "interval": [
+          -0.6875,
+          -0.5625
+        ],
+        "metric": "unrouted_missed_significant_fraction"
+      }
+    },
+    "H3": {
+      "grounding": "all successful packets independently regenerated; deliberate edits tested separately",
+      "human_documentation_time": "not_measured"
+    }
+  },
+  "limitations": [
+    "Selected synthetic mixture; no physical POD, a90/95 or measured human savings",
+    "Bootstrap may be degenerate in deterministic strata; no rare-event reliability bound",
+    "OOD calibration numbers retained diagnostically, explicitly inapplicable",
+    "Telemetry has no defect localization",
+    "No independent qualified label assessment"
+  ],
+  "strata": [
+    {
+      "abstention_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "checklist",
+      "brier": {
+        "campaigns": 16,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "component_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.90625,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.953125
+      },
+      "factor": "domain",
+      "false_call_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.25
+      },
+      "level": "nominal",
+      "localized_defect_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 80,
+        "interval": [
+          0.6,
+          0.6375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6125
+      },
+      "n": 128,
+      "review_fraction_estimate": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "checklist",
+      "brier": {
+        "campaigns": 16,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "component_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.890625,
+          0.984375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.9375
+      },
+      "factor": "domain",
+      "false_call_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.25
+      },
+      "level": "shifted",
+      "localized_defect_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 80,
+        "interval": [
+          0.275,
+          0.375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.325
+      },
+      "n": 128,
+      "review_fraction_estimate": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "checklist",
+      "brier": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.84375,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.9375
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "faint",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.09375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.03125
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "checklist",
+      "brier": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "minor",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "checklist",
+      "brier": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.3333333333333333
+      },
+      "level": "negative",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 96,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "checklist",
+      "brier": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.75,
+          0.96875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.875
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "occluded",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "checklist",
+      "brier": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.953125,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.984375
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "visible",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.6770833333333334,
+          0.8645833333333334
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.7708333333333334
+      },
+      "n": 64,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "checklist",
+      "brier": {
+        "campaigns": 26,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "component_sensitivity": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.8018627450980393,
+          0.9770216701902747
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.8913043478260869
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 26,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "4_to_6mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.1338516746411484,
+          0.32608695652173914
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.2391304347826087
+      },
+      "n": 46,
+      "review_fraction_estimate": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "checklist",
+      "brier": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "below_4mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "checklist",
+      "brier": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.3333333333333333
+      },
+      "level": "none",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 96,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "checklist",
+      "brier": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.9418604651162791,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.975609756097561
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "over_6mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 114,
+        "interval": [
+          0.4860810810810811,
+          0.6403508771929824
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.5614035087719298
+      },
+      "n": 82,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "visual",
+      "brier": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.1916827507625271,
+          0.23213644021823668
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.21071408321471063
+      },
+      "component_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.5074218750000001,
+          0.59375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.546875
+      },
+      "factor": "domain",
+      "false_call_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0625,
+          0.1875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.125
+      },
+      "level": "nominal",
+      "localized_defect_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 80,
+        "interval": [
+          0.6059375000000001,
+          0.675
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6375
+      },
+      "n": 128,
+      "review_fraction_estimate": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.48027343750000007,
+          0.5859375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.53125
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "visual",
+      "brier": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.22873340573154208,
+          0.29954020811644855
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.26399873716248595
+      },
+      "component_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.421875,
+          0.5
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.46875
+      },
+      "factor": "domain",
+      "false_call_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.046875,
+          0.171875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.109375
+      },
+      "level": "shifted",
+      "localized_defect_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 80,
+        "interval": [
+          0.35,
+          0.45
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.4
+      },
+      "n": 128,
+      "review_fraction_estimate": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.4375,
+          0.53125
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.484375
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "visual",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.37051796735574066,
+          0.4556142177275432
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.41242382696311725
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.21875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.09375
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "faint",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.21875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.09375
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0625,
+          0.2976562499999993
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.15625
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "visual",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.08561793575252827,
+          0.1242177275431291
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.10667236763831053
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "minor",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.15625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0625
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "visual",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.20311725411461432,
+          0.26523908277700664
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.2370018879304647
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.09375,
+          0.20833333333333334
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.15625
+      },
+      "level": "negative",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 96,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.21875,
+          0.375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.2916666666666667
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "visual",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.37180249851279,
+          0.37180249851279
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.37180249851279
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "occluded",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "visual",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0827333563633787,
+          0.22289155505952385
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.1484734623015873
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.921875,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.96875
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "visible",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.7604166666666666,
+          0.90625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.8333333333333334
+      },
+      "n": 64,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.953125,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.984375
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "visual",
+      "brier": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.2982999189012727,
+          0.3949481073875779
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.34386582635709706
+      },
+      "component_sensitivity": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.18604651162790697,
+          0.3695652173913043
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.2826086956521739
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 26,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "4_to_6mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.18604651162790697,
+          0.3695652173913043
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.2826086956521739
+      },
+      "n": 46,
+      "review_fraction_estimate": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.585054347826087,
+          0.8
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6956521739130435
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "visual",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.08561793575252827,
+          0.1242177275431291
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.10667236763831053
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "below_4mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.15625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0625
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "visual",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.20311725411461432,
+          0.26523908277700664
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.2370018879304647
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.09375,
+          0.20833333333333334
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.15625
+      },
+      "level": "none",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 96,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.21875,
+          0.375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.2916666666666667
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "visual",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.1840121418856905,
+          0.27430891645848976
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.22902092670858726
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.5780321285140562,
+          0.6976829268292681
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6341463414634146
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "over_6mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 114,
+        "interval": [
+          0.5423491379310345,
+          0.690154457193292
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6140350877192983
+      },
+      "n": 82,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.7687382739212008,
+          0.8944427244582043
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.8292682926829268
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "telemetry",
+      "brier": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.09973076191558801,
+          0.15322859103855663
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.12295039977796673
+      },
+      "component_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.03125,
+          0.171875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.09375
+      },
+      "factor": "domain",
+      "false_call_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.109375,
+          0.21875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.171875
+      },
+      "level": "nominal",
+      "localized_defect_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 80,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 128,
+      "review_fraction_estimate": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.2890625,
+          0.4103515624999998
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.3515625
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "telemetry",
+      "brier": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.09414427142384732,
+          0.14234480086884288
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.11432849210285967
+      },
+      "component_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.09375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.046875
+      },
+      "factor": "domain",
+      "false_call_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.078125,
+          0.19570312499999964
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.140625
+      },
+      "level": "shifted",
+      "localized_defect_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 80,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 128,
+      "review_fraction_estimate": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.2578125,
+          0.3671875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.3125
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "telemetry",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.061229902840765946,
+          0.11495958915973795
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.08758995496346689
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "faint",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.21875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.09375
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "telemetry",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.005616319444444445,
+          0.0064756944444444445
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.006085069444444444
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "minor",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.15625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0625
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "telemetry",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.1299228198223734,
+          0.19377619077144748
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.15893613000755857
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.14583333333333334,
+          0.2604166666666667
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.20833333333333334
+      },
+      "level": "negative",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 96,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.26536458333333346,
+          0.4270833333333333
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.34375
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "telemetry",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.09494333034139583,
+          0.19337662292926427
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.13625224395313681
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.03125,
+          0.25
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.125
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "occluded",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "telemetry",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.08840253296052221,
+          0.16701390734245086
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.1211899545697909
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.015625,
+          0.140625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.078125
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "visible",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 64,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.140625,
+          0.328125
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.234375
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "telemetry",
+      "brier": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.07003209745999572,
+          0.1248340011296626
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.09696410770427334
+      },
+      "component_sensitivity": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.0,
+          0.11502378435517964
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.043478260869565216
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 26,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "4_to_6mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 46,
+      "review_fraction_estimate": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.3502557544757034,
+          0.5977380952380951
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.45652173913043476
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "telemetry",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.005616319444444445,
+          0.0064756944444444445
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.006085069444444444
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "below_4mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.15625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0625
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "telemetry",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.1299228198223734,
+          0.19377619077144748
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.15893613000755857
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.14583333333333334,
+          0.2604166666666667
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.20833333333333334
+      },
+      "level": "none",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 96,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.26536458333333346,
+          0.4270833333333333
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.34375
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "telemetry",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.09869906319434238,
+          0.16516573167695175
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.12754583540733366
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.03351123595505618,
+          0.16371798645863994
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.08536585365853659
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "over_6mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 114,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 82,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.26079861111111113,
+          0.4431134925201381
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.35365853658536583
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "multimodal",
+      "brier": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.126404854746519,
+          0.16241560092275353
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.14397594024910843
+      },
+      "component_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "domain",
+      "false_call_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "nominal",
+      "localized_defect_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 80,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 128,
+      "review_fraction_estimate": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.2109375,
+          0.3046875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.2578125
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "multimodal",
+      "brier": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.10827252263065507,
+          0.13231756557776747
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.11936357529197442
+      },
+      "component_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "domain",
+      "false_call_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "shifted",
+      "localized_defect_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 80,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 128,
+      "review_fraction_estimate": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.203125,
+          0.296875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.25
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "multimodal",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.04865154238439641,
+          0.14414836211687632
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.091438538432762
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "faint",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.21875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.09375
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "multimodal",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.026389880952380956,
+          0.05565676374716553
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.04069798752834467
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "minor",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.15625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0625
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "multimodal",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.1858615944354387,
+          0.1974564014554689
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.1916011541482127
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "negative",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 96,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.10416666666666667,
+          0.22916666666666666
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.16666666666666666
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "multimodal",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.1401054181250591,
+          0.29194255488709575
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.2087279094153148
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "occluded",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "multimodal",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.05934223991881733,
+          0.07597221386124989
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.06884508217163593
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "visible",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 64,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.109375,
+          0.265625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.1875
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "multimodal",
+      "brier": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.1024610112364992,
+          0.19412884809271885
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.1488134610781886
+      },
+      "component_sensitivity": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 26,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "4_to_6mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 46,
+      "review_fraction_estimate": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.3502557544757034,
+          0.5977380952380951
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.45652173913043476
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "multimodal",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.026389880952380956,
+          0.05565676374716553
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.04069798752834467
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "below_4mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.15625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0625
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "multimodal",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.1858615944354387,
+          0.1974564014554689
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.1916011541482127
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "none",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 96,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.10416666666666667,
+          0.22916666666666666
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.16666666666666666
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "arm": "multimodal",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.06911055980720762,
+          0.10593113208619587
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.08739015098203026
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "over_6mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 114,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 82,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.2296812287743131,
+          0.39452793493635074
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.3170731707317073
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.1640625,
+          0.2734375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.21875
+      },
+      "arm": "uncertainty",
+      "brier": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.126404854746519,
+          0.16241560092275353
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.14397594024910843
+      },
+      "component_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "domain",
+      "false_call_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "nominal",
+      "localized_defect_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 80,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 128,
+      "review_fraction_estimate": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.34375,
+          0.46875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.40625
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      },
+      "arm": "uncertainty",
+      "brier": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          0.10827252263065507,
+          0.13231756557776747
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.11936357529197442
+      },
+      "component_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "domain",
+      "false_call_fraction": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "shifted",
+      "localized_defect_sensitivity": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 80,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 128,
+      "review_fraction_estimate": {
+        "campaigns": 16,
+        "confidence_level": 0.95,
+        "denominator": 128,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.375,
+          0.71875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.5625
+      },
+      "arm": "uncertainty",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.04865154238439641,
+          0.14414836211687632
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.091438538432762
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "faint",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.46875,
+          0.78125
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.625
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.625,
+          0.90625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.78125
+      },
+      "arm": "uncertainty",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.026389880952380956,
+          0.05565676374716553
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.04069798752834467
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "minor",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.625,
+          0.90625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.78125
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.46875,
+          0.7604166666666666
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6145833333333334
+      },
+      "arm": "uncertainty",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.1858615944354387,
+          0.1974564014554689
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.1916011541482127
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "negative",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 96,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.5625,
+          0.8125
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6875
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.53125,
+          0.84375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6875
+      },
+      "arm": "uncertainty",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.1401054181250591,
+          0.29194255488709575
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.2087279094153148
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "occluded",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 1.0
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.3125,
+          0.6875
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.5
+      },
+      "arm": "uncertainty",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.05934223991881733,
+          0.07597221386124989
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.06884508217163593
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "stratum",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "visible",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 64,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 64,
+        "interval": [
+          0.421875,
+          0.734375
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.578125
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.40860389610389614,
+          0.7777777777777778
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.5869565217391305
+      },
+      "arm": "uncertainty",
+      "brier": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.1024610112364992,
+          0.19412884809271885
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.1488134610781886
+      },
+      "component_sensitivity": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 26,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "4_to_6mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 46,
+      "review_fraction_estimate": {
+        "campaigns": 26,
+        "confidence_level": 0.95,
+        "denominator": 46,
+        "interval": [
+          0.5517857142857143,
+          0.8462198067632849
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6956521739130435
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.625,
+          0.90625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.78125
+      },
+      "arm": "uncertainty",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.026389880952380956,
+          0.05565676374716553
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.04069798752834467
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "below_4mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 32,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 32,
+        "interval": [
+          0.625,
+          0.90625
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.78125
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.46875,
+          0.7604166666666666
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6145833333333334
+      },
+      "arm": "uncertainty",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.1858615944354387,
+          0.1974564014554689
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.1916011541482127
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "level": "none",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "n": 96,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 96,
+        "interval": [
+          0.5625,
+          0.8125
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6875
+      }
+    },
+    {
+      "abstention_fraction": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.3771062271062272,
+          0.719798840159478
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.5487804878048781
+      },
+      "arm": "uncertainty",
+      "brier": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.06911055980720762,
+          0.10593113208619587
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.08739015098203026
+      },
+      "component_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "factor": "size",
+      "false_call_fraction": {
+        "campaigns": 32,
+        "denominator": 0,
+        "interval": null,
+        "value": null
+      },
+      "level": "over_6mm",
+      "localized_defect_sensitivity": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 114,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.0
+      },
+      "n": 82,
+      "review_fraction_estimate": {
+        "campaigns": 32,
+        "confidence_level": 0.95,
+        "denominator": 82,
+        "interval": [
+          0.5704792043399638,
+          0.8144056847545219
+        ],
+        "method": "paired campaign percentile bootstrap",
+        "value": 0.6951219512195121
+      }
+    }
+  ],
+  "study": "ae07-main-v2",
+  "target_95_percent": {
+    "interval_lower_at_least_95_percent": false,
+    "paired_review_workload": {
+      "a": "uncertainty",
+      "b": "checklist",
+      "confidence_level": 0.95,
+      "difference": -0.296875,
+      "domain": "all",
+      "independent_campaigns": 32,
+      "interval": [
+        -0.40625,
+        -0.1953125
+      ],
+      "metric": "review_fraction_estimate"
+    },
+    "physical_detection_claim": false,
+    "sensitivity": {
+      "campaigns": 32,
+      "confidence_level": 0.95,
+      "denominator": 128,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "method": "paired campaign percentile bootstrap",
+      "value": 0.0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "attempted": 1280,
+  "elapsed_s": 0.7375220839167014,
+  "energy_J": null,
+  "failed": 0,
+  "human_review_s": null,
+  "provider_calls": 0,
+  "purchased_spend_EUR": 0,
+  "scheduled": 1280,
+  "timing_influences_inference": false,
+  "unattempted": 0,
+  "valid": 1280
+}

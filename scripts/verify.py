@@ -13,7 +13,7 @@ from reflight_inspection.triage import predict
 
 def verify():
     total = incomplete = size_checks = ood = 0
-    for stage in ("pilot", "main"):
+    for stage in ("main-v2",):
         check_freeze(stage)
         split = read(f"experiments/{stage}-protocol.json")["splits"][2]
         cases = {c["case_id"]: c for c in read(f"data/{split}-cases.json")}
@@ -47,11 +47,11 @@ def verify():
                         raise ValueError("size arithmetic mismatch")
                     size_checks += 1
             total += 1; incomplete += not report["evidence_complete"]; ood += prediction["out_of_domain"]
-    example = read("examples/packet.json")
+    example = read("examples/packet-v2.json")
     if example["evidence_complete"] or "coverage" not in example["missing_required_evidence"]:
         raise ValueError("incomplete example became complete")
-    evidence = load_case(ROOT, read("examples/case.json"))
-    prediction = predict(evidence, read("results/main/model.json"), "uncertainty")
+    evidence = load_case(ROOT, read("examples/case-v2.json"))
+    prediction = predict(evidence, read("results/main-v2/model.json"), "uncertainty")
     rejected = 0
     for field, value in (("maintenance_release", "approved"), ("whole_component_clearance", "clear"), ("evidence_complete", True)):
         bad = deepcopy(example); bad[field] = value

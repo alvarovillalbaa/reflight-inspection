@@ -29,7 +29,7 @@ def freeze(stage):
     files = [p.relative_to(ROOT) for folder in ("src", "scripts", "data", "experiments") for p in (ROOT / folder).rglob("*")
              if p.is_file() and p.suffix in (".py", ".json", ".pgm") and "__pycache__" not in p.parts and not p.name.endswith("-freeze.json")]
     files += [__import__("pathlib").Path("environment.json")]
-    write(str(target.relative_to(ROOT)), {"study": f"ae07-{stage}-v1", "frozen_at": datetime.now(timezone.utc).isoformat(),
+    write(str(target.relative_to(ROOT)), {"study": read(f"experiments/{stage}-protocol.json")["protocol_id"], "frozen_at": datetime.now(timezone.utc).isoformat(),
           "code_revision": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(), "bindings": bindings(files)})
 
 
@@ -38,7 +38,7 @@ def evaluate(stage):
     protocol = read(f"experiments/{stage}-protocol.json")
     threshold_split, calibration_split, evaluation_split = protocol["splits"]
     model = fit(feature_rows(threshold_split), protocol, feature_rows(calibration_split))
-    if stage == "main" and model != read("experiments/frozen-model.json"):
+    if stage == "main-v2" and model != read("experiments/frozen-model-v2.json"):
         raise ValueError("frozen threshold/calibration model changed")
     # Inference receives no label record. Ground truth is joined only by analysis.
     results, packets = [], []
@@ -78,6 +78,6 @@ def run(stage, replay=False):
 
 
 if __name__ == "__main__":
-    p = argparse.ArgumentParser(); p.add_argument("command", choices=("freeze", "run", "replay")); p.add_argument("stage", choices=("pilot", "main")); a = p.parse_args()
+    p = argparse.ArgumentParser(); p.add_argument("command", choices=("freeze", "run", "replay")); p.add_argument("stage", choices=("main-v2",)); a = p.parse_args()
     if a.command == "freeze": freeze(a.stage)
     else: print(run(a.stage, a.command == "replay"))

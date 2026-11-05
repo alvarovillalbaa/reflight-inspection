@@ -1,0 +1,5282 @@
+[
+  {
+    "case_id": "test-000-0",
+    "component_id": "test-component-000-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-000-1",
+    "component_id": "test-component-000-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          5,
+          16,
+          6
+        ],
+        "defect_id": "test-000-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-000-2",
+    "component_id": "test-component-000-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          9,
+          19,
+          10
+        ],
+        "defect_id": "test-000-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.007,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-000-3",
+    "component_id": "test-component-000-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          7,
+          19,
+          8
+        ],
+        "defect_id": "test-000-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.007,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-000-4",
+    "component_id": "test-component-000-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          7,
+          10,
+          8
+        ],
+        "defect_id": "test-000-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          24,
+          20,
+          25
+        ],
+        "defect_id": "test-000-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-000-5",
+    "component_id": "test-component-000-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-000-6",
+    "component_id": "test-component-000-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          6,
+          25,
+          7
+        ],
+        "defect_id": "test-000-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-000-7",
+    "component_id": "test-component-000-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-001-0",
+    "component_id": "test-component-001-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-001-1",
+    "component_id": "test-component-001-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          7,
+          6,
+          8
+        ],
+        "defect_id": "test-001-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-001-2",
+    "component_id": "test-component-001-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          8,
+          26,
+          9
+        ],
+        "defect_id": "test-001-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.008,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-001-3",
+    "component_id": "test-component-001-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          7,
+          26,
+          8
+        ],
+        "defect_id": "test-001-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.007,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-001-4",
+    "component_id": "test-component-001-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          6,
+          11,
+          7
+        ],
+        "defect_id": "test-001-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          20,
+          15,
+          21
+        ],
+        "defect_id": "test-001-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-001-5",
+    "component_id": "test-component-001-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-001-6",
+    "component_id": "test-component-001-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          5,
+          13,
+          6
+        ],
+        "defect_id": "test-001-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0045000000000000005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-001-7",
+    "component_id": "test-component-001-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-002-0",
+    "component_id": "test-component-002-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-002-1",
+    "component_id": "test-component-002-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          8,
+          13,
+          9
+        ],
+        "defect_id": "test-002-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-002-2",
+    "component_id": "test-component-002-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          9,
+          23,
+          10
+        ],
+        "defect_id": "test-002-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.007,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-002-3",
+    "component_id": "test-component-002-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          6,
+          27,
+          7
+        ],
+        "defect_id": "test-002-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-002-4",
+    "component_id": "test-component-002-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          8,
+          10,
+          9
+        ],
+        "defect_id": "test-002-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          24,
+          16,
+          25
+        ],
+        "defect_id": "test-002-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-002-5",
+    "component_id": "test-component-002-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-002-6",
+    "component_id": "test-component-002-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          5,
+          13,
+          6
+        ],
+        "defect_id": "test-002-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-002-7",
+    "component_id": "test-component-002-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-003-0",
+    "component_id": "test-component-003-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-003-1",
+    "component_id": "test-component-003-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          9,
+          11,
+          10
+        ],
+        "defect_id": "test-003-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-003-2",
+    "component_id": "test-component-003-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          9,
+          18,
+          10
+        ],
+        "defect_id": "test-003-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.008,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-003-3",
+    "component_id": "test-component-003-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          6,
+          16,
+          7
+        ],
+        "defect_id": "test-003-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.007,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-003-4",
+    "component_id": "test-component-003-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          5,
+          14,
+          6
+        ],
+        "defect_id": "test-003-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          21,
+          21,
+          22
+        ],
+        "defect_id": "test-003-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-003-5",
+    "component_id": "test-component-003-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-003-6",
+    "component_id": "test-component-003-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          8,
+          12,
+          9
+        ],
+        "defect_id": "test-003-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-003-7",
+    "component_id": "test-component-003-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-004-0",
+    "component_id": "test-component-004-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-004-1",
+    "component_id": "test-component-004-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          8,
+          6,
+          9
+        ],
+        "defect_id": "test-004-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-004-2",
+    "component_id": "test-component-004-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          7,
+          13,
+          8
+        ],
+        "defect_id": "test-004-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-004-3",
+    "component_id": "test-component-004-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          8,
+          24,
+          9
+        ],
+        "defect_id": "test-004-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.007,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-004-4",
+    "component_id": "test-component-004-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          5,
+          15,
+          6
+        ],
+        "defect_id": "test-004-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          24,
+          24,
+          25
+        ],
+        "defect_id": "test-004-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-004-5",
+    "component_id": "test-component-004-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-004-6",
+    "component_id": "test-component-004-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          8,
+          19,
+          9
+        ],
+        "defect_id": "test-004-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-004-7",
+    "component_id": "test-component-004-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-005-0",
+    "component_id": "test-component-005-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-005-1",
+    "component_id": "test-component-005-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          7,
+          16,
+          8
+        ],
+        "defect_id": "test-005-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-005-2",
+    "component_id": "test-component-005-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          5,
+          25,
+          6
+        ],
+        "defect_id": "test-005-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-005-3",
+    "component_id": "test-component-005-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          8,
+          16,
+          9
+        ],
+        "defect_id": "test-005-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0045000000000000005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-005-4",
+    "component_id": "test-component-005-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          9,
+          18,
+          10
+        ],
+        "defect_id": "test-005-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          24,
+          24,
+          25
+        ],
+        "defect_id": "test-005-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-005-5",
+    "component_id": "test-component-005-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-005-6",
+    "component_id": "test-component-005-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          5,
+          17,
+          6
+        ],
+        "defect_id": "test-005-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-005-7",
+    "component_id": "test-component-005-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-006-0",
+    "component_id": "test-component-006-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-006-1",
+    "component_id": "test-component-006-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          9,
+          13,
+          10
+        ],
+        "defect_id": "test-006-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-006-2",
+    "component_id": "test-component-006-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          6,
+          13,
+          7
+        ],
+        "defect_id": "test-006-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-006-3",
+    "component_id": "test-component-006-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          8,
+          17,
+          9
+        ],
+        "defect_id": "test-006-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-006-4",
+    "component_id": "test-component-006-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          9,
+          20,
+          10
+        ],
+        "defect_id": "test-006-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          22,
+          18,
+          23
+        ],
+        "defect_id": "test-006-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-006-5",
+    "component_id": "test-component-006-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-006-6",
+    "component_id": "test-component-006-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          6,
+          25,
+          7
+        ],
+        "defect_id": "test-006-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-006-7",
+    "component_id": "test-component-006-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-007-0",
+    "component_id": "test-component-007-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-007-1",
+    "component_id": "test-component-007-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          6,
+          6,
+          7
+        ],
+        "defect_id": "test-007-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-007-2",
+    "component_id": "test-component-007-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          5,
+          21,
+          6
+        ],
+        "defect_id": "test-007-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-007-3",
+    "component_id": "test-component-007-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          5,
+          20,
+          6
+        ],
+        "defect_id": "test-007-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-007-4",
+    "component_id": "test-component-007-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          5,
+          13,
+          6
+        ],
+        "defect_id": "test-007-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          22,
+          17,
+          23
+        ],
+        "defect_id": "test-007-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-007-5",
+    "component_id": "test-component-007-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-007-6",
+    "component_id": "test-component-007-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          8,
+          17,
+          9
+        ],
+        "defect_id": "test-007-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-007-7",
+    "component_id": "test-component-007-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-008-0",
+    "component_id": "test-component-008-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-008-1",
+    "component_id": "test-component-008-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          9,
+          7,
+          10
+        ],
+        "defect_id": "test-008-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-008-2",
+    "component_id": "test-component-008-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          6,
+          21,
+          7
+        ],
+        "defect_id": "test-008-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-008-3",
+    "component_id": "test-component-008-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          9,
+          23,
+          10
+        ],
+        "defect_id": "test-008-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.008,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-008-4",
+    "component_id": "test-component-008-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          7,
+          20,
+          8
+        ],
+        "defect_id": "test-008-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          21,
+          16,
+          22
+        ],
+        "defect_id": "test-008-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-008-5",
+    "component_id": "test-component-008-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-008-6",
+    "component_id": "test-component-008-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          5,
+          20,
+          6
+        ],
+        "defect_id": "test-008-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.008,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-008-7",
+    "component_id": "test-component-008-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-009-0",
+    "component_id": "test-component-009-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-009-1",
+    "component_id": "test-component-009-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          8,
+          9,
+          9
+        ],
+        "defect_id": "test-009-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-009-2",
+    "component_id": "test-component-009-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          7,
+          24,
+          8
+        ],
+        "defect_id": "test-009-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-009-3",
+    "component_id": "test-component-009-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          7,
+          18,
+          8
+        ],
+        "defect_id": "test-009-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-009-4",
+    "component_id": "test-component-009-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          5,
+          14,
+          6
+        ],
+        "defect_id": "test-009-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          21,
+          15,
+          22
+        ],
+        "defect_id": "test-009-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-009-5",
+    "component_id": "test-component-009-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-009-6",
+    "component_id": "test-component-009-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          7,
+          13,
+          8
+        ],
+        "defect_id": "test-009-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-009-7",
+    "component_id": "test-component-009-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-010-0",
+    "component_id": "test-component-010-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-010-1",
+    "component_id": "test-component-010-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          7,
+          16,
+          8
+        ],
+        "defect_id": "test-010-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-010-2",
+    "component_id": "test-component-010-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          5,
+          23,
+          6
+        ],
+        "defect_id": "test-010-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-010-3",
+    "component_id": "test-component-010-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          9,
+          18,
+          10
+        ],
+        "defect_id": "test-010-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-010-4",
+    "component_id": "test-component-010-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          7,
+          18,
+          8
+        ],
+        "defect_id": "test-010-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          24,
+          24,
+          25
+        ],
+        "defect_id": "test-010-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-010-5",
+    "component_id": "test-component-010-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-010-6",
+    "component_id": "test-component-010-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          6,
+          20,
+          7
+        ],
+        "defect_id": "test-010-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-010-7",
+    "component_id": "test-component-010-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-011-0",
+    "component_id": "test-component-011-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-011-1",
+    "component_id": "test-component-011-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          7,
+          14,
+          8
+        ],
+        "defect_id": "test-011-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-011-2",
+    "component_id": "test-component-011-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          5,
+          15,
+          6
+        ],
+        "defect_id": "test-011-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-011-3",
+    "component_id": "test-component-011-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          6,
+          18,
+          7
+        ],
+        "defect_id": "test-011-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.008,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-011-4",
+    "component_id": "test-component-011-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          8,
+          10,
+          9
+        ],
+        "defect_id": "test-011-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          20,
+          19,
+          21
+        ],
+        "defect_id": "test-011-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-011-5",
+    "component_id": "test-component-011-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-011-6",
+    "component_id": "test-component-011-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          6,
+          17,
+          7
+        ],
+        "defect_id": "test-011-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-011-7",
+    "component_id": "test-component-011-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-012-0",
+    "component_id": "test-component-012-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-012-1",
+    "component_id": "test-component-012-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          9,
+          6,
+          10
+        ],
+        "defect_id": "test-012-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-012-2",
+    "component_id": "test-component-012-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          8,
+          17,
+          9
+        ],
+        "defect_id": "test-012-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-012-3",
+    "component_id": "test-component-012-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          7,
+          18,
+          8
+        ],
+        "defect_id": "test-012-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-012-4",
+    "component_id": "test-component-012-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          9,
+          16,
+          10
+        ],
+        "defect_id": "test-012-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          23,
+          24,
+          24
+        ],
+        "defect_id": "test-012-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-012-5",
+    "component_id": "test-component-012-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-012-6",
+    "component_id": "test-component-012-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          9,
+          21,
+          10
+        ],
+        "defect_id": "test-012-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-012-7",
+    "component_id": "test-component-012-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-013-0",
+    "component_id": "test-component-013-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-013-1",
+    "component_id": "test-component-013-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          6,
+          15,
+          7
+        ],
+        "defect_id": "test-013-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-013-2",
+    "component_id": "test-component-013-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          9,
+          14,
+          10
+        ],
+        "defect_id": "test-013-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-013-3",
+    "component_id": "test-component-013-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          6,
+          20,
+          7
+        ],
+        "defect_id": "test-013-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-013-4",
+    "component_id": "test-component-013-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          6,
+          15,
+          7
+        ],
+        "defect_id": "test-013-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          21,
+          22,
+          22
+        ],
+        "defect_id": "test-013-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-013-5",
+    "component_id": "test-component-013-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-013-6",
+    "component_id": "test-component-013-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          5,
+          18,
+          6
+        ],
+        "defect_id": "test-013-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-013-7",
+    "component_id": "test-component-013-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-014-0",
+    "component_id": "test-component-014-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-014-1",
+    "component_id": "test-component-014-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          8,
+          16,
+          9
+        ],
+        "defect_id": "test-014-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-014-2",
+    "component_id": "test-component-014-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          6,
+          19,
+          7
+        ],
+        "defect_id": "test-014-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.007,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-014-3",
+    "component_id": "test-component-014-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          7,
+          14,
+          8
+        ],
+        "defect_id": "test-014-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-014-4",
+    "component_id": "test-component-014-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          7,
+          16,
+          8
+        ],
+        "defect_id": "test-014-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          24,
+          19,
+          25
+        ],
+        "defect_id": "test-014-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-014-5",
+    "component_id": "test-component-014-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-014-6",
+    "component_id": "test-component-014-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          5,
+          20,
+          6
+        ],
+        "defect_id": "test-014-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0045000000000000005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-014-7",
+    "component_id": "test-component-014-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-015-0",
+    "component_id": "test-component-015-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-015-1",
+    "component_id": "test-component-015-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          9,
+          11,
+          10
+        ],
+        "defect_id": "test-015-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-015-2",
+    "component_id": "test-component-015-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          8,
+          22,
+          9
+        ],
+        "defect_id": "test-015-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-015-3",
+    "component_id": "test-component-015-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          7,
+          18,
+          8
+        ],
+        "defect_id": "test-015-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.008,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-015-4",
+    "component_id": "test-component-015-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          8,
+          16,
+          9
+        ],
+        "defect_id": "test-015-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          22,
+          20,
+          23
+        ],
+        "defect_id": "test-015-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-015-5",
+    "component_id": "test-component-015-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-015-6",
+    "component_id": "test-component-015-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          5,
+          20,
+          6
+        ],
+        "defect_id": "test-015-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0045000000000000005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-015-7",
+    "component_id": "test-component-015-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-016-0",
+    "component_id": "test-component-016-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-016-1",
+    "component_id": "test-component-016-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          8,
+          15,
+          9
+        ],
+        "defect_id": "test-016-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-016-2",
+    "component_id": "test-component-016-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          7,
+          13,
+          8
+        ],
+        "defect_id": "test-016-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-016-3",
+    "component_id": "test-component-016-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          8,
+          14,
+          9
+        ],
+        "defect_id": "test-016-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-016-4",
+    "component_id": "test-component-016-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          5,
+          19,
+          6
+        ],
+        "defect_id": "test-016-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          24,
+          17,
+          25
+        ],
+        "defect_id": "test-016-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-016-5",
+    "component_id": "test-component-016-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-016-6",
+    "component_id": "test-component-016-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          9,
+          26,
+          10
+        ],
+        "defect_id": "test-016-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.007,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-016-7",
+    "component_id": "test-component-016-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-017-0",
+    "component_id": "test-component-017-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-017-1",
+    "component_id": "test-component-017-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          6,
+          11,
+          7
+        ],
+        "defect_id": "test-017-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-017-2",
+    "component_id": "test-component-017-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          8,
+          17,
+          9
+        ],
+        "defect_id": "test-017-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-017-3",
+    "component_id": "test-component-017-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          7,
+          25,
+          8
+        ],
+        "defect_id": "test-017-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.007,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-017-4",
+    "component_id": "test-component-017-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          5,
+          13,
+          6
+        ],
+        "defect_id": "test-017-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          21,
+          16,
+          22
+        ],
+        "defect_id": "test-017-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-017-5",
+    "component_id": "test-component-017-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-017-6",
+    "component_id": "test-component-017-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          8,
+          18,
+          9
+        ],
+        "defect_id": "test-017-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-017-7",
+    "component_id": "test-component-017-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-018-0",
+    "component_id": "test-component-018-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-018-1",
+    "component_id": "test-component-018-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          7,
+          15,
+          8
+        ],
+        "defect_id": "test-018-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-018-2",
+    "component_id": "test-component-018-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          7,
+          23,
+          8
+        ],
+        "defect_id": "test-018-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-018-3",
+    "component_id": "test-component-018-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          9,
+          16,
+          10
+        ],
+        "defect_id": "test-018-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-018-4",
+    "component_id": "test-component-018-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          6,
+          12,
+          7
+        ],
+        "defect_id": "test-018-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          20,
+          15,
+          21
+        ],
+        "defect_id": "test-018-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-018-5",
+    "component_id": "test-component-018-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-018-6",
+    "component_id": "test-component-018-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          7,
+          14,
+          8
+        ],
+        "defect_id": "test-018-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0045000000000000005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-018-7",
+    "component_id": "test-component-018-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-019-0",
+    "component_id": "test-component-019-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-019-1",
+    "component_id": "test-component-019-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          7,
+          13,
+          8
+        ],
+        "defect_id": "test-019-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-019-2",
+    "component_id": "test-component-019-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          5,
+          11,
+          6
+        ],
+        "defect_id": "test-019-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-019-3",
+    "component_id": "test-component-019-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          5,
+          24,
+          6
+        ],
+        "defect_id": "test-019-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-019-4",
+    "component_id": "test-component-019-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          5,
+          11,
+          6
+        ],
+        "defect_id": "test-019-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          21,
+          22,
+          22
+        ],
+        "defect_id": "test-019-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-019-5",
+    "component_id": "test-component-019-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-019-6",
+    "component_id": "test-component-019-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          9,
+          17,
+          10
+        ],
+        "defect_id": "test-019-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-019-7",
+    "component_id": "test-component-019-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-020-0",
+    "component_id": "test-component-020-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-020-1",
+    "component_id": "test-component-020-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          7,
+          10,
+          8
+        ],
+        "defect_id": "test-020-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-020-2",
+    "component_id": "test-component-020-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          6,
+          25,
+          7
+        ],
+        "defect_id": "test-020-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-020-3",
+    "component_id": "test-component-020-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          5,
+          15,
+          6
+        ],
+        "defect_id": "test-020-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-020-4",
+    "component_id": "test-component-020-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          5,
+          12,
+          6
+        ],
+        "defect_id": "test-020-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          24,
+          16,
+          25
+        ],
+        "defect_id": "test-020-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-020-5",
+    "component_id": "test-component-020-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-020-6",
+    "component_id": "test-component-020-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          7,
+          18,
+          8
+        ],
+        "defect_id": "test-020-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0045000000000000005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-020-7",
+    "component_id": "test-component-020-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-021-0",
+    "component_id": "test-component-021-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-021-1",
+    "component_id": "test-component-021-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          8,
+          10,
+          9
+        ],
+        "defect_id": "test-021-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-021-2",
+    "component_id": "test-component-021-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          7,
+          18,
+          8
+        ],
+        "defect_id": "test-021-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-021-3",
+    "component_id": "test-component-021-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          5,
+          23,
+          6
+        ],
+        "defect_id": "test-021-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.008,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-021-4",
+    "component_id": "test-component-021-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          7,
+          14,
+          8
+        ],
+        "defect_id": "test-021-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          22,
+          19,
+          23
+        ],
+        "defect_id": "test-021-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-021-5",
+    "component_id": "test-component-021-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-021-6",
+    "component_id": "test-component-021-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          5,
+          19,
+          6
+        ],
+        "defect_id": "test-021-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-021-7",
+    "component_id": "test-component-021-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-022-0",
+    "component_id": "test-component-022-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-022-1",
+    "component_id": "test-component-022-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          6,
+          11,
+          7
+        ],
+        "defect_id": "test-022-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-022-2",
+    "component_id": "test-component-022-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          8,
+          12,
+          9
+        ],
+        "defect_id": "test-022-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-022-3",
+    "component_id": "test-component-022-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          7,
+          13,
+          8
+        ],
+        "defect_id": "test-022-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-022-4",
+    "component_id": "test-component-022-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          7,
+          10,
+          8
+        ],
+        "defect_id": "test-022-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          22,
+          22,
+          23
+        ],
+        "defect_id": "test-022-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-022-5",
+    "component_id": "test-component-022-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-022-6",
+    "component_id": "test-component-022-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          6,
+          15,
+          7
+        ],
+        "defect_id": "test-022-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-022-7",
+    "component_id": "test-component-022-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-023-0",
+    "component_id": "test-component-023-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-023-1",
+    "component_id": "test-component-023-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          6,
+          13,
+          7
+        ],
+        "defect_id": "test-023-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-023-2",
+    "component_id": "test-component-023-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          9,
+          23,
+          10
+        ],
+        "defect_id": "test-023-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.008,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-023-3",
+    "component_id": "test-component-023-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          6,
+          13,
+          7
+        ],
+        "defect_id": "test-023-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-023-4",
+    "component_id": "test-component-023-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          5,
+          13,
+          6
+        ],
+        "defect_id": "test-023-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          20,
+          18,
+          21
+        ],
+        "defect_id": "test-023-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-023-5",
+    "component_id": "test-component-023-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-023-6",
+    "component_id": "test-component-023-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          7,
+          22,
+          8
+        ],
+        "defect_id": "test-023-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-023-7",
+    "component_id": "test-component-023-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-024-0",
+    "component_id": "test-component-024-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-024-1",
+    "component_id": "test-component-024-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          5,
+          15,
+          6
+        ],
+        "defect_id": "test-024-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-024-2",
+    "component_id": "test-component-024-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          5,
+          22,
+          6
+        ],
+        "defect_id": "test-024-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-024-3",
+    "component_id": "test-component-024-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          9,
+          13,
+          10
+        ],
+        "defect_id": "test-024-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-024-4",
+    "component_id": "test-component-024-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          8,
+          16,
+          9
+        ],
+        "defect_id": "test-024-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          20,
+          15,
+          21
+        ],
+        "defect_id": "test-024-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-024-5",
+    "component_id": "test-component-024-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-024-6",
+    "component_id": "test-component-024-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          8,
+          20,
+          9
+        ],
+        "defect_id": "test-024-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-024-7",
+    "component_id": "test-component-024-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-025-0",
+    "component_id": "test-component-025-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-025-1",
+    "component_id": "test-component-025-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          6,
+          16,
+          7
+        ],
+        "defect_id": "test-025-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-025-2",
+    "component_id": "test-component-025-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          5,
+          20,
+          6
+        ],
+        "defect_id": "test-025-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-025-3",
+    "component_id": "test-component-025-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          7,
+          20,
+          8
+        ],
+        "defect_id": "test-025-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-025-4",
+    "component_id": "test-component-025-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          3,
+          6,
+          11,
+          7
+        ],
+        "defect_id": "test-025-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          23,
+          24,
+          24
+        ],
+        "defect_id": "test-025-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-025-5",
+    "component_id": "test-component-025-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-025-6",
+    "component_id": "test-component-025-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          5,
+          20,
+          6
+        ],
+        "defect_id": "test-025-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-025-7",
+    "component_id": "test-component-025-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-026-0",
+    "component_id": "test-component-026-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-026-1",
+    "component_id": "test-component-026-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          6,
+          8,
+          7
+        ],
+        "defect_id": "test-026-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-026-2",
+    "component_id": "test-component-026-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          7,
+          20,
+          8
+        ],
+        "defect_id": "test-026-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-026-3",
+    "component_id": "test-component-026-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          7,
+          25,
+          8
+        ],
+        "defect_id": "test-026-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.007,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-026-4",
+    "component_id": "test-component-026-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          9,
+          15,
+          10
+        ],
+        "defect_id": "test-026-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          24,
+          22,
+          25
+        ],
+        "defect_id": "test-026-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-026-5",
+    "component_id": "test-component-026-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-026-6",
+    "component_id": "test-component-026-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          5,
+          20,
+          6
+        ],
+        "defect_id": "test-026-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-026-7",
+    "component_id": "test-component-026-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-027-0",
+    "component_id": "test-component-027-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-027-1",
+    "component_id": "test-component-027-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          9,
+          8,
+          10
+        ],
+        "defect_id": "test-027-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-027-2",
+    "component_id": "test-component-027-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          5,
+          23,
+          6
+        ],
+        "defect_id": "test-027-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-027-3",
+    "component_id": "test-component-027-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          6,
+          19,
+          7
+        ],
+        "defect_id": "test-027-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-027-4",
+    "component_id": "test-component-027-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          9,
+          17,
+          10
+        ],
+        "defect_id": "test-027-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          20,
+          18,
+          21
+        ],
+        "defect_id": "test-027-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-027-5",
+    "component_id": "test-component-027-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-027-6",
+    "component_id": "test-component-027-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          9,
+          21,
+          10
+        ],
+        "defect_id": "test-027-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-027-7",
+    "component_id": "test-component-027-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-028-0",
+    "component_id": "test-component-028-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-028-1",
+    "component_id": "test-component-028-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          11,
+          9,
+          15,
+          10
+        ],
+        "defect_id": "test-028-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-028-2",
+    "component_id": "test-component-028-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          7,
+          20,
+          8
+        ],
+        "defect_id": "test-028-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-028-3",
+    "component_id": "test-component-028-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          7,
+          19,
+          8
+        ],
+        "defect_id": "test-028-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0055,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-028-4",
+    "component_id": "test-component-028-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          7,
+          18,
+          8
+        ],
+        "defect_id": "test-028-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          20,
+          17,
+          21
+        ],
+        "defect_id": "test-028-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-028-5",
+    "component_id": "test-component-028-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-028-6",
+    "component_id": "test-component-028-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          8,
+          12,
+          9
+        ],
+        "defect_id": "test-028-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-028-7",
+    "component_id": "test-component-028-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-029-0",
+    "component_id": "test-component-029-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-029-1",
+    "component_id": "test-component-029-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          8,
+          8,
+          9
+        ],
+        "defect_id": "test-029-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-029-2",
+    "component_id": "test-component-029-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          5,
+          17,
+          6
+        ],
+        "defect_id": "test-029-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-029-3",
+    "component_id": "test-component-029-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          5,
+          24,
+          6
+        ],
+        "defect_id": "test-029-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-029-4",
+    "component_id": "test-component-029-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          7,
+          10,
+          8
+        ],
+        "defect_id": "test-029-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          9,
+          24,
+          22,
+          25
+        ],
+        "defect_id": "test-029-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-029-5",
+    "component_id": "test-component-029-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-029-6",
+    "component_id": "test-component-029-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          7,
+          24,
+          8
+        ],
+        "defect_id": "test-029-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.008,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-029-7",
+    "component_id": "test-component-029-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-030-0",
+    "component_id": "test-component-030-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-030-1",
+    "component_id": "test-component-030-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          5,
+          16,
+          6
+        ],
+        "defect_id": "test-030-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-030-2",
+    "component_id": "test-component-030-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          6,
+          15,
+          7
+        ],
+        "defect_id": "test-030-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-030-3",
+    "component_id": "test-component-030-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          4,
+          9,
+          19,
+          10
+        ],
+        "defect_id": "test-030-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-030-4",
+    "component_id": "test-component-030-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          9,
+          16,
+          10
+        ],
+        "defect_id": "test-030-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          10,
+          20,
+          23,
+          21
+        ],
+        "defect_id": "test-030-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-030-5",
+    "component_id": "test-component-030-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-030-6",
+    "component_id": "test-component-030-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          2,
+          6,
+          17,
+          7
+        ],
+        "defect_id": "test-030-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0075,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-030-7",
+    "component_id": "test-component-030-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-031-0",
+    "component_id": "test-component-031-0",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-031-1",
+    "component_id": "test-component-031-0",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          6,
+          6,
+          10,
+          7
+        ],
+        "defect_id": "test-031-1-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "minor",
+        "size_m": 0.002,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "minor"
+  },
+  {
+    "case_id": "test-031-2",
+    "component_id": "test-component-031-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          6,
+          20,
+          7
+        ],
+        "defect_id": "test-031-2-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-031-3",
+    "component_id": "test-component-031-1",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          7,
+          6,
+          21,
+          7
+        ],
+        "defect_id": "test-031-3-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.007,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "faint"
+  },
+  {
+    "case_id": "test-031-4",
+    "component_id": "test-component-031-2",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          12,
+          5,
+          20,
+          6
+        ],
+        "defect_id": "test-031-4-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.004,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      },
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          5,
+          20,
+          18,
+          21
+        ],
+        "defect_id": "test-031-4-d1",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.006500000000000001,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "visible"
+  },
+  {
+    "case_id": "test-031-5",
+    "component_id": "test-component-031-2",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  },
+  {
+    "case_id": "test-031-6",
+    "component_id": "test-component-031-3",
+    "defects": [
+      {
+        "assessor_ref": "authored-fixture-generator-v1",
+        "box_px": [
+          8,
+          7,
+          17,
+          8
+        ],
+        "defect_id": "test-031-6-d0",
+        "disagreement": "none_synthetic",
+        "ground_truth_method": "generator geometry, not NDE",
+        "severity": "significant",
+        "size_m": 0.0045000000000000005,
+        "type": "synthetic_visible_linear_indication",
+        "uncertainty_m": 0.0
+      }
+    ],
+    "evidence_class": "synthetic_fixture",
+    "significant": true,
+    "stratum": "occluded"
+  },
+  {
+    "case_id": "test-031-7",
+    "component_id": "test-component-031-3",
+    "defects": [],
+    "evidence_class": "synthetic_fixture",
+    "significant": false,
+    "stratum": "negative"
+  }
+]

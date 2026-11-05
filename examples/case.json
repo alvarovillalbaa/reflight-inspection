@@ -1,0 +1,40 @@
+{
+  "asset": {
+    "applicability": "civil electric UAS motor-cover surrogate; visible surface only",
+    "asset_id": "test-uas-000",
+    "component_id": "test-component-000-3",
+    "configuration": "cover-v1",
+    "material": "aluminum-surrogate",
+    "replacement_events": [],
+    "service_history": []
+  },
+  "augmentation_parent": "test-component-000-3",
+  "campaign_id": "test-campaign-000",
+  "case_id": "test-000-6",
+  "ground_truth_status": "resolved",
+  "image": {
+    "calibration_ref": "synthetic-grid-v1",
+    "camera": "camera-A",
+    "component_id": "test-component-000-3",
+    "configuration": "cover-v1",
+    "coverage": "partial",
+    "lighting": "diffuse",
+    "path": "data/images/test-000-6.pgm",
+    "pose": "normal_surface",
+    "quality_flags": [
+      "occluded"
+    ],
+    "scale_m_per_pixel": 0.0005,
+    "sha256": "454e217b232e465bbddc8b48644f06bf5b3536849bc6a2e89eb3996575c80e78",
+    "timestamp": "2026-04-11T06:00:00+00:00"
+  },
+  "inspection_time": "2026-04-11T06:00:00+00:00",
+  "lineage_id": "test-component-000-3",
+  "procedure_ref": "urn:ae07:research-checklist:v1",
+  "schema_version": "ae07-case-v1",
+  "split": "test",
+  "telemetry": {
+    "path": "data/telemetry/test-000-6.json",
+    "sha256": "a26d2056863989e415f818f96efb2d20b75c98a545f44883954006b014acff54"
+  }
+}

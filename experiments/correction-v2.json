@@ -1,0 +1,10 @@
+{
+  "source_archive": "experiments/source-v1.tar.gz",
+  "sha256": "bf30b6a01497b723df5b20bba9d650430ffee40622b84747f671da9665df8c89",
+  "preserved_studies": [
+    "ae07-pilot-v1",
+    "ae07-main-v1"
+  ],
+  "issue": "Localized regions were counted and packet findings emitted even without a component alert. Component-level results remain valid; localization/packet semantics are superseded.",
+  "correction": "v2 only emits/matches regions when its comparator flags the inspection. No threshold, score, calibration, referral or source evidence changes. Main test is reused; this is a versioned correction, not an independent confirmation."
+}
