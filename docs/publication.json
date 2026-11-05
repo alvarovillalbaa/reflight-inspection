@@ -1,0 +1,27 @@
+{
+  "repository": "alvarovillalbaa/reflight-inspection",
+  "visibility": "private",
+  "pr_url": "https://github.com/alvarovillalbaa/reflight-inspection/pull/1",
+  "merged": true,
+  "merged_at": "2026-11-05T22:49:52Z",
+  "expected_and_accepted_head": "d4a0dd8b6042168641b2dbf4a9f8c03c8e4cb190",
+  "merge_sha": "0bd4a4a00d8e5d57125f362612271e3f58cf62be",
+  "accepted_and_merged_tree": "24c13ced552b98f4b0a1ac5a93fe283a0b97fa07",
+  "merge_tree_equals_verified_pr_head": true,
+  "merge_method": "merge",
+  "remote_gate_observation": {
+    "mergeable": true,
+    "base_protected": false,
+    "required_checks": [],
+    "commit_statuses": [],
+    "check_runs": [],
+    "workflow_runs": [],
+    "bypass_used": false
+  },
+  "local_main_fast_forwarded": true,
+  "followup": "Documentation-only publication/completion receipts; computational source and study unchanged",
+  "fresh_installation": false,
+  "hosted_CI": false,
+  "physical_validation": false,
+  "human_reviewer_study": false
+}

@@ -1,0 +1,34 @@
+{
+  "objective": "Implement and integrate exactly one next dependency-ready spec from the supplied ZIP",
+  "selected_spec": "AE-07",
+  "selection_evidence": "AE-01 through AE-06 and FND-01 already delivered locally; AE-07 is the next reliability/evidence workflow. AE-08 remains separate and untouched",
+  "requirements": {
+    "R1": "PASS: component identity, raw hashes, configuration and causal timestamps validated; missing coverage/calibration/ground-truth uncertainty retained",
+    "R2": "PASS: 432 cases across four disjoint specimen/campaign splits; 55,296 cross-split image pairs audited; thresholds/calibration frozen before main v1; unchanged in correction v2",
+    "R3": "PASS: complete 256-case x 5-arm matrix, component/defect sensitivity, false-call burden, abstention, calibration, uncertainty and workload estimates with strata",
+    "R4": "PASS: 1,280 corrected packets independently checked; 325 remain incomplete; 166 Decimal size checks; deliberate clearance/completeness changes rejected",
+    "R5": "ASSESSED, TARGET FAILED: 95% sensitivity target not met; paired review estimate and interval retained; negative finding is permitted by spec",
+    "R6": "PASS: no measured-human-time-saving claim; estimates explicitly labeled; no human study performed",
+    "T1": "PASS: pre-model acquisition decision, visible motor-cover surrogate taxonomy and synthetic generator ground truth; physical campaign gaps recorded",
+    "T2": "PASS: local ingestion/evidence ledger, template packet, missing evidence and immutable event history with scoped research reviewer disposition",
+    "T3": "PASS: checklist, visual, telemetry, multimodal plus uncertainty-aware comparators",
+    "T4": "PASS within synthetic boundary: held-out camera/lighting/material, occlusion, nuisances, missing scale/configuration, abstention and packet-grounding checks; reviewer study prerequisites absent and no reviewer results claimed",
+    "T5": "PASS: thesis, detector/evidence cards, counterexamples and file-only integration specification",
+    "reproduction": "PASS: original 240/1,280-slot source-snapshot replay, current 1,280-slot replay, exact CPython 3.14 analysis/figure and gitless network-denied export",
+    "interchange": "PASS: 16 original plus 16 current FND-01 envelopes, two linked bundles and three current tamper rejections",
+    "publication": "PASS: private PR #1 merged with expected-head guard; merge tree equals verified head; local main fast-forwarded"
+  },
+  "regression_handling": "Original localization/packet error reproduced with current regression test on original source. Source, ledgers and results preserved; corrected version rerun with identical thresholds. Export path correction isolated in authoritative v2 tools",
+  "explicit_proof_limits": [
+    "Synthetic benchmark only; no physical detection/POD/a90-95 or airworthiness qualification",
+    "No qualified human reviewer study or measured documentation time",
+    "No fresh installation or hosted CI",
+    "CPython 3.11 ledger exact but strict analysis equality fails in 100 float fields, maximum normalized difference 2.7755575615628914e-16; failure retained",
+    "V2 test reuse is a corrected replay, not independent confirmation",
+    "Hash chains require an externally retained anchor for adversarial authenticity"
+  ],
+  "worktree_preservation": "Only new reflight-inspection repository changed; existing dirty distilroberta explain/ directory and all sibling repositories preserved",
+  "temporary_resources": "Task-owned unit, source export, original-source replay and regression-ablation directories removed by context-managed teardown; no environments/dependencies/databases installed",
+  "required_remaining_development_actions": [],
+  "next_scientific_action": "Separately authorize/acquire representative calibrated specimens and qualified labels, then preregister a reviewer/time study; no detector promotion from current negative result"
+}
