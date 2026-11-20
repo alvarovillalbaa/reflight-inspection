@@ -1,5 +1,9 @@
 # Reflight inspection evidence workbench
 
+<!-- project-family:start -->
+> **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
+<!-- project-family:end -->
+
 Last updated: 2026-11-05
 
 AE-07 is an offline Python workbench for component-bound image/telemetry ingestion,
