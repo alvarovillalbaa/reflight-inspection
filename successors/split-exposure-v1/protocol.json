@@ -1,0 +1,28 @@
+{
+  "version": "ae07/split-exposure/1.0.0",
+  "question": "At a fixed total reference exposure,can uniform independent binary gates recover raw-Poisson testing information,and which finite sufficient and necessary budgets follow for all576 known pairs?",
+  "registration": "Freeze code,theory,inputs,grid and authored T2 controls before first complete new matrix. All parent outcomes are exposed;no empirical holdout or external preregistration.",
+  "sources": {
+    "gaussian": {"path": "successors/gaussian-sampling-v1/results/study.json", "sha256": "0fc9918c860e2b4cf88a2fefc69bf6ff9dd817068dd6d85321e32190b277454a"},
+    "raw": {"path": "successors/photon-affinity-v1/results/study.json", "sha256": "7a4eda15f7a39bad47a684e28ca5a4cbfdaede2c9b1a7912b9afd565b3638e52"},
+    "binary": {"path": "successors/binary-gate-v1/results/study.json", "sha256": "fc9357887ad7a207ea60f5adbcd0fa825eb7704c14e71df9e5e9b8a3faa319ad"}
+  },
+  "images": 576,
+  "pairs": 576,
+  "pixels_per_image": 1024,
+  "reference_exposures": [100, 10000, 1000000, 100000000],
+  "gate_counts": [1, 100, 1000000, 1000000000000, 1000000000000000000, 1000000000000000000000000],
+  "targets": ["1/100", "1/20", "1/10"],
+  "moment_bits": 128,
+  "channel": "Independent X_hij~Poisson((E/N)*u_hi),B_hij=1{X_hij>=1};u=I/255 from accepted ideal gray,including background. E is the full-white expected photons per pixel summed across all gates;actual expected crop photons under h are E*sum_i(u_hi). N positive integer;uniform scalar schedule fixed and common to both hypotheses and every pixel.",
+  "binary_task": "Separate known simple-vs-simple pairs,equal priors,unit error costs. All other image parameters known. No composite inference,unknown defect width or implemented native classifier.",
+  "theorem": "Full gated counts are equivalent to their independent Poisson sums. Binary risk>=raw risk by data processing. A raw-count test applied to summed bits disagrees under the natural count coupling only if some gate/pixel has>=2 counts. P(X>=2)<=E[X(X-1)]/2 implies 0<=R_binary(E,N)-R_raw(E)<=K_E/N,K_E=E^2*sum_i(a_i^2+b_i^2)/4. Use accepted raw-risk upper U and outward K_upper for the sufficient bound min(1/2,U+K_upper/N). Fixed E then N->infinity recovers raw Bayes risk. Uniform schedules minimize this collision bound;no claim of globally optimal binary risk schedule.",
+  "classification": "Retain both raw lower>alpha and N<accepted first_not_excluded as exclusion reasons. Otherwise certify existence if min(1/2,U+K_upper/N)<=alpha;retain unresolved roles. If U<alpha record ceil(K_upper/(alpha-U)),at least1,and check its preceding integer fails this sufficient bound. No-margin and raw-upper-above-target remain typed. Necessary and sufficient counts are conservative,not exact optimal gate counts.",
+  "audit": "No kernel or study import. Enumerate all589824source pixels with exact integer gray numerators and sums of squares;check primary128bit dyadic moment boxes. Independently reconstruct each exposure card,target threshold and all41472decisions by rational cross multiplication. Reuse old raw and binary proof artifacts in place;shared source axes,theory and stdlib are not independent physical data or formal proof checking.",
+  "units": {"normalized_linear_intensity": "1", "reference_exposure": "1", "expected_detected_photon_count": "1", "independent_gate_count": "1", "equal_prior_error_probability": "1"},
+  "phase_wall_seconds": 600,
+  "maximum_report_bytes": 8388608,
+  "maximum_tape_uncompressed_bytes": 33554432,
+  "maximum_tape_compressed_bytes": 8388608,
+  "limits": {"new_measurements": 0, "physical_sensor_calibrated": false, "native_classifier_or_packet_evaluated": false, "physical_detection_or_width_validated": false, "adaptive_schedules_certified": false, "physical_time_frame_rate_or_feasibility_established": false, "exact_optimal_gate_budget_established": false, "independent_physical_confirmation": false, "operating_authority": "none"}
+}

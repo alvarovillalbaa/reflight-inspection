@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "6c8036f9a2145e42f3eeda0603abc4fa855d49763964fa6aa1d79983d1069239",
+    "audit.py": "0ec287d4638cf0feaa24c8e1235ed951b9f4692a69099c2967a5de7bc46c67e6",
+    "gaussian.py": "b73c4b6bc935d523db84ed78d442ac1a67424fb1304a7151ec472bc5f253b1fd",
+    "protocol.json": "7223026ad7e5b7f5548efd5dc04a47639d35d47905575b51ae69de34090550f5",
+    "record.py": "106c159d4065c546753477848dbf02578f44273d0d4a1091de0b42c517215c7f",
+    "reference.md": "57f4ef4de4ec63aae5117505bcf6f301df24b21cd5991fc2576b27aba59049b3",
+    "source-binding.json": "9eb8e009b65740fa5c585382e8089b4adc578d7a282b380c68e9c63397a947a2",
+    "source-review.json": "b6bf1678552ee1d827115585b111ca403ae3c73c20f4ae54c751f5b5205050ec",
+    "study.py": "833bee7a140ba43e1efc50458d9a184dfbf0e5b4fa12c94c78fccffab3eeff94",
+    "tests/unit/test_gaussian.py": "33c54a49057697c276b1be8c22be80f0aa832875f86f39b76cc8a102325f1afe"
+  },
+  "parent_sources_and_outcomes_already_exposed": true,
+  "recorded_at": "2026-11-19T16:51:02.220891+00:00",
+  "version": "ae07/gaussian-sampling/1.0.0"
+}

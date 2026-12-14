@@ -1,0 +1,13 @@
+{
+  "study": "ae07/pod-first-definitive-error/1.0.0",
+  "outage_diversity_receipt_sha256": "1eb5d6809087d83ee635fbfe347f867fa957ce95a4153f3b34f7e6332db487c3",
+  "shifted_channel_budgets": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "exact_missing_channels": [0, 1, 2, 3, 4],
+  "rules": ["four_vote", "five_vote", "joint", "consensus"],
+  "question": "Find the exact first integer calibration radius admitting any definitive false positive or false negative at each channel-shift budget and exact erasure count. Compare the unchanged vote and joint rules with agreement-only fusion.",
+  "offset_model": "Choose at most the specified number of channels. Each may take its own signed integer offset inside a common radius, constant for that channel across the panel. A first-error witness uses one shared erasure mask. For existence of any error the same threshold applies to specimen-specific erasures, since a mask attaining an error on one specimen can be used on all specimens.",
+  "consensus": "A definitive call requires both frozen vote rules to issue the same definitive call. Every other combination routes to review. Thresholds, individual vote decisions and fusion operate without labels.",
+  "secondary": "At zero bias find worst-case review under shared and specimen-specific erasures, separately on all, flawed and clean specimens. The maxima may come from different assignments.",
+  "controls": "Check monotonicity of the rule table and audit all finite and indefinitely safe cases using independent event-radius reachability over literal observations. Replay every witness with one shared mask and common channel offsets through the full panel.",
+  "scope": "A deterministic first-error threshold on the original simulated NASA Appendix B panel. Radius is measured in printed signal units. Physical or population detection probabilities and observed failure rates remain out of scope."
+}

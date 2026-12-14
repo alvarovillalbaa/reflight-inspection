@@ -1,0 +1,84 @@
+{
+  "study": "ae07/gfrp-reversal-cadence/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "0016ebec146799b4952a947d87827bb4fa21d2a90d88ec7e9b4406a7f599d1dc",
+  "producer": {
+    "repository": "propulsion-durability",
+    "study": "ae05/crack-front-curvature/1.0.0",
+    "verification_sha256": "41fb74dca83fdebbbc383443c454c503d5275e308adcd21bf8186766f3773e81",
+    "freeze_sha256": "4bb6918e2bbb0a50cc2bc8733f480404731ef15b1241f3b741cd874d046a6e5e",
+    "artifact_sha256": "2ff6250919f95a3c3cfa4011208f5b0672add23973bd5ed9ec9d8d95479b1f02",
+    "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "source_rows": 43640,
+    "checkpoints_consumed": 24,
+    "files_consumed": 3,
+    "producer_code_imported": false
+  },
+  "primary": {
+    "equivalent_bow_mm": 4,
+    "independent_transverse_shift_radius_mm": 5,
+    "common_planned_ordinals_without_omission": [1, 4, 7],
+    "common_planned_ordinals_with_one_omission": [1, 2, 4, 5, 7, 8],
+    "common_six_image_schedules_with_one_omission": 1,
+    "shared_one_omission_threshold_mm_outward": [4.474214, 4.474215],
+    "any_two_omissions_certifiable_from_eight": false,
+    "erasing_omissions_in_each_full_archive": [1, 2],
+    "first_issue_cycles_with_one_omission": {
+      "DEM_03": {"eight_image_schedule": 600366, "shared_six_image_schedule": 670366},
+      "DEM_04": {"eight_image_schedule": 670578, "shared_six_image_schedule": 670578}
+    },
+    "one_omission_transfer": [
+      {
+        "donor": "DEM_03", "recipient": "DEM_04", "donor_ordinals": [1, 2, 4, 5, 6, 7],
+        "recipient_threshold_mm_outward": [3.288975, 3.288976], "certifies": false
+      },
+      {
+        "donor": "DEM_04", "recipient": "DEM_03", "donor_ordinals": [1, 2, 4, 5, 7, 8],
+        "recipient_threshold_mm_outward": [4.474214, 4.474215], "certifies": true
+      }
+    ]
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 5,
+    "independent_synthetic_four_interval_boxes": 1296,
+    "independent_retained_mask_certificates": 768,
+    "independent_schedule_omission_claims": 2304,
+    "independent_omission_patterns": 9246,
+    "exact_producer_full_history_controls": 3,
+    "independent_nominal_repeat_transfers": 24,
+    "native_reference_python": "3.14.7",
+    "native_unit_tests": 26,
+    "native_superseded_pilot_main_rows": [240, 1280],
+    "native_main_v2_replayed_rows_and_packets_each": 1280,
+    "native_cross_split_pixel_pairs": 55296,
+    "native_independent_decimal_sizes": 166,
+    "native_packet_claim_tamper_refusals": 3,
+    "native_analysis_examples_cards_and_export": "PASS",
+    "native_fnd01_envelopes": 16,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 3,
+    "native_gitless_commands": 9,
+    "native_gitless_network_denial_probe": "PASS",
+    "native_gitless_preserved_receipt_sha256": "5607a7f45ebd8b8071eb253a792f0da83733b21a483e9b8a1ad30901fb46aa8e",
+    "study_gitless": {
+      "replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "files": 12,
+      "logical_bytes": 588180,
+      "sha256_manifest_sha256": "c35a5ec65867f9fc792cd4d1af7c88919bcfe956337dc91a9629a7f871334508",
+      "source_and_staged_digests_agree": true,
+      "byte_identical_replay": true,
+      "denial_probes": ["socket creation", "DNS", "original checkout read", "file write", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "wrong study pin", "changed producer receipt", "changed producer artifact", "changed first attempt", "false transfer success with recomputed study pin"]
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/gfrp-reversal-cadence-v1/freeze.json": "0016ebec146799b4952a947d87827bb4fa21d2a90d88ec7e9b4406a7f599d1dc",
+    "successors/gfrp-reversal-cadence-v1/results/first-attempt.json": "1228967dbf0f487140fa72d9aed6a0c17d012a5979ccf85f0d7d6531d17d6e94",
+    "successors/gfrp-reversal-cadence-v1/results/study.json": "1d552703704a5713835e06659eb03d453172af3f84be246e9b0937f0dd531efa",
+    "docs/results/2026/11-27/gfrp-reversal-cadence-findings.md": "3cefd3ca04e2bfd6e2139f20921f8a9f5ec70c47897e42813b196aba7b88ccf8"
+  },
+  "scope": "Retrospective complete enumeration and donor-only ordinal transfer on archived projected GFRP front contrast intervals under the producer's image-error model. Optical and timing calibration, future specimens, inspection authority and propulsion life remain open."
+}

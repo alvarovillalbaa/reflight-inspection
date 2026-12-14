@@ -1,0 +1,9 @@
+{
+  "study": "ae07/pod-joint-quorum/1.0.0",
+  "parent_receipt_sha256": "7ad87d61395f87f9396e14818e7916bdb1c97fa5f7b68c253e77e343872c87dc",
+  "rules": ["four_vote", "five_vote"],
+  "fusion": "Use a definitive vote rule if the other agrees or is unresolved. Opposite definitive calls force review. Preserve both separately frozen branches, with the same readings, offsets and missing cells supplied to both. The combiner cannot access labels.",
+  "primary": "At every inherited calibration checkpoint and shared omission count, find the worst jointly unresolved workload as a function of all inherited local-cell budgets. Record the whole panel and the flawed stratum separately. Compare against both frozen individual curves and keep explicit joint witnesses.",
+  "controls": "Verify both definitive calls independently against the simulated labels and certify no conflicting definitive calls for the full enumerated panel family. Reparse all 800 original printed signals and enumerate joint offset states independently. Check the erasure law against literal cell deletion on a toy model and check both branches for every attaining witness.",
+  "scope": "Retrospective deterministic comparison on the same simulated NASA Appendix B panel. The calibration grid, channel drift sparsity, missing-reading budgets and both individual vote thresholds are inherited unchanged. This provides no hardware, physical POD or qualified inspection claim."
+}

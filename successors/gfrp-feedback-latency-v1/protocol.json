@@ -1,0 +1,9 @@
+{
+  "study": "ae07/gfrp-feedback-latency/1.0.0",
+  "adaptive_receipt_sha256": "ec167701ba0eb1f8340df71607d415a16e251d4c6ca584223107c459be325047",
+  "observation": "A fixed nonnegative latency in loading cycles applies to either return flag after every attempt. At an ordinal the policy observes previous flags due by that specimen's measured cycle coordinate, including equality, before deciding whether to attempt. It can condition on the observed flag history and current ordinal. It takes neither the specimen identity nor damage values as inputs.",
+  "primary": "Across the inherited drift, loss and acquisition deadline roster, compute exact minimax attempt counts for all latency intervals induced by pairwise archive cycle gaps. A policy must attain a jointly certifying retained image mask for each repeat and all admissible loss patterns after its outstanding flags arrive.",
+  "secondary": "At the independent-bow, one-loss, eight-opportunity checkpoint, retain complete attaining policies as a scenario-by-scenario action table for every latency interval. Compare to the archived zero-delay optimum and predetermined worst-case attempt count.",
+  "certificate_timing": "The horizon is an acquisition deadline. Outstanding flags or images can arrive after it. No within-deadline measurement or certification timing is assumed.",
+  "scope": "Retrospective fixed-latency sensitivity on two measured GFRP fatigue repeats. Losses, drift and delivery delays are modeled. No variable-delay guarantee, physical image delivery assessment, maintenance decision or operational qualification."
+}

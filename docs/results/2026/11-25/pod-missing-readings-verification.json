@@ -1,0 +1,77 @@
+{
+  "schema_version": "ae07/pod-missing-readings-verification/v1",
+  "study": "ae07/pod-missing-readings/1.0.0",
+  "status": "PASS",
+  "primary_criterion_met": false,
+  "source": {
+    "source_report": "NASA/TM-20220013822, simulated Tables B.3 and B.4",
+    "parent_receipt_sha256": "c0370c9ff1ccb3f90847148ebdaf6829df46c6df25d12d07891af745912a5601",
+    "source_table_sha256": "0aff7c6318204b1e33527a2a67db97bb9280bab161fa103f8251582a7841a39c",
+    "sites": 80,
+    "source_signals": 800,
+    "specimen_code_disjoint_folds": 4
+  },
+  "results": {
+    "unique_absence_masks": 176,
+    "vote_counts": [
+      2,
+      3,
+      4
+    ],
+    "primary_missing_patterns": 120,
+    "thresholds_lowered": 249,
+    "heldout_flags_changed_by_refitting": 0,
+    "primary_unflawed_indeterminate_min_and_max": [
+      40,
+      40
+    ],
+    "four_vote_unflawed_indeterminate_min_and_max": [
+      7,
+      14
+    ],
+    "four_vote_per_site_mask_union": 15
+  },
+  "independent_exact_audit": {
+    "status": "PASS",
+    "site_mask_roles": 42240,
+    "threshold_minimality_checks": 2112,
+    "binary_completion_checks": 278640,
+    "common_threshold_certificates": 48
+  },
+  "gitless_replay": {
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "files": 18,
+    "bytes": 943698,
+    "network_denial_probes": 2,
+    "test_count_each_runtime": 4,
+    "byte_identical_result_and_first_attempt": true,
+    "rejected": [
+      "wrong freeze pin",
+      "repeat capture",
+      "changed source table"
+    ]
+  },
+  "native": {
+    "python": "3.14.7",
+    "unit_tests": 26,
+    "gitless_verification_commands": 9,
+    "network_denial": "PASS",
+    "packets_verified": 1280,
+    "packet_claim_tamper_rejections": 3,
+    "unsupported_release_claims": 0,
+    "fnd01_envelopes": 16,
+    "linked_bundle": "PASS",
+    "fnd01_tamper_rejections": 3,
+    "fresh_installation": false
+  },
+  "workspace_tests": 18,
+  "git_diff_check": "PASS",
+  "artifacts_sha256": {
+    "successors/pod-missing-readings-v1/freeze.json": "ae4131856b2191d9b4e8ab950cd457090c951c69b50aa64436d8b641d9bf827b",
+    "successors/pod-missing-readings-v1/results/first-attempt.json": "a949165a7f26f6819a5184055341b526463b6b745670f217f20699620984780b",
+    "successors/pod-missing-readings-v1/results/study.json": "aee5c45766d424a7f3920f64424e491f0b96fe4f91d71f4af664e946300e48b4",
+    "docs/results/2026/11-25/pod-missing-readings-findings.md": "a64d3439be83796c4224acc3e6bf04c5c0ac000d926d8f41a0e49696c24a4b61"
+  },
+  "scope": "Conditional exact decisions for withheld channels in the same simulated panel. Mask counts are not independent specimens. No physical detection, calibrated outage probabilities, review efficacy or authorization."
+}

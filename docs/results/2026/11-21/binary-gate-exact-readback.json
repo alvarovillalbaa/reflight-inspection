@@ -1,0 +1,21 @@
+{
+  "complete_CSV_cells_reopened": 84600,
+  "physical_validation": false,
+  "reader_sha256": "e5679b88f56c4b90faa592affa1bcfd1a87194e6822b4390506859fa9e409e88",
+  "scientific_counts": {
+    "CSV_cells": 84600,
+    "CSV_rows": 11064,
+    "all_exposure_exclusions": 7712,
+    "bound_not_excluding": 928,
+    "gate_roles": 2880,
+    "images": 576,
+    "max_necessary_gates_at_10_percent": 38482366137182077,
+    "min_necessary_gates_at_10_percent": 8866,
+    "necessary_gate_cards": 1728,
+    "pairs": 576,
+    "pixel_endpoint_pairs": 589824,
+    "target_roles": 8640
+  },
+  "status": "PASS",
+  "threshold_boundaries_rechecked": 3456
+}

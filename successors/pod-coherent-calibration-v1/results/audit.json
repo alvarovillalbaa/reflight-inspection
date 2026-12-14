@@ -1,0 +1,10 @@
+{
+  "exact_curve_steps_checked": 801,
+  "literal_omission_states_checked": 2464,
+  "panel_channel_assignments_checked": 488048,
+  "signal_shift_magnitudes_checked": 2773,
+  "source_readings_checked": 800,
+  "source_sites_checked": 80,
+  "status": "PASS",
+  "study_sha256": "7e618c3b699d08bc833af0ade93e7cb416fab44cec62f43f6d5c27e2217378d3"
+}

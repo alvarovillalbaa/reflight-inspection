@@ -1,0 +1,6 @@
+{
+  "status": "ATOMIC_NAVIGATION_PATCH_REFUSED",
+  "error": "Expected adjacent area-sampling findings/verification lines were absent from research-workspace.json;an existing analysis entry lies between them.",
+  "observed_after_refusal": "New findings file absent and both README additions absent;the multi-file patch changed no file.",
+  "correction": "Read the exact current AE-07 evidence list,then apply navigation using the actual verification entry. Frozen scientific files and first outcomes unchanged."
+}

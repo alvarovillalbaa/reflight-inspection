@@ -1,0 +1,16 @@
+{
+  "before_first_accepted_complete_matrix": true,
+  "earlier_failed_computation_and_admission_exposed": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "381bf6971284b2078c1be2675fb72388baa05b77d8cecf73b7725a7f1230b225",
+    "deviation.md": "dfd044d7a0aeb2c3447864b6a35dbd1af925ddd406903b4883688678e9fd4ffd",
+    "protocol.json": "c1483e8f8550a0e8d8bc579e9dc8343f8c2851ce8122d434d67a978ae0f4bf09",
+    "record.py": "1519aa70b329084c1a78b76a7b624a9ba45c7870da14b9493369ae2813a2a97e",
+    "source-binding.json": "213fba2ee9243981b989c74959afea9aaa584090802dc7ed83523d6322f8cf37",
+    "study.py": "b440cf061d0eca5f4b011bdaac91e1194e6128ef059701afbd3d4b98ebeb94f7",
+    "tests/unit/test_complete_adapter.py": "9ffd1d2284d401d1ddbccbd8efa576ae4bbc04e437da890f84c5af56b3dc5627"
+  },
+  "recorded_at": "2026-11-21T14:56:44.042495+00:00",
+  "version": "ae07/gate-affinity/1.0.2"
+}

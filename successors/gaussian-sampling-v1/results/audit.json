@@ -1,0 +1,45 @@
+{
+  "axis_weight_refinements": 36864,
+  "formal_proof_checker": false,
+  "freeze_sha256": "e59d27826ccf085fd8116693d38caa9629adc57c322ecd1470a6666611d232c9",
+  "ideal_pixel_refinements": 589824,
+  "physical_validation": false,
+  "primary_modules_imported": false,
+  "shared_Gaussian_theory_and_rational_arithmetic": true,
+  "status": "PASS",
+  "study_sha256": "0fc9918c860e2b4cf88a2fefc69bf6ff9dd817068dd6d85321e32190b277454a",
+  "summary": {
+    "bounded_error_counts": {
+      "0": {
+        "DISJOINT": 576,
+        "OVERLAP": 0,
+        "UNRESOLVED": 0
+      },
+      "1": {
+        "DISJOINT": 0,
+        "OVERLAP": 576,
+        "UNRESOLVED": 0
+      },
+      "1/2": {
+        "DISJOINT": 18,
+        "OVERLAP": 558,
+        "UNRESOLVED": 0
+      },
+      "1/4": {
+        "DISJOINT": 42,
+        "OVERLAP": 534,
+        "UNRESOLVED": 0
+      }
+    },
+    "cases": 576,
+    "ideal_separations_certified": 576,
+    "new_measurements": 0,
+    "pair_comparisons": 576,
+    "quantized_distinct_pairs": 162,
+    "quantized_equal_pairs": 414,
+    "triples": 192,
+    "unresolved_quantized_pixels": 0
+  },
+  "transpose_pairs": 288,
+  "version": "ae07/gaussian-sampling/1.0.0"
+}

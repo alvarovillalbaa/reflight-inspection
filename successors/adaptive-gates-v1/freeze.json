@@ -1,0 +1,23 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "3d0c7dfdc9ebf845f6fdf8edd58ca887526aca612b8cbdde38a78ebb0df4a62d",
+    "bounds.py": "d2196087122508d0306c91152a30709ef954519e143e79f10a9d024db688b06d",
+    "check_bounds.py": "a64df04cd98d1da2112adbd25c40fc86f0f903d26557130031fb96a6370d8934",
+    "inputs.py": "b59dea23c00a16ebb9e55f2e0cc5f5cb0dce24fcc5e764c4e1f64a368eb0cf27",
+    "protocol.json": "7490647cf370e06c4dab854b37fc7869110179b9af73a24e58d14a79c4c327d4",
+    "run.py": "7120978bb505d3f25190acb6cc9ef5411a0a82ab7c651bdcf2c4f64e87e516cd",
+    "tests/test_adaptive.py": "de224db97d8975870991b63eb7fe6c7006ff63facc780068d23f7ba52f875919"
+  },
+  "recorded_at": "2026-11-24T23:42:56.010787+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/binary-gate-v1/results/study.json": "fc9357887ad7a207ea60f5adbcd0fa825eb7704c14e71df9e5e9b8a3faa319ad",
+    "successors/gate-affinity-v1.0.2/freeze.json": "1e0e99c2b0f07526cfed7c6bc2ab9f0cb8052278d4243238bdb9800d5dd7f664",
+    "successors/gate-affinity-v1.0.2/protocol.json": "c1483e8f8550a0e8d8bc579e9dc8343f8c2851ce8122d434d67a978ae0f4bf09",
+    "successors/gate-affinity-v1.0.2/results/audit.json": "929512d7951aefe3d646adbd5f509d3b806e2820897931045fbd34d6da2bca4c",
+    "successors/gate-affinity-v1.0.2/results/decisions.csv.gz": "b743624e0fe1717c807e98c4027ddef5e467df8fc8b5f3fbb6af988f119ab038",
+    "successors/gate-affinity-v1.0.2/results/study.json": "5e1237cf4db186d6692443f2ad5f322a9332ead435b7ed6ac97954479597787c"
+  },
+  "version": "ae07/adaptive-gates/1.0.0"
+}

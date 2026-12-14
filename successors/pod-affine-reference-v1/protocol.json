@@ -1,0 +1,13 @@
+{
+  "study": "ae07/pod-affine-reference/1.0.0",
+  "parent_receipt_sha256": "985b481b8550d6b8a514bd82b0d1d6a5c6ae5cec0db835de6f5d88dbf140f635",
+  "reference_signal_units": [0, 200, 220, 240],
+  "primary_reference_signal_units": 220,
+  "exact_missing_channels": 2,
+  "affected_channel_budgets": [2, 3],
+  "gain_halfwidth_ppm": [0, 30000, 50000, 150000],
+  "offset_halfwidth_signal_units": 50,
+  "reference_readout_error_signal_units": 0,
+  "reference_model": "one exact known input on each present channel, same fixed affine calibration as all its specimen observations",
+  "metrics": ["total", "flawed", "clean"]
+}

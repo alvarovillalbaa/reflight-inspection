@@ -1,0 +1,13 @@
+{
+  "study": "ae07/pod-outage-diversity/1.0.0",
+  "parent_receipt_sha256": "60c552ef6f5c004c42d7eca9699d317911d99dbf20d285bb48221147abffa232",
+  "rules": ["four_vote", "five_vote", "joint"],
+  "specimens": 80,
+  "channels": 10,
+  "omissions_per_specimen": 2,
+  "maximum_distinct_pairs": [1, 2, 3, 4, "unrestricted"],
+  "design": "Keep the exact two-channel differential calibration family, all inherited radius checkpoints, and the original thresholds and fusion. Each specimen loses exactly two of the ten readings. Across the 80 specimens use at most k distinct omitted pairs. The unrestricted case allows any assignment from the 45 pairs.",
+  "primary": "At each radius and diversity limit, maximize the number of unresolved sites for each of the three rules, first on the entire panel and separately on the flawed stratum. Store attaining assignments and compare with the inherited shared omission and independently missing site controls.",
+  "audit": "Reparse the pinned printed-signal table, reconstruct independent vote-state probes and packed tallies, and solve bounded coverage by iterative union. Replay every witness literally and verify that neither branch makes a wrong definitive call or conflicts throughout the family.",
+  "scope": "Retrospective deterministic stress test of NASA/TM-20220013822 Appendix B simulated data; no physical probability of detection, failure prevalence, observed instrument outages or flight clearance."
+}

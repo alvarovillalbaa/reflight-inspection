@@ -1,0 +1,12 @@
+{
+  "review_date": "2026-11-20",
+  "parent": "All576 ideal images and576pairs from the frozen Gaussian sampling study;all192triples and all authored widths,lengths,phases,axis orientations,variance schemes retained. No source image,label or new specimen body.",
+  "linear_radiometry": "New explicit model assumption I/255 proportional to expected photons;not inferred from the parent's DN notation and not physically calibrated.",
+  "mathematical_sources": [
+    {"url": "https://www.stat.yale.edu/~pollard/Manuscripts%2BNotes/Beijing2010/Chap1_12July2010.pdf", "inspected": "section1.7 scalar hell.poisson[2] identity;finite independent products derived locally", "retrieval": "Initial direct open returned502;opening the search result succeeded. No source body stored."},
+    {"url": "https://arxiv.org/pdf/1401.4788", "inspected": "Frank Nielsen2014,section2 Eq44 equal-prior error/TV identity;local min and Cauchy-Schwarz derivation supplies affinity sandwich", "retrieval": "PDF text inspected;no source body stored."}
+  ],
+  "unrelated_open": "An incorrect arXiv HTML identifier opened an unrelated youth-policy paper during navigation. It supplies no theory,data or claim in this study.",
+  "physical_calibration_or_empirical_validation": false,
+  "new_measurements": 0
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "ae07/pod-crossed-review-verification/v1",
+  "project": "AE-07",
+  "status": "PASS",
+  "scope": "Finite-panel analysis of NASA's public worked example. Physical inspection reliability, reviewer dispositions and qualification remain unevaluated.",
+  "source_extraction": {
+    "report": "NASA/TM-20220013822",
+    "tables": [
+      "B.3",
+      "B.4"
+    ],
+    "poppler_version": "26.04.0",
+    "matching_text_modes": [
+      "layout",
+      "raw"
+    ],
+    "visually_inspected_print_pages": [
+      34,
+      35
+    ],
+    "specimen_codes": 80,
+    "inspectors": 10,
+    "matched_signals": 800,
+    "retained_pdf_http_etag_agrees_with_md5": true
+  },
+  "independent_audit": {
+    "status": "PASS",
+    "calibration_cards": 360,
+    "decisions": 9600,
+    "arm_outcomes": 12,
+    "zero_event_brackets": 2,
+    "mutation_refusals": 2,
+    "retained_results_unchanged": true
+  },
+  "verification": {
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "focused_successor_tests_per_python": 3,
+    "gitless_source_export_files": 12,
+    "gitless_source_export_bytes": 2004481,
+    "denied_network_probe_count": 2,
+    "first_attempt_and_study_byte_identical": true,
+    "native_python": "3.14.7",
+    "native_unit_tests": 26,
+    "native_export_replay": {
+      "pilot_slots": 240,
+      "main_slots": 1280,
+      "corrected_main_v2_slots_and_packets": 1280,
+      "cross_pixel_pairs": 55296
+    },
+    "existing_contract_environment": {
+      "fnd_envelopes": 16,
+      "linked_bundle": "PASS",
+      "tamper_rejections": 3
+    }
+  },
+  "sha256": {
+    "successors/pod-crossed-review-v1/source.json": "4baf19042617baf0712cf6c551537c16137ee2c6122cae40a6eed25cd62ebe1a",
+    "successors/pod-crossed-review-v1/source/nasa-tm-20220013822.pdf": "a3ec68d88d9cd7c5e6a05a95b196d06d3944e6d52bb2a20dee6e834ab5a9f22b",
+    "successors/pod-crossed-review-v1/source/signals.csv": "0aff7c6318204b1e33527a2a67db97bb9280bab161fa103f8251582a7841a39c",
+    "successors/pod-crossed-review-v1/freeze.json": "a969ce1981a7183c8d1c9ba2044b924f2b01690e0336cc1a08a0633632c55c14",
+    "successors/pod-crossed-review-v1/results/first-attempt.json": "32ad1b1122a388d068f2183660aa47d042531547ddd319e1880f7d3964b9841d",
+    "successors/pod-crossed-review-v1/results/study.json": "438f9cd0e239dd6229dd37588314e99ea661af778ad20fd87dd620f3fbec43df",
+    "docs/results/2026/11-25/pod-crossed-review-findings.md": "9cfd161cb6607d05363b50bad4197675a7d8a6945fb0b413e25d5526380182c5"
+  }
+}

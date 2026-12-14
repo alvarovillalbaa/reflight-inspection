@@ -1,0 +1,24 @@
+{
+  "study": "ae07/gfrp-reversal-cadence/1.0.0",
+  "producer": {
+    "repository": "propulsion-durability",
+    "study": "ae05/crack-front-curvature/1.0.0",
+    "verification": "docs/results/2026/11-27/crack-front-curvature-verification.json",
+    "verification_sha256": "41fb74dca83fdebbbc383443c454c503d5275e308adcd21bf8186766f3773e81",
+    "freeze": "successors/crack-front-curvature-v1/freeze.json",
+    "artifact": "successors/crack-front-curvature-v1/results/study.json"
+  },
+  "projection": "independent",
+  "shift_radius_mm": "5",
+  "interior_span_mm": "135",
+  "specimens": ["DEM_02", "DEM_03", "DEM_04"],
+  "matched_repeats": ["DEM_03", "DEM_04"],
+  "checkpoints_per_specimen": 8,
+  "max_missing_counts": [0, 1, 2],
+  "bow_budgets_mm": ["0", "2", "4", "5"],
+  "primary_bow_mm": "4",
+  "selection": "For a fixed planned count and omission count maximize the worst-surviving bow threshold. Break ties with earliest last scheduled ordinal, then ascending ordinal sequence. At a fixed bow choose the smallest planned count with a strict certificate. The two donor designs use only their own outcome table; transfer them by ordinal to the other nominal 40 N m repeat. The common design explicitly uses both histories.",
+  "prefix": "Issue at each recorded ordinal, count omissions among the scheduled images observed by that issue, and evaluate only those scheduled ordinals up to the issue. Preserve timestamps and unsuccessful controls.",
+  "loss_scope": "Omission of any at most q planned images, including the first or last. Missing data are discarded. No interpolation, imputation, or confirmation by future observations.",
+  "applicability": "Retrospective schedule design and nominal-repeat transfer on imported projected front contrast intervals. Independent ±5 mm transverse shifts and independently bounded equivalent axial bow. No camera calibration, defect detector validation, prospective timing, fracture or operational decision."
+}

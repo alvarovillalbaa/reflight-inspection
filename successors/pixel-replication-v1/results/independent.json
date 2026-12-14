@@ -1,0 +1,26 @@
+{
+  "aggregate_fields_reconstructed": 120,
+  "derived_pixels_rebuilt": 22282240,
+  "freeze_sha256": "5543bf59324a66c169fdc6263287ab7578dcfca0d57d122f6bdde00ab7ab5020",
+  "imports_primary_image_kernel": false,
+  "metric_available_cases": 230,
+  "metric_geometry_invariance_checks": 920,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "rational_component_score_controls": 2160,
+  "scheduled_rows_reconstructed": 1024,
+  "separate_threshold_sign_checks": 2864,
+  "separate_union_find_segmentations": 1024,
+  "shared_dependencies": [
+    "identity-bound admission and native PGM decoding",
+    "metric-admission predicate",
+    "strict JSON and canonical byte encoding",
+    "written geometry/score definitions"
+  ],
+  "source_admitted_cases": 256,
+  "source_refused_cases": 0,
+  "status": "PASS",
+  "study_sha256": "e51edf7fd702aeacc7c3a70eabc11c21eea28ff581faed0ece366dbc768ecec2",
+  "unresolved_threshold_signs": 0,
+  "version": "ae07/pixel-replication/1.0.0"
+}
