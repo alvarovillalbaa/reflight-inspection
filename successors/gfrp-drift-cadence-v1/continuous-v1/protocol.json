@@ -1,0 +1,10 @@
+{
+  "study": "ae07/gfrp-drift-cadence-continuous/1.0.0",
+  "parent_receipt_sha256": "624acecf7a346cbb5110688b871def29abe5b0dc4cbfce6d5ed3af78f4f08367",
+  "parent_freeze_sha256": "a9638d2c88c995ef57effc28dd71b8bb5cfca509380a6496d09e440084725932",
+  "parent_study_sha256": "9de6c4f9c42524b2496038649916acbe365f38d7bf4768e0f1a5a76436c12314",
+  "primary": "Close all 38 previously unresolved continuous rate curves using exact convex pivot segments and their lower envelope. Inherit the other 730 certified curves. Find every exact continuous worst-omission rate and best eligible plan over the nonnegative drift domain, using both 40 N m specimens and the originally registered issue, count and omission budgets.",
+  "ties": "For curves tied on an interval prefer the lowest indexed pivot, the earliest named specimen and smallest retained mask, or the plan finishing earliest and then with the lexicographically earliest ordinal list, respectively. At an isolated equality any attaining witness is admissible.",
+  "audits": "Independently check all convex pivot pieces in the unprojected system and every min and max envelope over complete piece partitions. Reproduce all parent point and inverse rate values on the same retained masks and schedule cells. Use the independent rate as a constant tail after the global saturation point.",
+  "scope": "Post-outcome continuous algebra on the same archived observations. It preserves the registered error definitions, conditional interpretation, negative results and first outcomes."
+}

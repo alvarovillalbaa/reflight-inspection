@@ -1,0 +1,11 @@
+{
+  "study": "ae07/pod-affine-shared-certificate/1.0.0",
+  "parent_receipt_sha256": "3ca2639449e13f2ad933424d9d0e00c57d177548f48e5851b105dc7ebcb44f38",
+  "exact_missing_channels": 2,
+  "affected_channel_budgets": [2, 3],
+  "gain_halfwidth_ppm": [0, 30000, 50000, 150000],
+  "offset_halfwidth_signal_units": 50,
+  "target": "exact total, flawed and clean referral maxima under one fixed affine calibration per affected observed channel",
+  "primary": {"affected_channels": 3, "gain_halfwidth_ppm": 50000},
+  "evidence": "frozen exposed simulated panel and exact worst-case referral counts"
+}

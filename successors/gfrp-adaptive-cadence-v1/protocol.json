@@ -1,0 +1,13 @@
+{
+  "study": "ae07/gfrp-adaptive-cadence/1.0.0",
+  "outage_receipt_sha256": "d92ba962c9c12b2e0a9a1a80b67e5138b27c6521cdee6735267c0699a6c1f6e4",
+  "matched_repeats": ["DEM_03", "DEM_04"],
+  "strict_target_mm2_per_100000_cycles": "10",
+  "loss_budgets": [0, 1, 2],
+  "comparison_drifts_mm_per_100000_cycles": ["0", "2", "4", "5", "independent"],
+  "primary": "At every issue ordinal, find the least worst-case number of acquisition attempts under up to the loss budget. Compare the best fixed mask with the best causal policy that can stop or skip later ordinals based on which attempts returned an image. Cover the full nonnegative bow-drift domain using all exact changes of the inherited joint success predicate.",
+  "secondary": "Among policies and fixed masks at their own optimal worst-case attempt count, find the least number of attempts on the no-loss branch. Also retain the earliest decisive ordinal as a tie break. Save complete adaptive policy trees and fixed masks for all last-issue comparison points.",
+  "observation": "The same policy runs for both archived specimens. It observes image-return flags immediately after each attempted ordinal and never conditions on measured damage values or specimen identity. A retained mask must certify the strict ordered rate inequality for both specimens. Skipped ordinals cannot be recovered. The adversary can omit any attempted images up to the budget, including isolated point losses.",
+  "audit": "Recover the exact joint success change points independently from the pinned continuous rate curves. Check fixed masks by direct submask enumeration, minimal causal attempt budgets by an independent Boolean reachability calculation, and the complete saved witness trees by executing all admissible histories.",
+  "limits": "Retrospective analysis of eight measured image times per repeat with modeled lost acquisitions and inherited registration uncertainty. No loss probability, prospective schedule validation, camera switching cost, damage detection or operating authorization is estimated."
+}

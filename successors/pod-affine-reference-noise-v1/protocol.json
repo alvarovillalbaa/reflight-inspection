@@ -1,0 +1,14 @@
+{
+  "study": "ae07/pod-affine-reference-noise/1.0.0",
+  "parent_receipt_sha256": "5aa7bde92d6c74d8b09b0bf0c4164d448d544672dfff15d63fe4b14b48891f2b",
+  "reference_design_domain_signal_units": [200, 240],
+  "fixed_reference_signal_units": [0, 200, 220, 240],
+  "maximum_reference_readout_error_signal_units": 7,
+  "exact_missing_channels": 2,
+  "affected_channel_budgets": [2, 3],
+  "gain_halfwidth_ppm": [0, 30000, 50000, 150000],
+  "offset_halfwidth_signal_units": 50,
+  "target": "the first possible referral among 80 sites and the best continuous reference placement by that threshold",
+  "noise_model": "one independently bounded additive reference readout error per available channel, including healthy channels; the reference and site readings otherwise share a fixed affine calibration",
+  "primary": {"affected_channels": 3, "gain_halfwidth_ppm": 50000}
+}

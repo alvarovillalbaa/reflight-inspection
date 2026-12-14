@@ -1,0 +1,22 @@
+{
+  "size_pixels": 32,
+  "center_exact": "16",
+  "background_DN_exact": "240",
+  "widths_exact": ["1/8", "1/4", "1/2", "1", "2"],
+  "lengths_exact": ["4", "8", "16"],
+  "contrasts_DN_exact": ["64", "128", "240"],
+  "blur_widths_exact": ["0", "1/2", "1", "2"],
+  "phases_exact": ["0", "1/4", "1/2", "3/4"],
+  "orientations": ["V", "H"],
+  "alias_blur_widths_exact": ["0", "1/4", "1/2"],
+  "alias_width_contrast": [
+    {"width_exact": "1/8", "contrast_DN_exact": "240"},
+    {"width_exact": "1/4", "contrast_DN_exact": "120"},
+    {"width_exact": "1/2", "contrast_DN_exact": "60"}
+  ],
+  "fixed_contrast_DN_exact": "240",
+  "evidence_class": "authored_analytic_image_formation",
+  "coordinate_unit": "pixel pitch units;no physical length conversion",
+  "physical_optical_transfer_or_scale_calibrated": false,
+  "native_case_images_or_labels_modified": false
+}

@@ -1,0 +1,20 @@
+{
+  "version": "ae07/gfrp-prefix-area/1.0.0",
+  "producer_version": "ae05/crack-front-pair-bounds/1.0.0",
+  "producer_receipt_sha256": "fcba2d8297d9121c2d16e35ffbda0f865073be65afd1306b54819b1f9c700f4c",
+  "producer_artifact_sha256": "14a1be01ec9b67af8e6f7b8cf18dc8dae0e41812f9236ae15f545fdff476b278",
+  "dataset_doi": "10.17632/vbs8kbv9wt.2",
+  "specimen": "DEM_02",
+  "moment_Nm": 50,
+  "span_mm": "145",
+  "axial_error_mm": "1/4",
+  "camera_radius_mm": "5",
+  "drift_per_transition_mm": "5/2",
+  "cycles": [163, 452, 682, 932, 5902, 45002, 61002, 310002],
+  "retreat_per_transition_mm": ["0", "1/20", "1/10", "1/4", "1/2", "1", "2"],
+  "translation_models": ["independent", "bounded_drift", "shared"],
+  "question": "Can intermediate observed images tighten the area-change interval or advance a positive growth certificate relative to the same initial image?",
+  "comparison": "At each observed cycle after the first, compare the direct initial-to-issue interval, a forward-only chain of lower bounds, and full scalar difference closure. Build each graph using only checkpoints up to the issue. Keep the same baseline, units and model throughout every path. Report exact witnesses and flag a positive cycle as inconsistent input.",
+  "primary": "For each translation and per-transition retreat allowance, report issues with a stronger lower bound or narrower interval versus the direct comparison and the first positive lower bound under each method. Report the 0.25 mm sensitivity and every no-gain result.",
+  "limits": "One measured GFRP demonstrator specimen and nominal optical reports. Scalar compatibility supplies interval consequences. Numerical validity does not calibrate metrology, prove geometric sharpness across all images or imply an operational inspection decision."
+}

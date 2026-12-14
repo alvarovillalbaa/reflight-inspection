@@ -1,0 +1,17 @@
+{
+  "study": "ae07/gfrp-drift-cadence/1.0.0",
+  "rate_cadence_receipt_sha256": "2e61ca95bb419bfdfd6098b50b424da0a77906020db4b25786c010ce32342334",
+  "producer_bow_drift_receipt_sha256": "6e1718f00d7095144b054967359b7c843d4d36725ffe06662d0e6983bbe835e6",
+  "absolute_bow_mm": "4",
+  "cycle_scale": 100000,
+  "specimens": ["DEM_02", "DEM_03", "DEM_04"],
+  "matched_repeats": ["DEM_03", "DEM_04"],
+  "projection": "independent",
+  "omission_budgets": [0, 1, 2],
+  "fixed_drift_mm_per_cycle_scale": ["0", "1", "2", "4", "8", "independent"],
+  "strict_targets_mm2_per_cycle_scale": ["0", "10", "20", "30"],
+  "primary": "At each fixed drift, maximize the worst surviving ordered rate over both 40 N m repeats and all losses up to budget. Compare every planned count and issue ordinal up to 8. At each strict target, maximize the infimum drift admitting a retained trajectory with a rate at or below the target. Keep the exact boundary and distinguish thresholds of zero and no finite failure.",
+  "continuous": "At every retained mask test whether the inherited analytic form max(independent floor, common rate minus projected drift) has one pivot attaining both endpoints. Keep constant cases, the least common attaining pivot, or an unresolved status for the continuous rate formula with independently solved point and inverse optima.",
+  "ties": "Use the earlier final planned ordinal and then the lexicographically earlier ordinal list among equal schedules. Select the limiting pair by specimen and integer retained mask within equal worst scores.",
+  "scope": "Artifact-only handoff after the AE-05 drift result. Preserve the original independent bow controls, observed cycles and image support. Uncalibrated camera drift, retrospective checkpoint selection, and no new structures or operational inspection."
+}

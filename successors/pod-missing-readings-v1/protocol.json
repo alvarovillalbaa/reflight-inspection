@@ -1,0 +1,16 @@
+{
+  "version": "ae07/pod-missing-readings/1.0.0",
+  "question": "Can thresholds calibrated to a known incomplete panel recover referrals of the smallest flawed sites without increasing held-out unflawed referrals?",
+  "parent_receipt_sha256": "c0370c9ff1ccb3f90847148ebdaf6829df46c6df25d12d07891af745912a5601",
+  "source": "NASA/TM-20220013822, Tables B.3 and B.4. Same 80 simulated sites, 800 signals and specimen-code holdouts as the complete-panel study.",
+  "missing_counts": [0, 1, 2, 3],
+  "vote_counts": [2, 3, 4],
+  "site_budget": "1/100",
+  "floor": 200,
+  "primary": {"missing": 3, "votes": 3},
+  "fixed_mask": "Enumerate each missing-inspector set. Apply the same known mask to training and test sites. Compare the inherited full-panel threshold and a threshold calibrated on the available inspectors using the original clean training roster, strict comparisons and the same site budget. A site not flagged by an incomplete-panel rule is a policy decision, not a certificate of the original full-panel outcome.",
+  "criterion": "For the primary case, require more smallest-flaw referrals summed across held-out site-mask pairs with no additional unflawed referrals summed on those same masks. Report worst and best fixed-mask counts as well as sums. Keep the possible and guaranteed referrals when each test site can have its own missing mask, without assigning a missingness distribution or counting site-mask roles as independent specimens.",
+  "incomplete_evidence": "At the frozen full-panel threshold, declare referral if observed positives already reach quorum, clear for that rule if observed positives plus the number missing are below quorum, and indeterminate otherwise. Exhaustively compare to compatible binary completions and retain the always and ever indeterminate site sets. No imputed positive or negative votes and no human adjudication results.",
+  "proof": "Independently count positive readings and check each learned threshold at its exact value and one signal quantum below. For each fold, vote count and missing count, the largest mask-specific threshold equals the least common threshold that controls all the training masks. Verify this by exhaustion. Report it as an empirical calibration condition; the held-out union of false alerts may increase if masks differ by site.",
+  "limits": "Simulated worked example. Absences are modeled and do not depend on the observed signals for the fixed-mask calibrations. Site-dependent mask unions are stress tests. No physical detection probability, random-outage distribution, human review outcome or qualification is estimated."
+}

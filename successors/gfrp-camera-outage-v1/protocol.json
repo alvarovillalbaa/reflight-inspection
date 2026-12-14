@@ -1,0 +1,14 @@
+{
+  "study": "ae07/gfrp-camera-outage/1.0.0",
+  "parent_receipt_sha256": "12f0d7c89fe2f96b2d78338178b2b243b33a3aa071028073bbf633b8172d4d39",
+  "matched_repeats": ["DEM_03", "DEM_04"],
+  "cycle_scale": 100000,
+  "strict_target_mm2_per_cycle_scale": "10",
+  "maximum_outage_intervals": [1, 2],
+  "comparison_drifts_mm_per_cycle_scale": ["0", "2", "4", "5", "independent"],
+  "primary": "For a fixed schedule and arbitrary blackout start times in either archived repeat, find the shortest total blackout duration that can reduce the certified ordered outer-to-center growth contrast to at most 10 mm2 per 100000 cycles. Obtain the exact frontier across the full nonnegative camera-bow drift domain for one and for two blackout intervals, maximizing the first failing duration by planned count and available issue.",
+  "blackout_model": "A scheduled image at any point of a closed blackout interval is lost. Endpoints can be real cycle coordinates, and point intervals have duration zero. Allow up to the registered number of separate intervals with a budget on the sum of their elapsed cycles. The same schedule is chosen by archive ordinal for each specimen. Blackout placements and actual inter-image cycle spans can differ between specimens.",
+  "ties": "Among equally robust plans, prefer the earlier last ordinal and then the lexicographically earlier index list. Among equally short failing outages prefer the earlier specimen name and then the smaller integer loss mask. Choose the earliest gap when minimum-span constructions tie.",
+  "controls": "The earliest drift at which the first failing duration is zero must equal the inverse fixed arbitrary-loss result for the same number of missing images. Independently enumerate interval unions, all drift onsets and the complete set of eligible schedules.",
+  "scope": "Secondary analysis of the same two archived 40 N m GFRP repeats and the inherited absolute bow and independent transverse-shift allowances. It concerns missing recorded images in a modeled blackout. It does not estimate actual camera failure frequencies, validate prospective inspection schedules or authorize operation."
+}

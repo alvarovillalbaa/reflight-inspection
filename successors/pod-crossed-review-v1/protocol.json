@@ -1,0 +1,15 @@
+{
+  "version": "ae07/pod-crossed-review/1.0.0",
+  "question": "How do pooled and inspector-specific thresholds compare when entire sites are withheld in the published crossed signal-response example?",
+  "registration": "Source tables and methods were inspected before freezing, including the reported decision floor. No threshold search or held-out results precede this freeze.",
+  "source": "NASA/TM-20220013822 Tables B.3 and B.4. Verify 40 flawed rows, 40 unflawed rows and 10 inspectors. Maintain exact printed magnitude, declared flaw indicator, specimen code and index. Independently extract both table layouts and visually inspect printed pages 34 and 35.",
+  "folds": "Assign specimen codes to four folds starting with all unflawed table rows in index order, then all flawed rows in index order, using (row index - 1) modulo 4 at the first appearance of a code. Repeated codes across tables stay in the same fold. Fit using only unflawed rows outside the held-out fold. Draw no inference about the physical equivalence of repeated codes.",
+  "censor_floor": 200,
+  "comparison_fixed_threshold": 600,
+  "training_false_call_budgets": ["1/100", "1/20", "1/10"],
+  "primary_false_call_budget": "1/100",
+  "threshold_rule": "Refer for review if signal exceeds the threshold. Clip all signals below 200 for threshold selection only. For each training set take the smallest threshold at or above 200 with at most floor(n times budget) training referrals. Evaluate pooled thresholds for ten known inspectors, separate thresholds per inspector, and a threshold pooled after also omitting the evaluated inspector from all calibration data. Preserve the fixed published decision threshold of 600 as an untuned benchmark.",
+  "scoring": "Report each of the 800 site-inspector outcomes once per arm and budget. Summarize flawed referrals, missed flaws, unflawed referrals, per-inspector extremes, the lowest size quartile (the smallest ten flaws, ties by index), and unflawed sites with any referrals. Keep paired outcome changes on identical held-out sites. The false-call constraint applies to training, and held-out rates are measured only after threshold selection.",
+  "independence_demonstration": "At the fixed 600 threshold, compute the one-sided 95% zero-event binomial upper limit twice if both counts are zero: falsely treating 400 judgments as independent, and treating 40 unflawed sites as independent with a fixed panel and any referral as the event. Check the closed exact rational bracket to one billionth. These have different estimands and illustrate repeated judgment denominators, never confidence for a physical procedure.",
+  "limits": "A public worked example with known flaw indicators on an authored crossed panel. Threshold and referral differences give no instrument reliability, human review outcome, actual calibration coverage, flaw qualification, maintenance or flight authority."
+}

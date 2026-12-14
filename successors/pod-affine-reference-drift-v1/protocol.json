@@ -1,0 +1,8 @@
+{
+  "study": "ae07/pod-affine-reference-drift/1.0.0",
+  "reference_noise_receipt_sha256": "837a4b19285cb4d8aa94c2ccf431ea9ee32a332c063c1105ad7c944bbadb0888",
+  "base_gain_halfwidth_ppm": [0, 50000, 150000],
+  "reference_noise_halfwidth_signal_units": [0, 1, 2, 3],
+  "max_gain_change_ppm": 50000,
+  "scope": "Find the first possible referral as channel gain changes between reference acquisition and panel acquisition. Keep the gain change fixed across the panel for each affected channel; hold each channel's offset fixed. Compare inherited fixed references and optimize reference level continuously."
+}

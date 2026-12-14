@@ -1,0 +1,15 @@
+{
+  "original_files": {
+    "audit.py": "56d023cccf6f62b2e18c1b3bb5111efda37f06e1697e4da515c93e4bc3b589e8",
+    "freeze.json": "673c78ebc7fc251999177c4537a7c3b35c4ffe8957b10c63439aba947f7122e7",
+    "kernel.py": "e884107c4daba11f7abcee8618f9643c120dd9ee75e90ec97806ed2b7997588f",
+    "protocol.json": "1db8b0b0d44257a06c7dba8bc5ef899bf4b7ff1e0b3802a3ca61e0a28ef0a2d3",
+    "record.py": "c9e561586f2753df6a1b922272e997ce9b2b9f8307d7a410b987826e08449a71",
+    "reference.md": "fbef2c4a46cca691325b4d5f98fb546b474d5f122c57fc7c9a8cff2351f46769",
+    "source-binding.json": "f3ddf8c6eff63fd60045f225adbd727df71321b5b594747d01115608e1b15f57",
+    "source-review.md": "7de3fb98939e446ae360f67923cad0b59846008ae07aab2dd36af0a13c367e76",
+    "study.py": "8f8e1ecb4dacd76b480cf7939b275027b89482ce30fb2d522c2b0d08c8b89c8c",
+    "tests/unit/test_gate_affinity.py": "1a9808817edc2a4923d0adbfef3ead14c0eb387c8d8a398a16906b3fe4c2a055"
+  },
+  "scope": "Original freeze,math kernels,audit,tests,source binding and rejected first capture remain. Successor corrects only exact JSON integer input representation and reuses frozen scientific functions in place."
+}
