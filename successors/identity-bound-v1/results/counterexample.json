@@ -1,0 +1,249 @@
+{
+  "cases": [
+    {
+      "case": {
+        "asset": {
+          "applicability": "T2-flat-cover",
+          "asset_id": "T2-aircraft",
+          "component_id": "target",
+          "configuration": "v1",
+          "material": "aluminum-surrogate",
+          "replacement_events": [],
+          "service_history": []
+        },
+        "case_id": "T2-target",
+        "ground_truth_status": "resolved",
+        "image": {
+          "calibration_ref": "T2-grid",
+          "camera": "camera-A",
+          "component_id": "target",
+          "configuration": "v1",
+          "coverage": "declared_surface_complete",
+          "lighting": "diffuse",
+          "path": "image.pgm",
+          "pose": "normal",
+          "quality_flags": [],
+          "scale_m_per_pixel": 0.001,
+          "sha256": "38ab3ad940676e9e1cf1742caba36088731a4b9edc88ee358f57daeee1d3a25c",
+          "timestamp": "2026-01-01T00:00:00Z"
+        },
+        "inspection_time": "2026-01-01T00:00:00Z",
+        "procedure_ref": "urn:T2:research-only",
+        "schema_version": "ae07-case-v1",
+        "telemetry": {
+          "path": "telemetry.json",
+          "sha256": "ed527fd6250b477d5bb2860950ecaa594c34dc49676312d274e4f737bd856de9"
+        }
+      },
+      "case_sha256": "1b210c61e618850d97a86d017ed93daaadf893d8990b6181104ec98a34ec3458",
+      "legacy_prediction": {
+        "abstained": false,
+        "arm": "telemetry",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 0.0,
+          "regions": [],
+          "telemetry": 0.0,
+          "visual": 0.0
+        },
+        "flagged": false,
+        "inference_version": "ae07-triage-v2",
+        "missing": [],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.06666666666666667,
+        "regions": [],
+        "review_required": false,
+        "route": "no_anomaly_found"
+      },
+      "successor_admission": {
+        "status": "admitted"
+      },
+      "telemetry_record": {
+        "component_id": "target",
+        "configuration": "v1",
+        "samples": [
+          {
+            "temperature": 310,
+            "timestamp": "2026-01-01T00:00:00Z",
+            "vibration": 1
+          }
+        ],
+        "units": {
+          "temperature": "K",
+          "vibration": "m/s2"
+        }
+      }
+    },
+    {
+      "case": {
+        "asset": {
+          "applicability": "T2-flat-cover",
+          "asset_id": "T2-aircraft",
+          "component_id": "target",
+          "configuration": "v1",
+          "material": "aluminum-surrogate",
+          "replacement_events": [],
+          "service_history": []
+        },
+        "case_id": "T2-target",
+        "ground_truth_status": "resolved",
+        "image": {
+          "calibration_ref": "T2-grid",
+          "camera": "camera-A",
+          "component_id": "target",
+          "configuration": "v1",
+          "coverage": "declared_surface_complete",
+          "lighting": "diffuse",
+          "path": "image.pgm",
+          "pose": "normal",
+          "quality_flags": [],
+          "scale_m_per_pixel": 0.001,
+          "sha256": "38ab3ad940676e9e1cf1742caba36088731a4b9edc88ee358f57daeee1d3a25c",
+          "timestamp": "2026-01-01T00:00:00Z"
+        },
+        "inspection_time": "2026-01-01T00:00:00Z",
+        "procedure_ref": "urn:T2:research-only",
+        "schema_version": "ae07-case-v1",
+        "telemetry": {
+          "path": "telemetry.json",
+          "sha256": "c8bd5017680e3417aeeff0385feb416694d6757d98eb831c1db8d710dd545f49"
+        }
+      },
+      "case_sha256": "3b01e7d4165217ef1768bf40823cf7e1aed7c44b652ba89f1e85734a9a268a93",
+      "legacy_prediction": {
+        "abstained": false,
+        "arm": "telemetry",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 1.0,
+          "regions": [],
+          "telemetry": 1.0,
+          "visual": 0.0
+        },
+        "flagged": true,
+        "inference_version": "ae07-triage-v2",
+        "missing": [
+          "telemetry_configuration"
+        ],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.5714285714285714,
+        "regions": [],
+        "review_required": true,
+        "route": "investigate"
+      },
+      "successor_admission": {
+        "reason": "telemetry target identity mismatch: component_id",
+        "status": "refused"
+      },
+      "telemetry_record": {
+        "component_id": "foreign",
+        "configuration": "v1",
+        "samples": [
+          {
+            "temperature": 490,
+            "timestamp": "2026-01-01T00:00:00Z",
+            "vibration": 90
+          }
+        ],
+        "units": {
+          "temperature": "K",
+          "vibration": "m/s2"
+        }
+      }
+    },
+    {
+      "case": {
+        "asset": {
+          "applicability": "T2-flat-cover",
+          "asset_id": "T2-aircraft",
+          "component_id": "target",
+          "configuration": "v1",
+          "material": "aluminum-surrogate",
+          "replacement_events": [],
+          "service_history": []
+        },
+        "case_id": "T2-target",
+        "ground_truth_status": "resolved",
+        "image": {
+          "calibration_ref": "T2-grid",
+          "camera": "camera-A",
+          "component_id": "target",
+          "configuration": "v1",
+          "coverage": "declared_surface_complete",
+          "lighting": "diffuse",
+          "path": "image.pgm",
+          "pose": "normal",
+          "quality_flags": [],
+          "scale_m_per_pixel": 0.001,
+          "sha256": "38ab3ad940676e9e1cf1742caba36088731a4b9edc88ee358f57daeee1d3a25c",
+          "timestamp": "2026-01-01T00:00:00Z"
+        },
+        "inspection_time": "2026-01-01T00:00:00Z",
+        "procedure_ref": "urn:T2:research-only",
+        "schema_version": "ae07-case-v1",
+        "telemetry": {
+          "path": "telemetry.json",
+          "sha256": "0022fcfcf09b522821a5290a54a5012c5a59a7ab649085c1fa62e953c575f284"
+        }
+      },
+      "case_sha256": "b42911801320afce1c6e049e785e7f699510dcf63a5e0fa651965596644af9d6",
+      "legacy_prediction": {
+        "abstained": false,
+        "arm": "telemetry",
+        "calibration_applicable": true,
+        "confidence_semantics": "validation-bin Laplace-smoothed synthetic significant-indication frequency",
+        "features": {
+          "multimodal": 1.0,
+          "regions": [],
+          "telemetry": 1.0,
+          "visual": 0.0
+        },
+        "flagged": true,
+        "inference_version": "ae07-triage-v2",
+        "missing": [
+          "telemetry_configuration"
+        ],
+        "model_version": "ae07-transparent-v1",
+        "out_of_domain": false,
+        "probability": 0.5714285714285714,
+        "regions": [],
+        "review_required": true,
+        "route": "investigate"
+      },
+      "successor_admission": {
+        "reason": "telemetry target identity mismatch: configuration",
+        "status": "refused"
+      },
+      "telemetry_record": {
+        "component_id": "target",
+        "configuration": "other",
+        "samples": [
+          {
+            "temperature": 490,
+            "timestamp": "2026-01-01T00:00:00Z",
+            "vibration": 90
+          }
+        ],
+        "units": {
+          "temperature": "K",
+          "vibration": "m/s2"
+        }
+      }
+    }
+  ],
+  "classification": "T2 authored data; no physical defect evidence",
+  "model_sha256": "298564a4a78ba941c68955ffecf855a54f1398571c4b893adc51a71e512defe5",
+  "schema": "ae07-identity-counterexample-v1",
+  "source_sha256": {
+    "experiments/main-v2-freeze.json": "813bb6163f39b7176a1f2159b6c14847262714bd953e928f291c3f76e21e6d83",
+    "experiments/main-v2-protocol.json": "e48a8347a4032ef470d9dc16fa80c197f5164c7ffad47df558c46392adce8b9c",
+    "src/reflight_inspection/evidence.py": "bbd88445af2488d16c15bbc20b0c378493db484e601c3ef0a512f496fa7f41db",
+    "src/reflight_inspection/packet.py": "08782e9f15cf10b54a5c8d2633e9f14e3bc8bed52c4a54ca6b726421b34f204c",
+    "src/reflight_inspection/triage.py": "bb4d443a97f9e412529921d39578c2978afdc0839f2bc12228ddca9be4e4f075",
+    "successor/identity_bound.py": "99e70f99d31b2fc892ec35bed45e8f16856377eb88d2441ded2cd5e4df957296"
+  }
+}

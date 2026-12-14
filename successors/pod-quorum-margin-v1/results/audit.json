@@ -1,0 +1,8 @@
+{
+  "literal_mask_cases": 195200,
+  "source_signals_checked": 800,
+  "source_sites_checked": 80,
+  "status": "PASS",
+  "study_sha256": "dd1b1c72bc41c4bfc825bb8c25d7c92af585df0e9335a6fec02d9df0577ff602",
+  "training_intersections": 160
+}
