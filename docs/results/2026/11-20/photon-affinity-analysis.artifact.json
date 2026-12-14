@@ -1,0 +1,33 @@
+{
+  "artifact_id": "AE-07:photon-affinity:1.0.0:analysis",
+  "artifact_type": "ConditionalPoissonBinaryInformation",
+  "evidence_class": "derived",
+  "limitations": [
+    "Authored independent Poisson counts on unchanged ideal Gaussian linear-gray images. DN-to-photon proportionality and exposures are assumptions,not measured radiometry or calibrated camera noise.",
+    "Expected full-white photons per pixel are dimensionless counts,not total detected photons,seconds,joules or a physical pixel-scale measurement. Finite background included;no crop renormalization,read noise,saturation or deterministic DN rounding.",
+    "Separate known simple hypothesis pairs and equal priors. No composite unknown-width identification,three-class guarantee,physical POD,confidence coverage or native detector performance.",
+    "Lower-bound impossibility persists under common hypothesis-independent postprocessing. Upper-bound existence applies to the complete ideal count vector;no quantized-channel existence claim.",
+    "Numerical enclosures share frozen Gaussian source intervals and probability theory;separate arithmetic is not a formal proof checker or independent specimen validation. No native packet,maintenance release or operating authority."
+  ],
+  "payload_path": "docs/results/2026/11-20/photon-affinity-analysis.json",
+  "payload_schema": "ae07/photon-affinity/analysis/1.0.0",
+  "payload_sha256": "f13a24c44588b31460bc10cb36cfb5f69dacc932f6a453806a39fcb2eea39029",
+  "producer_version": "sha256:3d822ea5e154f42703798ef16be2f46bb420f1ec7a600a81be2f045f2d581eb9",
+  "project_id": "AE-07",
+  "provenance": {
+    "created_at": "2026-11-20T19:19:29.518618+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:3d822ea5e154f42703798ef16be2f46bb420f1ec7a600a81be2f045f2d581eb9",
+    "source_refs": [
+      "urn:sha256:3d822ea5e154f42703798ef16be2f46bb420f1ec7a600a81be2f045f2d581eb9"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "Hellinger_affinity": "1",
+    "binary_equal_prior_error_probability": "1",
+    "expected_full_white_photons_per_pixel": "1",
+    "normalized_linear_gray": "1",
+    "squared_root_intensity_distance": "1"
+  }
+}

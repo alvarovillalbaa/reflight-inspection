@@ -1,0 +1,304 @@
+{
+  "scope": "Local source comparison. No assertion of physical validation or a complete independent historical replay.",
+  "remote_base": "5281422432eb8196e40da5e5f50d892107a8d678",
+  "local_parent": "ae5a21f597908cfd892a51eb66ab5a4a76320fe0",
+  "review": "Retain authored methods, protocols and evidence. External source bodies require documented reuse. Exclude machine-specific content. Keep failed attempts. Original frozen receipts remain at their historical paths.",
+  "omissions": {
+    "docs/results/2026/11-18/pixel-replication-development-controls.json": {
+      "sha256": "b3630f493bbd44fbb2ffa5f04b20bd143c9e0b047bf831cfef432e79f5a21aad",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/pixel-replication-first-phases.json": {
+      "sha256": "a354be199a006e7ed8840759b7b3397a0a0a3ad60a5b8e8edd9c5eba447069b5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/pixel-replication-native-baseline.json": {
+      "sha256": "15a94021e0cfb8acc002249779b83beccf5d4aac9e34eebfe0fca0b3d42b8f4c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/pixel-replication-replay-python311.json": {
+      "sha256": "9b3718c34eab1389d0bdd3a7e15690a6c1589f742a52de6f3d96531e6bef8ce7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/pixel-replication-replay-python312.json": {
+      "sha256": "8f4f4a4776d788773f831a4193ed2779e8ac4416cf7a676490dce341c6574bdb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/pixel-replication-runtime-readbacks.json": {
+      "sha256": "3eca71efb99672efca6af83d6e30c836b77f0473121f33a098d40d14c847560e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/pixel-replication-storage-end.json": {
+      "sha256": "b2f3c825d13d2f4bfd73a125b18449f6ae7057c466fdb0d50a2df7ddeede5366",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/pixel-replication-verification.json": {
+      "sha256": "3dc5ed784e5e0b35fd5f82a6b296dff90020183283caf9e2b33e49ff0bb69f38",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/area-sampling-development-controls.json": {
+      "sha256": "d0c6011b0fba3b6d1816fc4f2a97695f31e9f2ea157cd5b5f396dc152d351645",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/area-sampling-first-phases.json": {
+      "sha256": "93df4891f6f5c61cda76376d173487da819f3c4cda9d21a19910e8a36be358ca",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/area-sampling-native-baseline.json": {
+      "sha256": "14e744672668e6599a909ac75d7c497921280f7606868cdf1aa48e56abdad187",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/area-sampling-replay-python311.json": {
+      "sha256": "205cd8cc05dfd30f78d0021b0ceed16c273d64219b1c723167ded6aaa1fb934a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/area-sampling-replay-python312.json": {
+      "sha256": "715f06964a7e3d5e28f50b6fb91b727c73995869ed17b8e96c43f104878ecc8a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/area-sampling-runtime-readbacks.json": {
+      "sha256": "8034f74b6170dbfc0e4851163c6d88101025b8b56ccfac9d67b0015d087b1633",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/gaussian-sampling-development.json": {
+      "sha256": "f2d40fc394a014258a2d38d5e488cc6aa06f84914e6c2ada8eaff2299c14b880",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/gaussian-sampling-first.json": {
+      "sha256": "4fc52a74adb53d0e2997aac0f7355c1690949fabef8b4e8b823d6a42eee8e1c1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/gaussian-sampling-native.json": {
+      "sha256": "00831dd77ea71795150f4ddea92fc2197e2f1736975e087a555108d334dd5f36",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/gaussian-sampling-python311.json": {
+      "sha256": "17a7a22bf07b9401a68dfe5dbf6302a7aeeaf81ec4eee44120c1d240dd77cfc9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/gaussian-sampling-python312.json": {
+      "sha256": "e71080e2b5adb233ba6860738e3bf525dbbb438e16c2ae77d4f7ada5010fb933",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/gaussian-sampling-readbacks.json": {
+      "sha256": "74fa6af08c27cebe134cef3b681fb8c82559ba9c17a05e935122feeb345ce708",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/gaussian-sampling-verification.json": {
+      "sha256": "e650627c4bf7eca0e3788f080f5e161221bf22b1bd69f5caa349a38ff1806702",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/photon-affinity-development.json": {
+      "sha256": "848d6fd98f07da36bdacd439c039b165dce90a07521ae87b549e46f2e82ca45c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/photon-affinity-first.json": {
+      "sha256": "7daac7e2a2b5e53c09f0ac12da521d1924eda35e390a10f49e2d0d4f91aa81dc",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/photon-affinity-native.json": {
+      "sha256": "60e902886c9892e6a813f078098cceb7c60d281dde415be633af6058039c5af1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/photon-affinity-python311.json": {
+      "sha256": "0e81982ee268951e3fc8a70195b96a684fd979a39cfe92d2f87b5c769c49256f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/photon-affinity-python312.json": {
+      "sha256": "963687ea3ad8d051da3cd94f01eb5c675872259c1085ec5fd0e49f17e396b1e0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/photon-affinity-readbacks.json": {
+      "sha256": "943d72d0afe65e1dc83e1576af0d48be900dd0f9b7fe8ac726038aa5517473f0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/photon-affinity-supporting.json": {
+      "sha256": "191a3615361d8f1c4cb78cc0a1534bd862c7fcf827e3abf5ad9873bacc695f86",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/photon-affinity-verification.json": {
+      "sha256": "3c04b93f6a462fc1660ebd60d16bda60c9ab59e35575d4b58964294dc8eb7dfe",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/binary-gate-development.json": {
+      "sha256": "69a9710884af92e82d8d0214fc0c013e412d8548f8a40e026c480803d48771a9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/binary-gate-first.json": {
+      "sha256": "ddf375da8617cd63fa16e6d6dd57ad2def4cbd5faa4eb8aae93b97ee77619974",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/binary-gate-native.json": {
+      "sha256": "66bf7364d84d06f24d7a8c4ab0d9392255a5b75b29d1c5f9890421dd1940e646",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/binary-gate-python311.json": {
+      "sha256": "61a936bdc8e6732029cea0ef34e3fab3cc3df88374d3fa827c80313a2a79284e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/binary-gate-python312.json": {
+      "sha256": "bfd915cffb4db1eff4212cac2a2357cf2200d9b94e9ccf0e06fee1e74c08cfa2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/binary-gate-supporting.json": {
+      "sha256": "f66ea29d40dc2c89b25020dcb5855c75a86a456ff3be6ffcc834447d52f2b752",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/binary-gate-verification.json": {
+      "sha256": "9c1d96cfe566287bd466cb4eddd4de448feecb951d07cfca5fd585cf1a5c4398",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/gate-affinity-correction-development.json": {
+      "sha256": "49e20fe4e3518c16c4457f9a3637e6592c0d1d822699bbfe2820a31c4013b9a9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/gate-affinity-correction-first.json": {
+      "sha256": "9920ea7ff188b179ddef9b011301e28e0dd778c873880cc7fda1d0ff35270071",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/gate-affinity-development.json": {
+      "sha256": "e81a84898677696393bc959743244efc2def1c7e38afeff7a0ae61a8a96ea105",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/gate-affinity-exact-readback.json": {
+      "sha256": "b44b9ceef8cbbabe0fb98c57941b707b1fc568440d9913e772f4029611ee1c47",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/gate-affinity-first.json": {
+      "sha256": "af3c33773a38d289de6c3de345a3b2ae54ea38ee4ec94fb7c7c81d83d6311787",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/gate-affinity-native.json": {
+      "sha256": "fd2b85cd016922cbc8752432ca421265d72b43d86ee4f4d5be7c6dbb5c5bcd00",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/gate-affinity-readbacks.json": {
+      "sha256": "d7ef3f4d2fde01ee24b6b76a8ed293cc485e69fd6d86fb8c2588881ba24939b4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/gate-affinity-supporting.json": {
+      "sha256": "ea0f08ba9f99370deb4f2e85598af38f3f373290c713b9ab02b27b069b801312",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/gate-affinity-v102-development.json": {
+      "sha256": "51ed3eb76656a75bf87bb988b1658894e0048ed5881b3c95326dcc87324f331b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/gate-affinity-v102-first.json": {
+      "sha256": "3b48d1722da355e5dffbbd1994b437dc31a571b9bdec38cd1fdc51b22d95a833",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/gate-affinity-v102-python311.json": {
+      "sha256": "624a1dc772f5c25d233f453a0375317b30b647cee08b6cacef57fa8e694594f7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/gate-affinity-v102-python312.json": {
+      "sha256": "fb619211d986c35b4a73b2e0a4fd8d5effa514e74181666a3ecf3e8fc6f70304",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/gate-affinity-verification.json": {
+      "sha256": "dbf19aaef3e453bb2ffe8e842e102d5baf9c0227754672b0a3bf6486014ee46a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/split-exposure-development.json": {
+      "sha256": "36755479f1db6bacab198a8a108969f84ff2ffbd5abe2985d92fcc475b7b1612",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/split-exposure-exact-readback.json": {
+      "sha256": "b5f0d9c18c71b92ff88b74d3b47a741c88ad609314646236db438800b9bf3a3b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/split-exposure-first.json": {
+      "sha256": "a44d9e1b94ff0074f4ca2493e03315cd369d1782f68299165a8680ad717d4e00",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/split-exposure-native.json": {
+      "sha256": "d891363c59d6ecd083322336ef55b6bfd2993ba260cf80e221b564631e892fdd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/split-exposure-python311.json": {
+      "sha256": "a5e630c2b24dc08f4c0c1c26f08f0d6e80a1df03d6a94668644fa0d7c3c55dbe",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/split-exposure-python312.json": {
+      "sha256": "d2bd3128c5adca142cce6bde012b3d4b22a3f52f74fa5bc3910b337b9b56e025",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/split-exposure-readbacks.json": {
+      "sha256": "c916c507212636f0ebf1844b34ffef19fca0f5f45bddde3dbe1bc25d0821a766",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/split-exposure-supporting.json": {
+      "sha256": "66fc5cca1435ac0b9f670a431ac503fffaf7e88650e68a7053e39e40b1bb5e61",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/split-exposure-verification.json": {
+      "sha256": "a46b52c5ffa0ebed4881d7c477ecc961b72951d2aeb522c311680f2f326e754e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/adaptive-gates-development.json": {
+      "sha256": "7fac2578e0508048b888d70f7e2a4b353509f7a7e3071d3f0c1b159b9cdac2a2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/adaptive-gates-first.json": {
+      "sha256": "5f67932a856da9562f4462e7c723ada4209335972f46519325c0977064b9a21b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/adaptive-gates-native.json": {
+      "sha256": "78c2c7a8411dd92eac14156194d548f56c664dd42d19dd450d095e800229c21c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/adaptive-gates-python311.json": {
+      "sha256": "912a15339c467e9295af6dc5c947ba09e76f82c561cf2260bc6aa62b321800d2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/adaptive-gates-python312.json": {
+      "sha256": "58449a0d982f56787240cb1c724e32884a7d31d4e630302b8dc6dc2d489c461e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/gate-likelihood-budget-development.json": {
+      "sha256": "506f5170dd5296c1eedcb85917aa4763e9456a68ca0e4da5db9885b0a95373b0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/gate-likelihood-budget-first.json": {
+      "sha256": "17e6d45053fc8dc3f7a1b88ccf05473c7fc37ffaf7799bfd0c60d4083b20afe0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/gate-likelihood-budget-python311.json": {
+      "sha256": "88e4873f05997686a6135cd43f3d15a0e2f923bf07fdfd5d512bddaccd2f6359",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/gate-likelihood-budget-python312.json": {
+      "sha256": "7f91c827b83bca044f18cd92edf391781f59f30109e6862dc1eff27492538518",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/gate-likelihood-development.json": {
+      "sha256": "52ca83d43b2b71ff8986f740a28cb9cee2bfde6250dfaabb7a49de591c1ea9fc",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/gate-likelihood-first.json": {
+      "sha256": "ffd3e394b34da592b7526199ce8d3feaaec06a388fc9b23e710c1fc7eb7b334a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/gate-likelihood-native.json": {
+      "sha256": "6d030ed4a772cc701edf149994b6d5985c7918b713bfa50c29c8ab2d9b949ad1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/gate-likelihood-python311.json": {
+      "sha256": "76969c88f167c35d729c5d44277e3113a48ec640b8d4c304fa3d58705b5aeb5a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/gate-likelihood-python312.json": {
+      "sha256": "3408991ef1d84abc04233db0dc840eda33f0eb0a20dd4d078df08ab1fd3ae106",
+      "reason": "host or secret pattern"
+    },
+    "successors/pod-crossed-review-v1/source/nasa-tm-20220013822.pdf": {
+      "sha256": "a3ec68d88d9cd7c5e6a05a95b196d06d3944e6d52bb2a20dee6e834ab5a9f22b",
+      "reason": "third-party source"
+    },
+    "successors/pod-crossed-review-v1/source/signals.csv": {
+      "sha256": "0aff7c6318204b1e33527a2a67db97bb9280bab161fa103f8251582a7841a39c",
+      "reason": "third-party source"
+    }
+  }
+}

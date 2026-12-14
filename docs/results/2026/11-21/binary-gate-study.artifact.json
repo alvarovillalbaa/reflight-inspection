@@ -1,0 +1,33 @@
+{
+  "artifact_id": "AE-07:binary-gate:1.0.0:study",
+  "artifact_type": "ConditionalBinaryGateInformation",
+  "evidence_class": "derived",
+  "limitations": [
+    "Authored threshold-one independent Poisson binary gates on all retained known Gaussian image pairs. Linear radiometry and independence are assumptions;no measured sensor,noise or physical exposure calibration.",
+    "Uniform lower error bound over fixed nonnegative exposure schedules common to both hypotheses. No adaptive exposure,spatial oversampling,physical time,frame rate or total photon budget claim.",
+    "Gate counts are necessary for this conservative certificate to stop excluding a target. They are not sufficient,no exact optimal gate threshold or classifier existence is established.",
+    "Known simple pairs,equal priors,unit cost. No composite width recovery,physical POD,native detector,packet,maintenance release or operating authority.",
+    "Audit shares source Gaussian enclosures and theory. Separate arithmetic is not an independent physical observation or formal proof checker. Earlier count and deterministic-DN channels remain distinct."
+  ],
+  "payload_path": "successors/binary-gate-v1/results/study.json",
+  "payload_schema": "ae07/binary-gate/study/1.0.0",
+  "payload_sha256": "fc9357887ad7a207ea60f5adbcd0fa825eb7704c14e71df9e5e9b8a3faa319ad",
+  "producer_version": "sha256:c63ea312204dd0e8e9850658877bf3123f878cf03ddf6963d15c6ef175eeaf2c",
+  "project_id": "AE-07",
+  "provenance": {
+    "created_at": "2026-11-21T02:38:46.679709+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:c63ea312204dd0e8e9850658877bf3123f878cf03ddf6963d15c6ef175eeaf2c",
+    "source_refs": [
+      "urn:sha256:c63ea312204dd0e8e9850658877bf3123f878cf03ddf6963d15c6ef175eeaf2c"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "Hellinger_affinity": "1",
+    "binary_equal_prior_error_probability": "1",
+    "independent_gate_count": "1",
+    "normalized_linear_gray": "1",
+    "sharp_scalar_speed_constant": "1"
+  }
+}

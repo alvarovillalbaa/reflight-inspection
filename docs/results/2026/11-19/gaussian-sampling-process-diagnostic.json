@@ -1,0 +1,8 @@
+{
+  "status": "READ_ONLY_DIAGNOSTIC_UNAVAILABLE",
+  "command": "ps -axo etime,command | rg Gaussian study/audit process names",
+  "terminal_error": "zsh:1: operation not permitted: ps",
+  "permission_retry_or_escalation": false,
+  "authoritative_job_result": "The already-live first-phase tool handle59301 independently returned terminal exit0 and PASS before this diagnostic result was inspected. No restart or terminal-state inference was based on ps.",
+  "scientific_files_or_outcomes_changed": false
+}

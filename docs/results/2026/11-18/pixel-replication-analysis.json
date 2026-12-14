@@ -1,0 +1,334 @@
+{
+  "by_factor_algorithm": [
+    {
+      "algorithm": "legacy_pixels",
+      "available_cases": 256,
+      "factor": 1,
+      "flag_changes": 0,
+      "maximum_absolute_score_change": 0.0,
+      "new_flags": 0,
+      "reference_geometry_changes": 0,
+      "removed_flags": 0,
+      "score_changes": 0,
+      "visual_flags": 80
+    },
+    {
+      "algorithm": "pitch_length",
+      "available_cases": 230,
+      "factor": 1,
+      "flag_changes": 0,
+      "maximum_absolute_score_change": 0.0,
+      "new_flags": 0,
+      "reference_geometry_changes": 0,
+      "removed_flags": 0,
+      "score_changes": 0,
+      "visual_flags": 70
+    },
+    {
+      "algorithm": "pitch_length_area",
+      "available_cases": 230,
+      "factor": 1,
+      "flag_changes": 0,
+      "maximum_absolute_score_change": 0.0,
+      "new_flags": 0,
+      "reference_geometry_changes": 0,
+      "removed_flags": 0,
+      "score_changes": 0,
+      "visual_flags": 70
+    },
+    {
+      "algorithm": "legacy_pixels",
+      "available_cases": 256,
+      "factor": 2,
+      "flag_changes": 27,
+      "maximum_absolute_score_change": 0.4986111111,
+      "new_flags": 27,
+      "reference_geometry_changes": 158,
+      "removed_flags": 0,
+      "score_changes": 158,
+      "visual_flags": 107
+    },
+    {
+      "algorithm": "pitch_length",
+      "available_cases": 230,
+      "factor": 2,
+      "flag_changes": 0,
+      "maximum_absolute_score_change": 0.0340277778,
+      "new_flags": 0,
+      "reference_geometry_changes": 8,
+      "removed_flags": 0,
+      "score_changes": 6,
+      "visual_flags": 70
+    },
+    {
+      "algorithm": "pitch_length_area",
+      "available_cases": 230,
+      "factor": 2,
+      "flag_changes": 0,
+      "maximum_absolute_score_change": 0.0,
+      "new_flags": 0,
+      "reference_geometry_changes": 0,
+      "removed_flags": 0,
+      "score_changes": 0,
+      "visual_flags": 70
+    },
+    {
+      "algorithm": "legacy_pixels",
+      "available_cases": 256,
+      "factor": 4,
+      "flag_changes": 71,
+      "maximum_absolute_score_change": 0.7395833332999999,
+      "new_flags": 71,
+      "reference_geometry_changes": 158,
+      "removed_flags": 0,
+      "score_changes": 158,
+      "visual_flags": 151
+    },
+    {
+      "algorithm": "pitch_length",
+      "available_cases": 230,
+      "factor": 4,
+      "flag_changes": 0,
+      "maximum_absolute_score_change": 0.0340277778,
+      "new_flags": 0,
+      "reference_geometry_changes": 8,
+      "removed_flags": 0,
+      "score_changes": 6,
+      "visual_flags": 70
+    },
+    {
+      "algorithm": "pitch_length_area",
+      "available_cases": 230,
+      "factor": 4,
+      "flag_changes": 0,
+      "maximum_absolute_score_change": 0.0,
+      "new_flags": 0,
+      "reference_geometry_changes": 0,
+      "removed_flags": 0,
+      "score_changes": 0,
+      "visual_flags": 70
+    },
+    {
+      "algorithm": "legacy_pixels",
+      "available_cases": 256,
+      "factor": 8,
+      "flag_changes": 72,
+      "maximum_absolute_score_change": 0.8736111111,
+      "new_flags": 72,
+      "reference_geometry_changes": 158,
+      "removed_flags": 0,
+      "score_changes": 158,
+      "visual_flags": 152
+    },
+    {
+      "algorithm": "pitch_length",
+      "available_cases": 230,
+      "factor": 8,
+      "flag_changes": 0,
+      "maximum_absolute_score_change": 0.0340277778,
+      "new_flags": 0,
+      "reference_geometry_changes": 8,
+      "removed_flags": 0,
+      "score_changes": 6,
+      "visual_flags": 70
+    },
+    {
+      "algorithm": "pitch_length_area",
+      "available_cases": 230,
+      "factor": 8,
+      "flag_changes": 0,
+      "maximum_absolute_score_change": 0.0,
+      "new_flags": 0,
+      "reference_geometry_changes": 0,
+      "removed_flags": 0,
+      "score_changes": 0,
+      "visual_flags": 70
+    }
+  ],
+  "counts": {
+    "computation_failures": 0,
+    "metric_available_cases": 230,
+    "new_optical_measurements": 0,
+    "scheduled_rows": 1024,
+    "source_admitted_cases": 256,
+    "source_cases": 256,
+    "source_refused_cases": 0
+  },
+  "first_length_only_geometry_change": {
+    "replica": {
+      "algorithms": {
+        "legacy_pixels": {
+          "features_sha256": "7ca275a64b69531540540f2334b5bfbe22e0f732d4ec53c24aa65eeab926382a",
+          "image_plane_extents_exact_sha256": "a3d69e8c903ed99696691f94cdbb34d6b7a7ce81fe21161d3a0240bd27576e68",
+          "reference_geometry_sha256": "fa4f1f8791dc7ac4209e822cdd32e9fdd7904ff484474e8ba94818bd651b1f7a",
+          "regions": 2,
+          "score": 0.0347222222,
+          "visual_flag": false
+        },
+        "pitch_length": {
+          "features_sha256": "251912d9684ce7b0e5fbe0616cbe1feed01a02c1be75935c3659c66bd64c0dff",
+          "image_plane_extents_exact_sha256": "a3d69e8c903ed99696691f94cdbb34d6b7a7ce81fe21161d3a0240bd27576e68",
+          "reference_geometry_sha256": "5642435f71d10edf25db818e15f347661600be871ece2d551d37dcd63bdcf437",
+          "regions": 2,
+          "score": 0.0173611111,
+          "visual_flag": false
+        },
+        "pitch_length_area": {
+          "features_sha256": "0a8f0da1174218b7cced25ff2b20506e00c52f4f1f95843e94c702a5fc01c57f",
+          "image_plane_extents_exact_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reference_geometry_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "regions": 0,
+          "score": 0.0,
+          "visual_flag": false
+        }
+      },
+      "campaign_id": "test-campaign-000",
+      "case_id": "test-000-3",
+      "case_sha256": "1f3b9bbb05b722a6b7fab4e869bc4f8e08f6784ec4c64a8f1dfe17eda0b8d129",
+      "declared_pitch_m_exact": "1152921504606847/4611686018427387904",
+      "derived_pgm_sha256": "17e54b0265781db39ab3c37e725dfe9c8b10f5edcacbcf422b03af74836668bd",
+      "factor": 2,
+      "height": 64,
+      "lineage_id": "test-component-000-1",
+      "metric_unavailable_reason": null,
+      "status": "PASS",
+      "subthree_reference_components": 2,
+      "width": 64
+    },
+    "source": {
+      "algorithms": {
+        "legacy_pixels": {
+          "features_sha256": "0a8f0da1174218b7cced25ff2b20506e00c52f4f1f95843e94c702a5fc01c57f",
+          "image_plane_extents_exact_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reference_geometry_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "regions": 0,
+          "score": 0.0,
+          "visual_flag": false
+        },
+        "pitch_length": {
+          "features_sha256": "0a8f0da1174218b7cced25ff2b20506e00c52f4f1f95843e94c702a5fc01c57f",
+          "image_plane_extents_exact_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reference_geometry_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "regions": 0,
+          "score": 0.0,
+          "visual_flag": false
+        },
+        "pitch_length_area": {
+          "features_sha256": "0a8f0da1174218b7cced25ff2b20506e00c52f4f1f95843e94c702a5fc01c57f",
+          "image_plane_extents_exact_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reference_geometry_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "regions": 0,
+          "score": 0.0,
+          "visual_flag": false
+        }
+      },
+      "campaign_id": "test-campaign-000",
+      "case_id": "test-000-3",
+      "case_sha256": "1f3b9bbb05b722a6b7fab4e869bc4f8e08f6784ec4c64a8f1dfe17eda0b8d129",
+      "declared_pitch_m_exact": "1152921504606847/2305843009213693952",
+      "derived_pgm_sha256": "dfd751e8b37ef3c3207285b03f0b155b0792966d1e244f62eed6bc05875bb457",
+      "factor": 1,
+      "height": 32,
+      "lineage_id": "test-component-000-1",
+      "metric_unavailable_reason": null,
+      "status": "PASS",
+      "subthree_reference_components": 2,
+      "width": 32
+    }
+  },
+  "first_twofold_native_flag_change": {
+    "replica": {
+      "algorithms": {
+        "legacy_pixels": {
+          "features_sha256": "eecf217d01f5c5a627b68153a22a70e67d5d8bebf0becf0ec1ee24cd6f18a75d",
+          "image_plane_extents_exact_sha256": "03be354e9f218390f661ba277f5a1b5fc04e419fe2a22bb0176a362b0647c7fe",
+          "reference_geometry_sha256": "334bb29fc2891cc1c150b39bbd6f0fc0b22caf70b3023e5ab039a7af53855ea1",
+          "regions": 1,
+          "score": 0.4777777778,
+          "visual_flag": true
+        },
+        "pitch_length": {
+          "features_sha256": "4b1927376cc48a34a674dc708fe565d797a24de2708410546ebd3b4ccdadab3e",
+          "image_plane_extents_exact_sha256": "03be354e9f218390f661ba277f5a1b5fc04e419fe2a22bb0176a362b0647c7fe",
+          "reference_geometry_sha256": "368f9d611a3c80a69a485da1c245372e0262465e81cffb27ec1eacca2efd5eb5",
+          "regions": 1,
+          "score": 0.2388888889,
+          "visual_flag": false
+        },
+        "pitch_length_area": {
+          "features_sha256": "4b1927376cc48a34a674dc708fe565d797a24de2708410546ebd3b4ccdadab3e",
+          "image_plane_extents_exact_sha256": "03be354e9f218390f661ba277f5a1b5fc04e419fe2a22bb0176a362b0647c7fe",
+          "reference_geometry_sha256": "368f9d611a3c80a69a485da1c245372e0262465e81cffb27ec1eacca2efd5eb5",
+          "regions": 1,
+          "score": 0.2388888889,
+          "visual_flag": false
+        }
+      },
+      "campaign_id": "test-campaign-000",
+      "case_id": "test-000-1",
+      "case_sha256": "d0b10d4ba352cf7e7bf19414b866789d82c3936f2330764950aa65eab0db56c0",
+      "declared_pitch_m_exact": "1152921504606847/4611686018427387904",
+      "derived_pgm_sha256": "63d5f02f0ce5b9e9a8822e427258363e73efc6a58ab1aae40e1dd19a6d571d3e",
+      "factor": 2,
+      "height": 64,
+      "lineage_id": "test-component-000-0",
+      "metric_unavailable_reason": null,
+      "status": "PASS",
+      "subthree_reference_components": 0,
+      "width": 64
+    },
+    "source": {
+      "algorithms": {
+        "legacy_pixels": {
+          "features_sha256": "e466675edb029e0b6e05b532cdfb5ca572757c16793690dfc51ea12c29a762cf",
+          "image_plane_extents_exact_sha256": "03be354e9f218390f661ba277f5a1b5fc04e419fe2a22bb0176a362b0647c7fe",
+          "reference_geometry_sha256": "368f9d611a3c80a69a485da1c245372e0262465e81cffb27ec1eacca2efd5eb5",
+          "regions": 1,
+          "score": 0.2388888889,
+          "visual_flag": false
+        },
+        "pitch_length": {
+          "features_sha256": "e466675edb029e0b6e05b532cdfb5ca572757c16793690dfc51ea12c29a762cf",
+          "image_plane_extents_exact_sha256": "03be354e9f218390f661ba277f5a1b5fc04e419fe2a22bb0176a362b0647c7fe",
+          "reference_geometry_sha256": "368f9d611a3c80a69a485da1c245372e0262465e81cffb27ec1eacca2efd5eb5",
+          "regions": 1,
+          "score": 0.2388888889,
+          "visual_flag": false
+        },
+        "pitch_length_area": {
+          "features_sha256": "e466675edb029e0b6e05b532cdfb5ca572757c16793690dfc51ea12c29a762cf",
+          "image_plane_extents_exact_sha256": "03be354e9f218390f661ba277f5a1b5fc04e419fe2a22bb0176a362b0647c7fe",
+          "reference_geometry_sha256": "368f9d611a3c80a69a485da1c245372e0262465e81cffb27ec1eacca2efd5eb5",
+          "regions": 1,
+          "score": 0.2388888889,
+          "visual_flag": false
+        }
+      },
+      "campaign_id": "test-campaign-000",
+      "case_id": "test-000-1",
+      "case_sha256": "d0b10d4ba352cf7e7bf19414b866789d82c3936f2330764950aa65eab0db56c0",
+      "declared_pitch_m_exact": "1152921504606847/2305843009213693952",
+      "derived_pgm_sha256": "216c5889906af08d92c9359c5a6af11b00e466fa1adf6421f487d77770ba67e0",
+      "factor": 1,
+      "height": 32,
+      "lineage_id": "test-component-000-0",
+      "metric_unavailable_reason": null,
+      "status": "PASS",
+      "subthree_reference_components": 0,
+      "width": 32
+    }
+  },
+  "independent_threshold_signs_unresolved": 0,
+  "interpretation": "Same digital sampled field with no new optical information. Source-metric controls are unavailable in 26 cases; neither authenticated physical scale nor defect detection is established. No labels, threshold fitting or probability recalibration.",
+  "new_optical_measurements": 0,
+  "new_untouched_holdout": false,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "pins": {
+    "freeze.json": "5543bf59324a66c169fdc6263287ab7578dcfca0d57d122f6bdde00ab7ab5020",
+    "results/independent.json": "be124056f5dc9921daa5eb67b6b820d4ac1474f23f0bd34502733421cd86ae4f",
+    "results/study.json": "e51edf7fd702aeacc7c3a70eabc11c21eea28ff581faed0ece366dbc768ecec2"
+  },
+  "status": "PASS",
+  "version": "ae07/pixel-replication/1.0.0"
+}
