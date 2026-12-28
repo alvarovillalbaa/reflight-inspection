@@ -378,6 +378,12 @@ records the pre-model public-data audit and the synthetic boundary.
 [evidence card](data_cards/synthetic-v2.json) and [counterexamples](reports/main-v2/counterexamples.json)
 are the standalone delivery. [Integration](docs/references/integration.md)
 describes the file boundary for an existing maintenance evidence workflow.
+The [GFRP integration note](docs/references/integration-gfrp-v1.md) covers
+the later projected-area evidence handoff.
+
+The [strict reference-noise audit](successors/pod-affine-reference-noise-audit-v1/README.md)
+requires all registered checkpoints and fixed references before running the
+archived audit.
 
 Frozen protocols and exact source/input bindings live in `experiments/`.
 `results/` retains all attempts and compressed full packets; `reports/` separates
