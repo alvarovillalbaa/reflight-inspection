@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "b43f72c22f3ba302f831de8a40ac948745970d0d760877809f665a8ccbe04ab9",
+    "closure.py": "48c2513aed851b0fc2dab6cf73a40f8c50bb10638eb9519f93aeae94ac807125",
+    "protocol.json": "7c0b8b32ce08d38d75b1e3c518d881a9863a2674f479c0032632a0df40e7f342",
+    "tests/test_closure.py": "62f3389e011f329cd5999d7305a7493df554c17f1a16b1a761a06d21c50eabb4"
+  },
+  "recorded_at": "2026-11-25T01:39:50.555035+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/gate-likelihood-v1/freeze.json": "827f9deda9aa4f77ce275b601631c42486e890383a31da6f1c61795889ec9554",
+    "successors/gate-likelihood-v1/protocol.json": "ad683caf6985f54ab468a6188f1b1ada2f69c439dee767cc2e844a9018247c8a",
+    "successors/gate-likelihood-v1/results/audit.json": "d6646cf579c071a7232ab526fd37892d4618371357c28ebfce442fbf7d787092",
+    "successors/gate-likelihood-v1/results/decisions.csv.gz": "b74739978c13efed7dfdd11845e39f20573248235ac56dbcd3768a2d2e7f771c",
+    "successors/gate-likelihood-v1/results/study.json": "0137bc3d20d3c389ba3cbce191b4e4646a9adc6e249990929bc66652e7c73a2f"
+  },
+  "version": "ae07/gate-budget-closure/1.0.0"
+}

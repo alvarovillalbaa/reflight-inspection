@@ -1,0 +1,9 @@
+{
+  "study": "ae07/pod-first-definitive-error/1.0.1",
+  "parent_freeze_sha256": "61a6db9c6cd47070830ce116d12cf361183d3ebc639a1282de8005af9d27258a",
+  "parent_first_attempt_sha256": "37734ae590dd80227e1052e97c8e9fa4a06ae5840d0690eba96499cbabea0360",
+  "parent_study_sha256": "367f872b3b8498ed746e397bca726686d7e3b483cfc36bf0109963b1e9a92f00",
+  "observed_audit_failure": "ValueError: no definitive error at any integer radius",
+  "cause": "The source Site.flawed property is Boolean. Identity comparisons with None sent all specimens to the flawed stratum in two audit paths and in the primary site-specific nominal workload score.",
+  "correction": "Use the Boolean truth value consistently. Preserve the capture and original refusal. All first-error witnesses, thresholds, whole-panel nominal counts and shared-mask nominal strata must reproduce the original bytes at the JSON value level."
+}

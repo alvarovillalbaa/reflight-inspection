@@ -1,0 +1,9 @@
+{
+  "study": "ae07/gfrp-aggregate-delivery-delay/1.0.0",
+  "sparse_receipt_sha256": "d8147f02590131186c5f8e41aa24256af04b22eba3f42e74a7fa2b193ada342d",
+  "roles": [["zero", 1], ["zero", 2], ["independent", 1]],
+  "slow_limits": [1, 2, null],
+  "deadline_wait_cycles": [0, 110000],
+  "aggregate_budgets_cycles": [70000, 180000, 360000],
+  "policy_witness": {"role": "zero:1", "slow_limit": 2, "budget_cycles": 180000, "wait_cycles": 110000}
+}

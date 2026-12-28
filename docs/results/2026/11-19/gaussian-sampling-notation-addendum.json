@@ -1,0 +1,11 @@
+{
+  "before_first_complete_matrix": true,
+  "code_protocol_or_scientific_model_changed": false,
+  "correction": "In reference.md,Phi and phi in H(t)=t*Phi(t/sqrt(v))+sqrt(v)*phi(t/sqrt(v)) denote the standard normal CDF and density. The preceding phrase its CDF is ambiguous and should not be read as the variance-v CDF evaluated a second time at t/sqrt(v). The explicit rational K(X) formula and both implementations already use the correct variance-v primitive.",
+  "freeze_sha256": "e59d27826ccf085fd8116693d38caa9629adc57c322ecd1470a6666611d232c9",
+  "frozen_files_changed": false,
+  "frozen_reference_sha256": "57f4ef4de4ec63aae5117505bcf6f301df24b21cd5991fc2576b27aba59049b3",
+  "new_physical_evidence": false,
+  "status": "PRE_MATRIX_NOTATION_CLARIFICATION",
+  "version": "1.0.1"
+}

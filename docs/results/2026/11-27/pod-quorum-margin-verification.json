@@ -1,0 +1,240 @@
+{
+  "study": "ae07/pod-quorum-margin/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "ad0b5d8d083cbb2ae9cfe7b5c48cf85db321a11f80487c49eba59f0ddf8b34ab",
+  "source": {
+    "record": "https://ntrs.nasa.gov/citations/20220013822",
+    "report": "NASA/TM-20220013822 Tables B.3 and B.4",
+    "evidence_class": "simulated worked example",
+    "table_sha256": "0aff7c6318204b1e33527a2a67db97bb9280bab161fa103f8251582a7841a39c",
+    "parent_receipt": "docs/results/2026/11-25/pod-site-quorum-verification.json",
+    "parent_receipt_sha256": "c0370c9ff1ccb3f90847148ebdaf6829df46c6df25d12d07891af745912a5601"
+  },
+  "primary": {
+    "signal_ticks_per_unit": 10,
+    "physical_inspection": false,
+    "fit_roles": 56,
+    "training_roles": 160,
+    "four_vote_two_omission_heldout_case": {
+      "inherited": {
+        "complete_heldout_radius_ticks": null,
+        "limiting_site_indices": [
+          67
+        ],
+        "nominal_heldout_summary": {
+          "clean": {
+            "negative": 39,
+            "refer": 0,
+            "unresolved": 1
+          },
+          "flawed": {
+            "negative": 0,
+            "refer": 40,
+            "unresolved": 0
+          },
+          "smallest": {
+            "negative": 0,
+            "refer": 10,
+            "unresolved": 0
+          }
+        }
+      },
+      "inherited_thresholds_ticks": {
+        "0": 2000,
+        "1": 2000,
+        "2": 2000,
+        "3": 2000
+      },
+      "margin_calibrated": {
+        "complete_heldout_radius_ticks": 155,
+        "heldout_summary_at_training_radii": {
+          "clean": {
+            "negative": 38,
+            "refer": 0,
+            "unresolved": 2
+          },
+          "flawed": {
+            "negative": 0,
+            "refer": 39,
+            "unresolved": 1
+          },
+          "smallest": {
+            "negative": 0,
+            "refer": 9,
+            "unresolved": 1
+          }
+        },
+        "limiting_site_indices": [
+          67
+        ],
+        "nominal_heldout_summary": {
+          "clean": {
+            "negative": 40,
+            "refer": 0,
+            "unresolved": 0
+          },
+          "flawed": {
+            "negative": 0,
+            "refer": 40,
+            "unresolved": 0
+          },
+          "smallest": {
+            "negative": 0,
+            "refer": 10,
+            "unresolved": 0
+          }
+        }
+      },
+      "training": {
+        "0": {
+          "max_clean_ticks": 2127,
+          "min_flawed_ticks": 2604,
+          "radius_ticks": 238,
+          "status": "fit",
+          "threshold_ticks": 2365
+        },
+        "1": {
+          "max_clean_ticks": 2127,
+          "min_flawed_ticks": 2664,
+          "radius_ticks": 268,
+          "status": "fit",
+          "threshold_ticks": 2395
+        },
+        "2": {
+          "max_clean_ticks": 1961,
+          "min_flawed_ticks": 2604,
+          "radius_ticks": 321,
+          "status": "fit",
+          "threshold_ticks": 2282
+        },
+        "3": {
+          "max_clean_ticks": 2127,
+          "min_flawed_ticks": 2604,
+          "radius_ticks": 238,
+          "status": "fit",
+          "threshold_ticks": 2365
+        }
+      }
+    },
+    "descriptive_maxima_by_omission_limit": {
+      "0": {
+        "inherited": {
+          "maximum_heldout_radius_ticks": 604,
+          "attaining_quorums": [
+            5
+          ]
+        },
+        "margin_calibrated": {
+          "maximum_heldout_radius_ticks": 696,
+          "attaining_quorums": [
+            2
+          ]
+        }
+      },
+      "1": {
+        "inherited": {
+          "maximum_heldout_radius_ticks": 483,
+          "attaining_quorums": [
+            5
+          ]
+        },
+        "margin_calibrated": {
+          "maximum_heldout_radius_ticks": 518,
+          "attaining_quorums": [
+            5
+          ]
+        }
+      },
+      "2": {
+        "inherited": {
+          "maximum_heldout_radius_ticks": 82,
+          "attaining_quorums": [
+            5
+          ]
+        },
+        "margin_calibrated": {
+          "maximum_heldout_radius_ticks": 155,
+          "attaining_quorums": [
+            4
+          ]
+        }
+      },
+      "3": {
+        "inherited": {
+          "maximum_heldout_radius_ticks": null,
+          "attaining_quorums": []
+        },
+        "margin_calibrated": {
+          "maximum_heldout_radius_ticks": null,
+          "attaining_quorums": []
+        }
+      }
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 5,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "independent_literal_mask_audit": {
+      "literal_mask_cases": 195200,
+      "source_signals_checked": 800,
+      "source_sites_checked": 80,
+      "status": "PASS",
+      "study_sha256": "dd1b1c72bc41c4bfc825bb8c25d7c92af585df0e9335a6fec02d9df0577ff602",
+      "training_intersections": 160
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 37,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 2827986,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "invented held-out radius"
+      ]
+    },
+    "native_python": "3.14.7",
+    "native_unit_tests": 26,
+    "native_gitless_commands": 9,
+    "native_gates": [
+      "original and main-v2 replay",
+      "analysis equality",
+      "packet grounding",
+      "contract output equality",
+      "specimen and campaign split audit",
+      "CLI packet equality",
+      "network refusal"
+    ],
+    "native_fnd01_envelopes": 16,
+    "native_linked_bundle": "PASS",
+    "native_tamper_rejections": 3,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pod-quorum-margin-v1/freeze.json": "ad0b5d8d083cbb2ae9cfe7b5c48cf85db321a11f80487c49eba59f0ddf8b34ab",
+    "successors/pod-quorum-margin-v1/results/first-attempt.json": "6b254a7ffc9618aa3c68df2edff5e23ec466ea9e73e870e40bfb238188147459",
+    "successors/pod-quorum-margin-v1/results/study.json": "dd1b1c72bc41c4bfc825bb8c25d7c92af585df0e9335a6fec02d9df0577ff602",
+    "successors/pod-quorum-margin-v1/results/audit.json": "3b259c726e9ce13fa5951bd85aa96f5bf2b80f3b4840a6a7b087247a0af7b06a",
+    "successors/pod-quorum-margin-v1/results/export-manifest.json": "bc199d07fc47535cb7a8c5260c247d183c188794b95ab7b50da82a00478e4485",
+    "docs/results/2026/11-27/pod-quorum-margin-findings.md": "0a83ff6f231af4071502a4307f8de1731fcf28156a3ad4bafae5dbd61c2988b7"
+  },
+  "evidence_boundary": "Simulated NASA inspection panel and whole-specimen holdouts. Hindsight signal margins under bounded post-recording additive error and omitted votes; limits are descriptive of the published numerical panel. No physical sensor tolerance, real detection probability or maintenance authority."
+}

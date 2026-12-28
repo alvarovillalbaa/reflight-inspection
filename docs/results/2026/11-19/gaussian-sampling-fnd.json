@@ -1,0 +1,233 @@
+{
+  "FND_source_changed": false,
+  "artifacts": [
+    {
+      "path": "gaussian-sampling-freeze.artifact.json",
+      "sha256": "9861518ad592911de71cce31d63cdd022fd72f41755ad4f166d4baaf715157ca"
+    },
+    {
+      "path": "gaussian-sampling-source-binding.artifact.json",
+      "sha256": "ff549720e1541a39aeb7274c8f4380d01938dd3408b1f05f4ccc022acfc2e48b"
+    },
+    {
+      "path": "gaussian-sampling-study.artifact.json",
+      "sha256": "a2d151547a653781789466c2ee06ccf8c2a988d9c523e9ecbd8b069054396c71"
+    },
+    {
+      "path": "gaussian-sampling-audit.artifact.json",
+      "sha256": "d9299a15cd91fb4fede9baa21a61adc3af8eac14bec9d5260ff9bad37b6753c5"
+    },
+    {
+      "path": "gaussian-sampling-analysis.artifact.json",
+      "sha256": "8954f9e89f6852722518d5fc0d8e303381a2569d5c5bca2e7bcb48d2e40d8146"
+    }
+  ],
+  "checks": [
+    {
+      "artifact": "freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "freeze",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "normalized_optical_coordinate_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "source-binding",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "source-binding",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "source-binding",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "normalized_optical_coordinate_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "study",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "study",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "study",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "normalized_optical_coordinate_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "audit",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "audit",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "audit",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "normalized_optical_coordinate_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    },
+    {
+      "artifact": "analysis",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "artifact": "analysis",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "artifact": "analysis",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "normalized_optical_coordinate_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    }
+  ],
+  "created_at": "2026-11-19T16:55:58.535828+00:00",
+  "new_dataset_issued": false,
+  "new_measurements": 0,
+  "physical_validation": false,
+  "status": "PASS",
+  "structured_tamper_refusals": 15
+}

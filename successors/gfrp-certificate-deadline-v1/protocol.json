@@ -1,0 +1,11 @@
+{
+  "study": "ae07/gfrp-certificate-deadline/1.0.0",
+  "latency_receipt_sha256": "3b5d3df9dee359029bfc4645dc0bfa15946d7b99eef41417e0ecb95fca4064e9",
+  "acquisition_opportunities": 8,
+  "attaining_policy_roles": [["zero", 1], ["zero", 2], ["independent", 1]],
+  "primary": "At the eighth acquisition opportunity and all inherited drift and loss settings, solve the exact minimum worst-case attempts needed to make the joint rate certificate available by an additional nonnegative waiting time. The same fixed known delay in loading cycles applies to a usable successful image and to the loss notification.",
+  "clock": "Let remaining delivery delay equal fixed delay minus additional waiting time. Any successful image whose ordinal precedes the eighth by at least that remaining delay is available for certification. Acquisition decisions use only previously returned flags and the ordinal. Equality is inclusive for receipt at a decision or deadline.",
+  "controls": "Sweep all breakpoints of both clocks across the two inherited archive calendars. Retain the rectangular grid even when the remaining delay exceeds the fixed delay; cells in that region are algebraic sensitivity for the ready-image set and are not physically reachable with nonnegative post-acquisition wait. Match every eventual-receipt count to the predecessor. Independently check the best fixed schedule at each terminal mask class.",
+  "witnesses": "For each feedback-delay class and registered named role, retain the optimal action table at the largest certified remaining delay under the eventual-receipt minimum attempt count. A physical earliest wait is the larger of zero and fixed delay minus that remaining-delay threshold.",
+  "scope": "Two published 40 N m GFRP fatigue repeats and the inherited joint strict rate predicate under modeled camera bow and omissions. Evidence arrival is the end of the timing model. No downstream processing time, asynchronous delays, qualification or transfer claims."
+}

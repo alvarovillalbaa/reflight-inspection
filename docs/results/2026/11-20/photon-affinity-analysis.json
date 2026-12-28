@@ -1,0 +1,111 @@
+{
+  "CSV_rows": {
+    "photon-affinity-exposures.csv": 12,
+    "photon-affinity-pairs.csv": 576,
+    "photon-affinity-risks.csv": 2304,
+    "photon-affinity-strata.csv": 96
+  },
+  "CSV_sha256": {
+    "photon-affinity-exposures.csv": "34516cf41afce4ba8ed861f9086a40baac72c76a10a54f9ec7e41abf94062b76",
+    "photon-affinity-pairs.csv": "7d870ca68fa27a2a8852298ee91d6b351218b62fe702655a7a6c12bf3b33b2b1",
+    "photon-affinity-risks.csv": "3c9a94135319437969b53c3f68607ce94e6ae7ff8c51cb817ac13808ba2e30b5",
+    "photon-affinity-strata.csv": "5f5535528c84826e31870d56c4129b9b1a81a1d0793695a300f9dc55061371bf"
+  },
+  "audit_sha256": "c8b57db34d0f731ea0c4d1167bf8fb5e2a84e97c26e96006866e197131b0c099",
+  "calibrated_camera_exposure": false,
+  "freeze_sha256": "3d822ea5e154f42703798ef16be2f46bb420f1ec7a600a81be2f045f2d581eb9",
+  "limits": {
+    "POD_or_confidence_coverage": false,
+    "composite_width_identification": false,
+    "native_classifier_evaluated_on_photons": false,
+    "native_features_or_packets_produced": false,
+    "new_measurements": 0,
+    "operating_authority": "none",
+    "physical_detection_or_width_validated": false,
+    "physical_radiometry_or_noise_calibrated": false,
+    "quantized_channel_risk_certified": false
+  },
+  "physical_validation": false,
+  "status": "PASS",
+  "study_sha256": "7a4eda15f7a39bad47a684e28ca5a4cbfdaede2c9b1a7912b9afd565b3638e52",
+  "summary": {
+    "by_exposure": {
+      "100": {
+        "1/10": {
+          "IDEAL_COUNT_CLASSIFIER_EXISTS": 0,
+          "TARGET_IMPOSSIBLE": 576,
+          "UNRESOLVED": 0
+        },
+        "1/100": {
+          "IDEAL_COUNT_CLASSIFIER_EXISTS": 0,
+          "TARGET_IMPOSSIBLE": 576,
+          "UNRESOLVED": 0
+        },
+        "1/20": {
+          "IDEAL_COUNT_CLASSIFIER_EXISTS": 0,
+          "TARGET_IMPOSSIBLE": 576,
+          "UNRESOLVED": 0
+        }
+      },
+      "10000": {
+        "1/10": {
+          "IDEAL_COUNT_CLASSIFIER_EXISTS": 0,
+          "TARGET_IMPOSSIBLE": 570,
+          "UNRESOLVED": 6
+        },
+        "1/100": {
+          "IDEAL_COUNT_CLASSIFIER_EXISTS": 0,
+          "TARGET_IMPOSSIBLE": 576,
+          "UNRESOLVED": 0
+        },
+        "1/20": {
+          "IDEAL_COUNT_CLASSIFIER_EXISTS": 0,
+          "TARGET_IMPOSSIBLE": 576,
+          "UNRESOLVED": 0
+        }
+      },
+      "1000000": {
+        "1/10": {
+          "IDEAL_COUNT_CLASSIFIER_EXISTS": 80,
+          "TARGET_IMPOSSIBLE": 468,
+          "UNRESOLVED": 28
+        },
+        "1/100": {
+          "IDEAL_COUNT_CLASSIFIER_EXISTS": 56,
+          "TARGET_IMPOSSIBLE": 496,
+          "UNRESOLVED": 24
+        },
+        "1/20": {
+          "IDEAL_COUNT_CLASSIFIER_EXISTS": 66,
+          "TARGET_IMPOSSIBLE": 486,
+          "UNRESOLVED": 24
+        }
+      },
+      "100000000": {
+        "1/10": {
+          "IDEAL_COUNT_CLASSIFIER_EXISTS": 218,
+          "TARGET_IMPOSSIBLE": 322,
+          "UNRESOLVED": 36
+        },
+        "1/100": {
+          "IDEAL_COUNT_CLASSIFIER_EXISTS": 208,
+          "TARGET_IMPOSSIBLE": 358,
+          "UNRESOLVED": 10
+        },
+        "1/20": {
+          "IDEAL_COUNT_CLASSIFIER_EXISTS": 208,
+          "TARGET_IMPOSSIBLE": 334,
+          "UNRESOLVED": 34
+        }
+      }
+    },
+    "exposure_roles": 2304,
+    "images": 576,
+    "new_measurements": 0,
+    "pairs": 576,
+    "parent_DN_equal_pairs": 414,
+    "positive_distance_lower_bounds": 576,
+    "target_roles": 6912
+  },
+  "version": "ae07/photon-affinity/1.0.0"
+}

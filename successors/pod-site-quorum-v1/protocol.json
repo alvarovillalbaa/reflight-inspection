@@ -1,0 +1,18 @@
+{
+  "version": "ae07/pod-site-quorum/1.0.0",
+  "question": "Can a corroborating positive reading improve detection of the smallest flaws at a fixed site-level calibration budget, and what does it cost in readings?",
+  "registration": "The parent folds and reading-level outcomes are known. Freeze the panel vote rules, site cap and statistical check before calculating any site-calibrated thresholds or scores.",
+  "parent_receipt_sha256": "79f0aad3b5d8068b0629e596081706866d3562da6912dd412bc7989012c8789b",
+  "source": "NASA/TM-20220013822 Tables B.3 and B.4, simulated signal-response inspection study. Retain all 80 published sites and 800 signal observations. Use the same whole specimen-code folds and smallest ten flaws as the parent.",
+  "censor_floor": 200,
+  "inspectors": 10,
+  "referral_votes": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "site_false_call_budgets": ["1/100", "1/20", "1/10"],
+  "primary_site_budget": "1/100",
+  "threshold": "For a fixed vote count, use the corresponding descending order statistic of the ten signals as the site score. Calibrate only on thirty unflawed sites outside the test fold. Choose the smallest threshold at or above 200 with no more than floor(n times budget) unflawed site decisions. A reading votes positively only when strictly above the threshold. Preserve allowed and observed calibration false calls.",
+  "workload": "Retain the first decisive prefix of the ten readings in printed inspector order. Also compute exact expected reads for a uniform permutation of their identities conditional on the observed number of positive votes. Stop once the referral vote count is reached or further votes cannot reach it. Retain minimum and maximum possible reads, both site-stratum means, and maximum. This counts readings, not time or inspection expense.",
+  "primary": "At the 1% site budget, two predeclared votes improve on one only if more of the ten smallest flawed sites are referred and the held-out unflawed site count does not increase. Keep paired gains, losses and ties. Report both reading workloads and all forty flawed site decisions.",
+  "secondary": "Retain all vote counts at all three budgets as comparisons without choosing a winner on the held-out sites. Compare the published fixed cutoff 600 and the parent's pooled reading-calibrated threshold at each budget under the same any-vote site decision. Distinguish their training denominators.",
+  "calibration_assurance": "For independent identically distributed clean calibration sites and a fixed panel and vote rule, compute the exact Binomial(n,budget) upper tail from allowed_calls+1. This is a lower bound on the probability that the calibrated threshold controls the population site false-call rate, exact for continuous scores with no active floor. Give the minimum independent site count reaching 95% assurance if the allowance in each original fold is held fixed, and if zero calls are allowed. Keep empirical cross-validation rates separate.",
+  "limits": "Finite simulated panel from a worked example. Sites and inspectors in a physical campaign and repeated-reading effects may differ. No qualification, fitted physical POD, calibrated review-time or operational outcome."
+}

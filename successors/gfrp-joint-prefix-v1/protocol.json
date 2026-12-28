@@ -1,0 +1,12 @@
+{
+  "version": "ae07/gfrp-joint-prefix/1.0.0",
+  "joint_version": "ae05/crack-front-joint-prefix/1.0.0",
+  "joint_receipt_sha256": "1a4b726cf2176c371b1ac73591d9cbb0ae0957a47116621c41cba09c570e0040",
+  "joint_artifact_sha256": "099746db3fb1b1b58e5da244ed46c61d9562041bc6a912941633b244e68bf102",
+  "previous_prefix_receipt_sha256": "d792a85a1e7adfcf72a5270a31988911d7a4cc87d8b15b18690a4be2eded9448",
+  "linear_drift_mm_per_transition": ["-5/2", "-5/4", "-1/2", "0", "1/2", "5/4", "5/2"],
+  "primary_retreat_mm_per_transition": "1/4",
+  "question": "How do common camera trajectories and front constraints on every observed image change the earliest certified projected area growth?",
+  "comparison": "At each issue and each retreat use only the producer's interval for that exact prefix. Report the shared-shift pair and joint intervals, the continuous bounded-drift pair interval, and the outer hull over all compatible fixed-rate hypotheses separately for endpoint and joint evidence. Exclude impossible rates only when their own prefix is explicitly incompatible. Retain the rate list and the first positive issue for every arm.",
+  "limits": "The fixed-rate hull is a conditional model catalogue with continuous initial shift. It does not cover arbitrary changing drift. It measures projected area in one nominal archival specimen and is not a calibrated metrology or operational inspection finding."
+}

@@ -1,0 +1,60 @@
+{
+  "study": "ae07/gfrp-prefix-area/1.0.0",
+  "status": "PASS",
+  "producer": {
+    "repository": "propulsion-durability",
+    "version": "ae05/crack-front-pair-bounds/1.0.0",
+    "dataset_doi": "10.17632/vbs8kbv9wt.2",
+    "receipt_sha256": "fcba2d8297d9121c2d16e35ffbda0f865073be65afd1306b54819b1f9c700f4c",
+    "artifact_sha256": "14a1be01ec9b67af8e6f7b8cf18dc8dae0e41812f9236ae15f545fdff476b278",
+    "observed_checkpoints": 8,
+    "exact_pairs": 28,
+    "independently_covered_intervals": 588,
+    "placement_witnesses": 1176,
+    "adjacent_lineage_comparisons": 147
+  },
+  "primary": {
+    "specimen": "DEM_02",
+    "moment_Nm": 50,
+    "baseline_cycle": 163,
+    "prefix_intervals": 147,
+    "narrower_intervals_with_intermediate_images": 0,
+    "earlier_certificates_due_to_intermediate_images": 0,
+    "first_positive_cycle_at_0_25_mm_retreat_per_transition": {"shared": 682, "bounded_drift": 932, "independent": 5902}
+  },
+  "checks": {
+    "first_captures_python": "3.12.14",
+    "consumer_focused_tests": 4,
+    "independent_consumer_audit": {"prefix_intervals": 147, "causal_path_witnesses": 294},
+    "git_diff_check_both_owners": "PASS",
+    "native_producer": {"tests": 17, "pilot_main_forecast_slots": [840, 5040], "policy_v2_slots": 1296,
+      "decimal_intervals": 100467, "gitless_command_count": 9, "fnd01_envelopes": 15, "fnd01_tamper_rejections": 3,
+      "native_analysis_and_export": "PASS", "socket_probe_denied": true},
+    "native_consumer": {"python": "3.14.7", "tests": 26, "first_pilot_main_slots": [240, 1280],
+      "main_v2_packets": 1280, "decimal_size_checks": 166, "claim_tamper_rejections": 3,
+      "cross_split_pairs": 55296, "gitless_command_count": 9, "fnd01_envelopes": 16, "fnd01_tamper_rejections": 3,
+      "native_analysis_and_export": "PASS", "socket_probe_denied": true},
+    "native_fnd01_validation_environment": {"python": "3.11.8", "jsonschema": "4.19.1", "referencing": "0.30.2"},
+    "gitless_successors": {
+      "python": "3.11.16",
+      "producer": {"files": 130, "logical_bytes": 3668680,
+        "manifest_sha256": "6899dfbd677310551990f958be6cee3ed563b164535fd3a31f776869c3048265",
+        "byte_exact_replay": "PASS", "independent_audit": "PASS"},
+      "consumer": {"files": 13, "logical_bytes": 393395, "producer_json_files": 4,
+        "manifest_sha256": "33aa539e162dfa3ee88d0ec63bcdbb9baac0f71c0859c974be957c181ae1a026",
+        "byte_exact_replay": "PASS", "independent_audit": "PASS"},
+      "runtime_guards": ["socket creation denied", "DNS lookup denied", "file writes denied", "original workspace path denied"],
+      "hash_path_and_causal_negatives_rejected": ["wrong consumer pin", "consumer method mutation", "producer receipt mutation",
+        "producer payload mutation", "producer freeze mutation", "future image in a witness"],
+      "semantic_negatives_rejected": ["unit mismatch", "foreign specimen", "incorrect shift cap", "omitted pair", "ground-truth label"],
+      "fresh_installation": false
+    }
+  },
+  "files_sha256": {
+    "successors/gfrp-prefix-area-v1/freeze.json": "5aa2475080e6cecdd64130c2846be5533521784833c66519ee3cc680d7083964",
+    "successors/gfrp-prefix-area-v1/results/first-attempt.json": "6b29dd1655ef659a1150167827258e33c43a3b7e9630bfe112b8ca80ae455b10",
+    "successors/gfrp-prefix-area-v1/results/study.json": "50edbd0056dde3ac0be96705122bfa798f151532dfb9310d2ae35bdd2e00ea01",
+    "docs/results/2026/11-26/gfrp-prefix-area-findings.md": "718bab2adf0650a66ddb4ce088a4948419e8bd857e088711414f49a85f3952d0"
+  },
+  "scope": "Research-only inference from a single GFRP archive. Exact scalar closure is conditional on the pairwise geometry bounds. No jointly sharp optical model, estimated detection probability or inspection authority is established."
+}

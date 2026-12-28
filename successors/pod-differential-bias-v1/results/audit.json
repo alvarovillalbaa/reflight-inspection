@@ -1,0 +1,10 @@
+{
+  "checkpoint_witnesses_checked": 140,
+  "entire_curves_checked": 20,
+  "equal_shift_probes_checked": 942928,
+  "independent_vote_state_assignments_checked": 7991959,
+  "printed_signals_checked": 800,
+  "sites_checked": 80,
+  "status": "PASS",
+  "study_sha256": "8351866d40a9efec19d029d2b5166e5ac758391592766c2156a0c811e2e9bacf"
+}

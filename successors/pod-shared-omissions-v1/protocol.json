@@ -1,0 +1,10 @@
+{
+  "study": "ae07/pod-shared-omissions/1.0.0",
+  "parent_receipt_sha256": "efd7a99d4d1412dd6148ee607ca84d98e2f91ea0e3ad1a21edc237b8a4ef04b3",
+  "channel_counts": [2, 3],
+  "bias_checkpoints_ticks": [0, 100, 250, 500, 1000, 2000, 3000],
+  "design": "For each inherited quorum keep the held-out thresholds and all 80 sites. Shift a set of exactly two or exactly three channels by a single signed offset, common to all sites, and omit up to two channels with the same omission mask across the panel. An omitted channel may also be shifted. Evaluate positive bias on clean sites and negative bias on flawed sites separately, keeping the most harmful outcomes under every printed-grid magnitude.",
+  "primary": "Retain exact steps of the maximum number of sites without a correct definitive decision, maximum unresolved sites, and maximum wrong definitive decisions. Record attaining channel and omission masks at the registered checkpoints. Compare loss of correct decisions with the parent site-varying omission envelope on the full grid and verify parity of the worst definitive wrong decisions.",
+  "audit": "Reparse the published table, reconstruct votes literally at every transition and its adjacent tick, and independently enumerate every common channel and omission assignment. Audit all retained witnesses.",
+  "limits": "Retrospective sensitivity on the archived 80-site NASA simulated worked example. Separate extrema for each sign and outcome are not a joint configuration. Physical detection, missingness frequencies, operator calibration and qualification remain unestablished."
+}

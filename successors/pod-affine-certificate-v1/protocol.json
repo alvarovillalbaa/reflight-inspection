@@ -1,0 +1,13 @@
+{
+  "study": "ae07/pod-affine-certificate/1.0.0",
+  "parent_receipt_sha256": "4e0c79fa09b7576ef9317a8664663a74278b0411c0007bb435fc66245b24f247",
+  "exact_missing_channels": 2,
+  "affected_channel_budgets": [2, 3],
+  "gain_halfwidth_ppm": [0, 30000, 50000, 150000],
+  "offset_halfwidth_signal_units": 50,
+  "target": "complete-panel joint of the two frozen specimen-fold vote rules",
+  "inference": "one site per decision, independent forward and alternative fault supports each bounded by the registered budget, unrestricted missing original readings",
+  "panel_stress": "all four saved maxima for each of the four predecessor rules at each checkpoint",
+  "primary": {"affected_channels": 3, "gain_halfwidth_ppm": 50000},
+  "evidence": "exposed simulated panel, deterministic decisions and referral counts"
+}

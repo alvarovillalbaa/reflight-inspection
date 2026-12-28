@@ -1,0 +1,22 @@
+{
+  "version": "ae07/binary-gate/1.0.0",
+  "question": "Which known image pairs cannot meet equal-prior error targets with K saturated binary gates, for every exposure, and what necessary gate budget follows from this certificate?",
+  "registration": "Freeze source, theory, code and small controls before first complete matrix. All parent Gaussian and raw-Poisson outcomes are exposed. No external preregistration or empirical holdout.",
+  "parent_report": "successors/gaussian-sampling-v1/results/study.json",
+  "parent_photon_report": "successors/photon-affinity-v1/results/study.json",
+  "images": 576,
+  "pairs": 576,
+  "pixels_per_image": 1024,
+  "gate_budgets": [1, 100, 10000, 1000000, 100000000],
+  "binary_equal_prior_error_targets": ["1/100", "1/20", "1/10"],
+  "channel": "Y_ki=1{N_ki>=1},N_ki~Poisson(lambda_ki*u_i),u_i=I_i/255 from unchanged Gaussian ideal gray. Independent pixels and gates;fixed nonnegative exposure schedule lambda_ki common to the two hypotheses,allowed to vary by gate and pixel. Full background included. No total exposure constraint,read noise,dark counts,dead time,afterpulsing,old DN rounding or spatial oversampling. Not adaptive exposure,physical time,frame rate or a calibrated sensor.",
+  "binary_task": "Every retained pair is a separate known simple-vs-simple task with equal priors and unit error cost. The reported lower bound holds simultaneously for every fixed exposure schedule and every classifier on the K binary images. No composite unknown-parameter inference or native detection claim.",
+  "theorem": "C*=max(x>=0)x^2/(exp(x)-1)=x*(2-x*) at unique root x*in(1,2) of (2-x)exp(x)=2. For positive intensity intervals use delta=max(|u_hi-v_lo|,|v_hi-u_lo|),m=min(u_lo,v_lo). Round each C_upper*delta^2/(8*m^2) upward to2^-128;theta=sum. Per-gate affinity>=b=max(0,1-theta);K-gate affinity>=b^K. If b^(2K)>4*alpha*(1-alpha),error<=alpha is impossible at any exposure. Failure of this sufficient exclusion is not achievability.",
+  "primary": {"root_bisections": 80, "positive_exp_terms": 96, "theta_bits": 128, "power_bits": [128,192,256], "risk_bits": 80, "root_bits": 128, "maximum_gate_search": 1208925819614629174706176},
+  "audit": {"positive_exp_terms": 128, "power_bits": 320, "method": "No primary kernel/study imports. Validate proposed constant root endpoints using separate positive Taylor tail bounds. Reconstruct gray endpoints from axes with integer numerators;recompute every ceiling by divmod. Verify all reported power enclosures and risk lower bounds with finer outward integer powers;validate both sides of each gate threshold without reproducing the search. Shared theorem and frozen Gaussian axes,not independent physical data or a formal proof checker."},
+  "unsupported": "Any nonpositive source lower intensity refuses that pair's theorem instead of discarding a case. Identical intensities yield b=1 and an infinite necessary gate budget. Missing roles,arithmetic overlap and search-cap outcomes remain typed.",
+  "numerical_uncertainty": "Fixed-source arithmetic enclosures only,not confidence coverage or physical model uncertainty. Necessary gate thresholds describe this conservative numerical certificate,not the exact optimal binary channel threshold.",
+  "phase_wall_seconds": 600,
+  "maximum_report_bytes": 8388608,
+  "limits": {"new_measurements": 0, "physical_sensor_or_radiometry_calibrated": false, "physical_detection_or_width_validated": false, "native_classifier_or_packet_evaluated": false, "sufficient_gate_budget_established": false, "adaptive_exposure_certified": false, "physical_time_or_total_photons_inferred": false, "operating_authority": "none"}
+}

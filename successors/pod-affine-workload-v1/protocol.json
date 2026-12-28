@@ -1,0 +1,9 @@
+{
+  "study": "ae07/pod-affine-workload/1.0.0",
+  "parent_receipt_sha256": "c799cc4895d4aff6950f9b33e72e4ecd6d4cf871a06bf1e475deb361c9192080",
+  "exact_missing_channels": 2,
+  "affected_channel_budgets": [2, 3],
+  "gain_halfwidth_ppm": [0, 30000, 50000, 150000],
+  "offset_halfwidth_signal_units": 50,
+  "metrics": ["reviews", "flawed_reviews", "false_negatives", "false_positives"]
+}

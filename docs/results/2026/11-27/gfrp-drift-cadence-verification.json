@@ -1,0 +1,79 @@
+{
+  "study": "ae07/gfrp-drift-cadence/1.0.0",
+  "status": "PASS",
+  "source": {
+    "doi": "10.17632/vbs8kbv9wt.2",
+    "dataset": "https://data.mendeley.com/datasets/vbs8kbv9wt/2",
+    "licence": "CC BY 4.0",
+    "producer_repository": "propulsion-durability",
+    "producer_drift_receipt_sha256": "6e1718f00d7095144b054967359b7c843d4d36725ffe06662d0e6983bbe835e6",
+    "parent_rate_cadence_receipt_sha256": "2e61ca95bb419bfdfd6098b50b424da0a77906020db4b25786c010ce32342334",
+    "source_fronts": 24,
+    "pinned_producer_artifacts": 11,
+    "imported_producer_code": false
+  },
+  "primary": {
+    "equivalent_bow_cap_mm": 4,
+    "independent_transverse_shift_radius_mm": 5,
+    "cycle_scale": 100000,
+    "matched_repeats": ["DEM_03", "DEM_04"],
+    "strict_target_rate_mm2_per_cycle_scale": 10,
+    "minimum_image_count_with_one_loss": {"common_bow": 5, "drift_2": 6, "independent_bow": 7},
+    "six_image_ordinals_at_drift_2_with_one_loss": [1, 2, 3, 4, 6, 7],
+    "six_image_rate_at_drift_2_rounded": 20.911588601,
+    "first_drift_admitting_rate_at_or_below_10_with_one_loss": {
+      "five_images": "10874720006476557454975916619931411453/7046369079775513986195000000000000000",
+      "six_images": "268164547139457978346623/63953125000000000000000",
+      "seven_images": null
+    },
+    "first_drift_admitting_rate_at_or_below_20_with_one_loss_and_six_images": "6728817772765365415358821/1726734375000000000000000",
+    "first_drift_admitting_rate_at_or_below_10_with_two_losses_and_seven_images": "16997693159230017135684594009182827/91314289150365937500000000000000000",
+    "retained_masks": 768,
+    "exact_constant_curves": 404,
+    "exact_linear_then_floor_curves": 326,
+    "simple_formula_refuted_by_point_evidence": 35,
+    "simple_formula_refuted_by_inverse_evidence": 38,
+    "whole_curves_remaining_open": 38
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_test_runtimes": ["3.11.16", "3.12.14"],
+    "focused_unit_tests_per_runtime": 4,
+    "independent_full_mask_rate_controls": 18,
+    "independent_one_image_deletions": 3072,
+    "independent_schedule_frontier_cells": 1320,
+    "independent_schedule_specimen_loss_roles": 92160,
+    "isolated_study_export": {
+      "files": 32,
+      "logical_bytes": 1952525,
+      "byte_identical_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "denial_probes": 5,
+      "tamper_refusals": 4
+    },
+    "native_reference_python": "3.14.7",
+    "native_tests": 26,
+    "native_superseded_replay_slots": [240, 1280],
+    "native_replayed_main_v2_packets_and_rows_each": 1280,
+    "native_cross_split_pixel_pairs": 55296,
+    "native_independent_decimal_size_checks": 166,
+    "native_packet_claim_tamper_refusals": 3,
+    "native_fnd01_envelopes": 16,
+    "native_fnd01_linked_bundle": "PASS",
+    "native_fnd01_tamper_refusals": 3,
+    "native_gitless_commands": 9,
+    "native_gitless_network_denial_probe": "PASS",
+    "native_original_export_receipt_preserved_sha256": "5607a7f45ebd8b8071eb253a792f0da83733b21a483e9b8a1ad30901fb46aa8e",
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/gfrp-drift-cadence-v1/freeze.json": "a9638d2c88c995ef57effc28dd71b8bb5cfca509380a6496d09e440084725932",
+    "successors/gfrp-drift-cadence-v1/results/first-attempt.json": "6f7279d8932f3c7c22b2914c938f86a3f64349d5abafc816092eb2d46f53ecb7",
+    "successors/gfrp-drift-cadence-v1/results/study.json": "9de6c4f9c42524b2496038649916acbe365f38d7bf4768e0f1a5a76436c12314",
+    "successors/gfrp-drift-cadence-v1/results/audit.json": "48a7eb932566509692dd506fcab5860548f84c10c4bcd1c3c7fa77ae64f30373",
+    "successors/gfrp-drift-cadence-v1/results/export-manifest.json": "79c7ff8f70757f234871f073ebb501d7ac837b619775f27ea9a566506a44fb00",
+    "docs/results/2026/11-27/gfrp-drift-cadence-findings.md": "827ae95247287e3ca17fd032b5478a97cd9156715308bee94677aedf5bf0eddb"
+  },
+  "scope": "Retrospective archival schedules for projected growth contrast under the declared bow and translation uncertainty. Full continuous rates remain open for 38 masks, with exact inverse thresholds for all registered targets. Camera calibration, prospective detection, transfer and physical inspection authority remain unverified."
+}

@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "ec0484756326b4f0a7271c81d887f7edab1f407999fce73c7e9191f0773fd5b7",
+    "audit.py": "4274caf9f010d23837abbc5078ae1f8d1de9a5931d1bb5504d9630951a8cc64b",
+    "kernel.py": "42b442b262bb2aee35924a736050e5fea72d1803bbbbf3e413c343cd708776e8",
+    "protocol.json": "7bf3aeea251a226aa2a105fadc17c2c9a613cb3cc80fafd29fc718b2919daceb",
+    "record.py": "dde33181e25ad8d68ece1680d9af255d28d1f312aae998569d3b49d78fe5183d",
+    "reference.md": "1d42555c7afd1df86cab2c47b532fe5e2f976f22887fe9b512a7628a66f19c11",
+    "source-binding.json": "0486477e7af1ecf8c76c100f3f3ec623fadd73e5be6bc8ca058a701133259b99",
+    "source-review.md": "ab9844f73ef2da6c6f60fd8d739c3341d78070a4315515b7c0e26cfe86dec1cc",
+    "study.py": "ac4028cbcb06be9a3ff6aa5a730f37a52699e8535ef62711922a29316065888c",
+    "tests/unit/test_split.py": "c59831fb05059e856beed934e99126d7fb683e8e3e4eaf5d5a785272788b436d"
+  },
+  "parent_outcomes_and_authored_controls_exposed": true,
+  "recorded_at": "2026-11-21T12:15:49.846063+00:00",
+  "version": "ae07/split-exposure/1.0.0"
+}

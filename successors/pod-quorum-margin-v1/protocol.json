@@ -1,0 +1,11 @@
+{
+  "study": "ae07/pod-quorum-margin/1.0.0",
+  "parent_receipt_sha256": "c0370c9ff1ccb3f90847148ebdaf6829df46c6df25d12d07891af745912a5601",
+  "parent_budget": "1/100",
+  "quorums": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "maximum_omissions": [0, 1, 2, 3],
+  "signal_ticks_per_unit": 10,
+  "threshold_floor": 200,
+  "fitting": "Per whole-specimen training fold, maximize integer symmetric radius for definite referrals on all flawed sites and definite negative calls on all clean sites under every admitted omission. Among maximizers choose the smallest threshold. An infeasible fold emits unresolved on its test sites.",
+  "scope": "Simulated NASA Appendix B signals and published labels. Retrospective split-dependent margin and comparison of two calibration rules. No hardware, threshold deployment, physical POD or qualification."
+}

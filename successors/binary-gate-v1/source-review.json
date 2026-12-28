@@ -1,0 +1,12 @@
+{
+  "review_date": "2026-11-21",
+  "parent": "All576 frozen Gaussian ideal images and576known pairs,with unchanged axes,background,crop,DN diagnostics and exposed raw-Poisson outcomes. No measured sensor data.",
+  "sources": [
+    {"url": "https://arxiv.org/pdf/1106.0954", "inspected": "Yang et al.,version2,sectionII-C Eq11-13 threshold Poisson/Bernoulli observation law;sectionII-D independent frames and exposure assumptions. No sensor data or physical constants imported."},
+    {"url": "https://arxiv.org/pdf/1401.4788", "inspected": "Nielsen2014 section2 Eq44 equal-prior Bayes-error/total-variation relation. Local chord and Cauchy-Schwarz derivations supply the new bound."}
+  ],
+  "navigation_error": "Initial guessed arXiv1107.4902 opened an unrelated pebbling paper. It supplies no science,data or claim here. Search located the correct1106.0954 source.",
+  "new_assumptions": "Threshold-one saturation,independent gate/pixel counts,known fixed pair,positive linear radiometry and common fixed exposure schedule. No physical time or total-photon budget inferred.",
+  "new_measurements": 0,
+  "physical_validation": false
+}

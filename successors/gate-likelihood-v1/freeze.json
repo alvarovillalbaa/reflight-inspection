@@ -1,0 +1,22 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "a4eff96028e548bc9da43331c7cca60f6352c8fca3385fb7889b72f4a3ebc32c",
+    "directed.py": "aca3246172b80bd7cb80ca29b7898d334831920002eaba49e605218f4f415a73",
+    "likelihood.py": "bb059b106ac1ca32caa0a48c2ffc03cc44e42254cbe8a2c4ff2aa66bb9ede0dc",
+    "likelihood_source.py": "48d37e63ab1b49e65db21e386faa2894daaad82023c6a4d98ae01dde52911b29",
+    "protocol.json": "ad683caf6985f54ab468a6188f1b1ada2f69c439dee767cc2e844a9018247c8a",
+    "run.py": "b1b9a47735ebdab2bfc26547dddae560f3545ac65db0160c3f4084e3f71f270d",
+    "tests/test_likelihood.py": "b4aef5e0e2ad4d2358afb60e21a196a0af966358c7434ccca719a0d3fedd41d8"
+  },
+  "recorded_at": "2026-11-25T01:35:38.731107+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/adaptive-gates-v1/freeze.json": "b3c0024cad8184d549a25fb49cd0e0744ed33a486557ec42a68ae1bb17c95fde",
+    "successors/adaptive-gates-v1/protocol.json": "7490647cf370e06c4dab854b37fc7869110179b9af73a24e58d14a79c4c327d4",
+    "successors/adaptive-gates-v1/results/audit.json": "0412cb1a614234f6621297536ef1f1397db36b1f0e9a7c559675affcb845097c",
+    "successors/adaptive-gates-v1/results/decisions.csv.gz": "dbf6e2600b54a053d9ade813e82f17f1bda7fe4d0bc2067f70725eb0d4b4313f",
+    "successors/adaptive-gates-v1/results/study.json": "3c377c6532a7eec433e9c8337ec4cd5dea05256b0ee3410d08d65f2fee0deaf4"
+  },
+  "version": "ae07/gate-likelihood/1.0.0"
+}

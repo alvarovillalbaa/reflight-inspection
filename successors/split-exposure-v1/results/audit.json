@@ -1,0 +1,298 @@
+{
+  "counts": {
+    "accepted_raw_target_statuses": {
+      "IDEAL_COUNT_CLASSIFIER_EXISTS": 836,
+      "TARGET_IMPOSSIBLE": 5914,
+      "UNRESOLVED": 162
+    },
+    "by_exposure_gate_target": {
+      "100000000|1000000000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 322,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 218,
+        "UNRESOLVED": 36
+      },
+      "100000000|1000000000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 358,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 208,
+        "UNRESOLVED": 10
+      },
+      "100000000|1000000000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 334,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 208,
+        "UNRESOLVED": 34
+      },
+      "100000000|1000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 322,
+        "UNRESOLVED": 254
+      },
+      "100000000|1000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 358,
+        "UNRESOLVED": 218
+      },
+      "100000000|1000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 334,
+        "UNRESOLVED": 242
+      },
+      "100000000|1000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 322,
+        "UNRESOLVED": 254
+      },
+      "100000000|1000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 358,
+        "UNRESOLVED": 218
+      },
+      "100000000|1000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 334,
+        "UNRESOLVED": 242
+      },
+      "100000000|1000000|1/10": {
+        "TARGET_IMPOSSIBLE": 482,
+        "UNRESOLVED": 94
+      },
+      "100000000|1000000|1/100": {
+        "TARGET_IMPOSSIBLE": 508,
+        "UNRESOLVED": 68
+      },
+      "100000000|1000000|1/20": {
+        "TARGET_IMPOSSIBLE": 490,
+        "UNRESOLVED": 86
+      },
+      "100000000|100|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100000000|100|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100000000|100|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100000000|1|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100000000|1|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100000000|1|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "1000000|1000000000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 468,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 80,
+        "UNRESOLVED": 28
+      },
+      "1000000|1000000000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 496,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 56,
+        "UNRESOLVED": 24
+      },
+      "1000000|1000000000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 486,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 66,
+        "UNRESOLVED": 24
+      },
+      "1000000|1000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 468,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 80,
+        "UNRESOLVED": 28
+      },
+      "1000000|1000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 496,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 56,
+        "UNRESOLVED": 24
+      },
+      "1000000|1000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 486,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 66,
+        "UNRESOLVED": 24
+      },
+      "1000000|1000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 468,
+        "UNRESOLVED": 108
+      },
+      "1000000|1000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 496,
+        "UNRESOLVED": 80
+      },
+      "1000000|1000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 486,
+        "UNRESOLVED": 90
+      },
+      "1000000|1000000|1/10": {
+        "TARGET_IMPOSSIBLE": 482,
+        "UNRESOLVED": 94
+      },
+      "1000000|1000000|1/100": {
+        "TARGET_IMPOSSIBLE": 508,
+        "UNRESOLVED": 68
+      },
+      "1000000|1000000|1/20": {
+        "TARGET_IMPOSSIBLE": 490,
+        "UNRESOLVED": 86
+      },
+      "1000000|100|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "1000000|100|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "1000000|100|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "1000000|1|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "1000000|1|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "1000000|1|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 570,
+        "UNRESOLVED": 6
+      },
+      "10000|1000000000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 570,
+        "UNRESOLVED": 6
+      },
+      "10000|1000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 570,
+        "UNRESOLVED": 6
+      },
+      "10000|1000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000|1/10": {
+        "TARGET_IMPOSSIBLE": 570,
+        "UNRESOLVED": 6
+      },
+      "10000|1000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|100|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|100|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|100|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|100|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|100|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|100|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      }
+    },
+    "decision_statuses": {
+      "TARGET_IMPOSSIBLE": 37976,
+      "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 1038,
+      "UNRESOLVED": 2458
+    },
+    "exclusion_reason_counts": {
+      "BINARY_GATE_COUNT_AT_ANY_EXPOSURE": 21040,
+      "RAW_INFORMATION_AT_FIXED_EXPOSURE": 35484
+    },
+    "exposure_roles": 2304,
+    "finite_gate_decisions": 41472,
+    "images": 576,
+    "pairs": 576,
+    "parent_DN_equal_pairs": 414,
+    "pixels": 589824,
+    "sufficient_threshold_statuses": {
+      "FINITE_SUFFICIENT_BOUND": 836,
+      "RAW_UPPER_ABOVE_TARGET": 6076
+    },
+    "threshold_cards": 6912
+  },
+  "decision_tape_sha256": "28afed46107b4baf84a1d163fc72af1a326790228b8c1ad91565d20b31d9ff36",
+  "formal_proof_checker": false,
+  "freeze_sha256": "a908fa3cb340ba3a60f5b7b8a6cbec96db04b3b419e705278f693a611ea54912",
+  "independently_enumerated_pixels": 589824,
+  "independently_rebuilt_decisions": 41472,
+  "independently_rebuilt_threshold_cards": 6912,
+  "new_measurements": 0,
+  "old_Gaussian_raw_risk_and_gate_proofs_recomputed": false,
+  "physical_validation": false,
+  "primary_imported": false,
+  "shared_source_axes_theory_and_stdlib": true,
+  "status": "PASS",
+  "study_sha256": "e29c16ccabd7ad6d4f3bd10aa898199a95625f09b66b6ca4040e0aab2a19ea8d",
+  "version": "ae07/split-exposure/1.0.0"
+}

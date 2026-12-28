@@ -1,0 +1,75 @@
+{
+  "schema_version": "ae07/pod-site-quorum-verification/v1",
+  "study": "ae07/pod-site-quorum/1.0.0",
+  "secondary": "ae07/pod-site-read-order/1.0.0",
+  "status": "PASS",
+  "primary_criterion_met": false,
+  "source": {
+    "report": "NASA/TM-20220013822 Tables B.3 and B.4, simulated worked example",
+    "parent_receipt_sha256": "79f0aad3b5d8068b0629e596081706866d3562da6912dd412bc7989012c8789b",
+    "table_sha256": "0aff7c6318204b1e33527a2a67db97bb9280bab161fa103f8251582a7841a39c",
+    "independently_reproduced_source_readings": 800,
+    "matching_pdf_extraction_modes": [
+      "layout",
+      "raw"
+    ]
+  },
+  "capture": {
+    "python": "3.12.14",
+    "freeze_sha256": "2091d09c2172c895e4cba13845b553e0b0668f00c0f7a91b15999251edc9dbd0",
+    "order_freeze_sha256": "4e243d0ddd30a5fec7d89dbdc5b27c0cae3972635654cdf39adbea1109489ebd"
+  },
+  "counts": {
+    "source_sites": 80,
+    "source_signal_readings": 800,
+    "calibrated_site_thresholds": 120,
+    "heldout_primary_and_control_site_roles": 2880
+  },
+  "independent_audit": {
+    "assurance_tail_and_sample_size_checks": 9,
+    "independently_enumerated_workload_cases": 74,
+    "site_roles": 2880,
+    "status": "PASS",
+    "threshold_minimality_checks": 120
+  },
+  "order_checks": {
+    "exact_backwards_and_forwards_training_optima": 120,
+    "heldout_decisions_preserved": 2400,
+    "independently_reconstructed_stopping_indices": 2400
+  },
+  "isolated_replay": {
+    "python": "3.11.16",
+    "gitless_files": 29,
+    "gitless_bytes": 2756719,
+    "refused_socket_and_dns_probes": 2,
+    "both_results_and_first_attempts_byte_identical": true,
+    "focused_tests_per_interpreter": 5,
+    "rejections": [
+      "wrong freeze pin",
+      "repeat site capture",
+      "repeat order capture",
+      "altered source signals"
+    ]
+  },
+  "native": {
+    "python": "3.14.7",
+    "unit_tests": 26,
+    "gitless_verification_commands": 9,
+    "network_refusal": "PASS",
+    "fnd01_envelopes": 16,
+    "linked_bundle": "PASS",
+    "contract_tamper_rejections": 3
+  },
+  "workspace_tests": 18,
+  "git_diff_check": "PASS",
+  "artifacts_sha256": {
+    "successors/pod-site-quorum-v1/freeze.json": "2091d09c2172c895e4cba13845b553e0b0668f00c0f7a91b15999251edc9dbd0",
+    "successors/pod-site-quorum-v1/order-freeze.json": "4e243d0ddd30a5fec7d89dbdc5b27c0cae3972635654cdf39adbea1109489ebd",
+    "successors/pod-site-quorum-v1/results/study.json": "a206ed5d8d4c30d310c54c435179ec7e22f1219f44e5b5a6292fbd7ce519174f",
+    "successors/pod-site-quorum-v1/results/order.json": "13816832f332a0a8e13777665d117b119d1ec42c059e16e6d00b36e93a267fe2",
+    "successors/pod-site-quorum-v1/results/first-attempt.json": "5a7ecaa2c7804bd2e4e8558f92d855f17ee59b732bd48d2d2767c2c14e8df5cb",
+    "successors/pod-site-quorum-v1/results/order-first-attempt.json": "4f7f7cfde5b774d134a1525d64cc60f9390388d2971786e5358f1b7570a2f439",
+    "docs/results/2026/11-25/pod-site-quorum-findings.md": "e7c0e1c8419d8759ce323d8ebe1f1f44d6bdabdf900de197d7cbaef0927410c7"
+  },
+  "scope": "Cross-validated descriptive site comparisons on the simulated NASA panel. Rank assurance is conditional on fixed policy and independent clean calibration sites. Physical detection, real inspector time and qualification remain unverified."
+}

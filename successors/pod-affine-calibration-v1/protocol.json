@@ -1,0 +1,13 @@
+{
+  "study": "ae07/pod-affine-calibration/1.0.0",
+  "parent_receipt_sha256": "7f3b2b98c60d5596f4f58383e721fc6a6eeb939a685a74c24fbde82445f61ad5",
+  "gain_ticks_per_unit": 1000000,
+  "maximum_gain_radius_ppm": 1000000,
+  "offset_halfwidth_signal_units": [0, 25, 50],
+  "question": "At each additive offset allowance, find the first integer relative gain radius admitting a definitive false call under the frozen four rules.",
+  "roles": "Use the same 80 simulated specimens, ten channels, crossed thresholds, four rules, whole panel calibration notion, ten shifted-channel budgets plus zero and zero through four missing channels. A calibrated error is shared for each affected channel over the panel.",
+  "affine_model": "On each affected observed channel transform the printed signal y to (1 + g)*y + b, with bounded signed g and signed b. An unaffected channel retains y. The multiplier remains nonnegative. Offsets and relative gains use separate authored bounds.",
+  "comparison": "Report first false positives and first false negatives separately. Preserve cases with no attaining radius through 100 percent gain and every full-panel attaining witness. Check that zero gain reproduces the previously certified offset-only decisions at the same additive bound and channel budgets.",
+  "audit": "Reparse the observed signal table and monotonic decision rule, find exact integer vote transitions independently by binary search, sweep the reachable quorum states and check every full-panel witness.",
+  "scope": "A sensitivity study on the simulated Appendix B signal table and its printed zero. The gain and offset bounds are not instrument specifications, physical detection or operational calibration guidance."
+}

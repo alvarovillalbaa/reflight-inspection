@@ -1,0 +1,15 @@
+{
+  "files_sha256": {
+    "README.md": "9d17fb51e0a4de2c5d00e88113681353dd081b7fe4a0370da03e485435e98e0b",
+    "audit.py": "0160d87e88fca258b216e9d1bb6d470e018bf40480b21938ec60b74a71dbd02c",
+    "common.py": "80c3ce92c18f315d4ae074eeed25b6f34e7a8d29f0144dcc8084d3aa261a5a1e",
+    "kernel.py": "9c676b5d6ba964bc10f624f42bccb81aaa043e8bfc4ee387346f55fb2933230a",
+    "protocol.json": "7c8478349020ca12ccf77af94a8fdb923b43a163dba4dba19e81bb69006efa5b",
+    "reference.md": "e0729cfaa373435c9f8e054ccb9dd6f445076bd85574590d544b717568e9853b",
+    "source-binding.json": "7a5d723feb6e7475a0e8ec6ccb090c22944009e2d2aa935a1811d75539d601b1",
+    "study.py": "2c0482a74fda01fda6158693f06d419c0aca71fbc14c63e63a003f0dbdc5bde7",
+    "tests/test_replication.py": "96ec6855220b6d765859577be46f9d84e95fddad7bcbf7a9f6b4fbe56769087f"
+  },
+  "recorded_at": "2026-11-18T21:51:06.142976+00:00",
+  "version": "ae07/pixel-replication/1.0.0"
+}

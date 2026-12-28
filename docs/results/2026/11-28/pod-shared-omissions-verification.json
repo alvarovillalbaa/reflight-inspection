@@ -1,0 +1,71 @@
+{
+  "study": "ae07/pod-shared-omissions/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "afa8936f2db19973d6a30618ba21a5c0013ecd6de14af78e5ab11bd1bdce48a4",
+  "source": {
+    "dataset": "https://ntrs.nasa.gov/citations/20220013822",
+    "report": "NASA/TM-20220013822 Tables B.3 and B.4",
+    "evidence_class": "simulated worked example",
+    "table_sha256": "0aff7c6318204b1e33527a2a67db97bb9280bab161fa103f8251582a7841a39c",
+    "parent_receipt": "docs/results/2026/11-27/pod-coherent-calibration-verification.json",
+    "parent_receipt_sha256": "efd7a99d4d1412dd6148ee607ca84d98e2f91ea0e3ad1a21edc237b8a4ef04b3"
+  },
+  "primary": {
+    "sites": 80,
+    "maximum_shared_omissions": 2,
+    "signal_ticks_per_unit": 10,
+    "positive_100_signal_units_unresolved_with_two_shifted_channels": {"four_vote": 7, "five_vote": 6},
+    "largest_reduction_in_loss_vs_varying_omissions": {"four_vote": 0, "five_vote": 2},
+    "two_shifted_channels_never_yield_definitive_errors": true,
+    "first_offsets_of_maximum_unresolved_clean_with_two_shifted_channels_ticks": {"four_vote": 1874, "five_vote": 1509},
+    "maximum_unresolved_clean_with_two_shifted_channels": {"four_vote": 40, "five_vote": 13},
+    "wrong_definite_maxima_unchanged_over_the_full_grid": true
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests": {"3.11.16": 4, "3.12.14": 4},
+    "workspace_tests": 23,
+    "native": {
+      "unit_tests": 26,
+      "split_audit_cases": 432,
+      "cross_split_pixel_pairs": 55296,
+      "superseded_replay_slots": [240, 1280],
+      "corrected_replay_rows_and_packets": [1280, 1280],
+      "analysis_and_packet_cards": "exact",
+      "decimal_size_checks": 166,
+      "packet_claim_tamper_refusals": 3,
+      "fnd01_envelopes": 16,
+      "fnd01_linked_bundle": "PASS",
+      "fnd01_tamper_refusals": 3
+    },
+    "independent_audit": {
+      "status": "PASS",
+      "source_sites_checked": 80,
+      "source_signals_checked": 800,
+      "shared_mask_pairs_checked": 25816560,
+      "signal_magnitudes_checked": 2794,
+      "witnesses_checked": 168
+    },
+    "isolated_stage": {
+      "gitless": true,
+      "input_files": 63,
+      "logical_bytes": 2935057,
+      "duplicated_payload_bytes": 0,
+      "byte_identical_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "denial_probes": ["socket", "DNS", "original workspace read", "file write", "directory creation"],
+      "incorrect_pins_refused": ["method SHA-256", "study SHA-256"],
+      "stage_removed": true
+    },
+    "git_diff_check": "PASS"
+  },
+  "evidence_boundary": "Exact maxima on the simulated printed grid with the same omission and shifted subsets across sites. Each sign and metric has a separate extremizing configuration. No field missingness rates, physical detection probability or inspection qualification are established.",
+  "files_sha256": {
+    "successors/pod-shared-omissions-v1/freeze.json": "afa8936f2db19973d6a30618ba21a5c0013ecd6de14af78e5ab11bd1bdce48a4",
+    "successors/pod-shared-omissions-v1/results/first-attempt.json": "9c2ce35dcbf7cf547ed67161f0e8317d64f66ca921b39688168dfe9c7543dc0a",
+    "successors/pod-shared-omissions-v1/results/study.json": "9b926709f614d1df1d41f8dee96d339cf014a8a7a743b6449251f6d3ea3235a3",
+    "successors/pod-shared-omissions-v1/results/audit.json": "8befeeffd4752647a2ab82e4a145234128d86ae2ee5b739ee4df3b672514c1fd",
+    "successors/pod-shared-omissions-v1/results/export-manifest.json": "587f23b82ae18ef93cae7964935426e87bd7f144f6f128c55adeb7f5a1fe5eb0",
+    "docs/results/2026/11-28/pod-shared-omissions-findings.md": "0a84fbe3ea0b22cf12d4de690672fe1626576253ce4c43087db81466c3da40e9"
+  }
+}

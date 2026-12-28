@@ -1,0 +1,11 @@
+{
+  "version": "ae07/pod-site-read-order/1.0.0",
+  "question": "Can a fixed inspector order learned outside each test fold reduce reading counts while giving the same site decisions?",
+  "registration": "This secondary diagnostic follows the completed site-level comparison. Keep all thresholds, vote rules and decisions frozen. Freeze the order objective, search and tie rule before evaluating any learned order.",
+  "parent_study_sha256": "a206ed5d8d4c30d310c54c435179ec7e22f1219f44e5b5a6292fbd7ce519174f",
+  "parent_freeze_sha256": "2091d09c2172c895e4cba13845b553e0b0668f00c0f7a91b15999251edc9dbd0",
+  "comparison": "For all thirty vote-count and calibration-budget combinations, keep the main fold threshold fixed. Use each non-held-out site's binary vote vector as a training workload example, with equal weight per site. Find the inspector permutation giving the minimum total readings until an exact decision. Tie-break by the lexicographically smallest inspector ID sequence. Do not use held-out sites to choose the permutation.",
+  "solver": "A prefix subset is enough to count unresolved training sites because votes are fixed. The shortest path from no inspectors to all inspectors has edge cost equal to that unresolved count. Check its minimum by an independent forward dynamic program and verify the attained workload.",
+  "evaluation": "Retain ordered, printed-order and random-order mean reading counts by site stratum and combined. Require identical referrals to the frozen threshold study for every held-out site. No adaptive sensor choice and no site-specific order. Report reading counts, not physical elapsed time. The fixed published order is an illustrative reference with no claim about ordering in the original experiment.",
+  "limits": "Reused simulated binary votes are held constant under reorderings. Independence across inspectors, learning or fatigue from changing order, real inspection effort and generalization remain unverified."
+}

@@ -1,0 +1,23 @@
+{
+  "version": "ae07/adaptive-gates/1.0.0",
+  "question": "Which known-pair binary detection targets remain impossible when a policy chooses the next exposure from past results, subject to a per-pixel exposure budget and a gate limit?",
+  "registration": "Exploratory successor locked after exposure to the uniform-schedule grid and before the new adaptive comparison.",
+  "source_files_sha256": {
+    "successors/gate-affinity-v1.0.2/freeze.json": "1e0e99c2b0f07526cfed7c6bc2ab9f0cb8052278d4243238bdb9800d5dd7f664",
+    "successors/gate-affinity-v1.0.2/protocol.json": "c1483e8f8550a0e8d8bc579e9dc8343f8c2851ce8122d434d67a978ae0f4bf09",
+    "successors/gate-affinity-v1.0.2/results/study.json": "5e1237cf4db186d6692443f2ad5f322a9332ead435b7ed6ac97954479597787c",
+    "successors/gate-affinity-v1.0.2/results/audit.json": "929512d7951aefe3d646adbd5f509d3b806e2820897931045fbd34d6da2bca4c",
+    "successors/gate-affinity-v1.0.2/results/decisions.csv.gz": "b743624e0fe1717c807e98c4027ddef5e467df8fc8b5f3fbb6af988f119ab038",
+    "successors/binary-gate-v1/results/study.json": "fc9357887ad7a207ea60f5adbcd0fa825eb7704c14e71df9e5e9b8a3faa319ad"
+  },
+  "pairs": 576,
+  "pixels_per_image": 1024,
+  "reference_exposures": [100, 10000, 1000000, 100000000],
+  "gate_counts": [1, 100, 1000000, 1000000000000, 1000000000000000000, 1000000000000000000000000],
+  "targets": ["1/100", "1/20", "1/10"],
+  "cutoff_upper_bits": 96,
+  "positive_exponential_terms": 24,
+  "pathwise_budget": "For each realized history and each pixel, nonnegative exposures sum to at most E. At most K synchronized gates. A pixel may receive zero exposure in a gate. Adaptivity, early stopping and hypothesis-independent randomization are allowed.",
+  "decision_rule": "Transfer pinned raw-count and gate-only impossibilities to adaptive policies, retain pinned uniform witnesses, and apply the new joint affinity obstruction with strict comparison. Retain every unresolved role.",
+  "scope": "Ideal independent threshold-one Poisson gates, two known fixed intensity arrays, equal priors. No physical radiometry, measurements, optical hardware, calibrated detection probability, native detector performance or maintenance authority."
+}

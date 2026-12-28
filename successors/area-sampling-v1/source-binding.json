@@ -1,0 +1,22 @@
+{
+  "new_measurements": 0,
+  "owner_files": {
+    "AGENTS.md": "ff1a067c8d24e149415de508f01ffcbb33823568c7a0030d15cae00889ff4fe8",
+    "docs/references/method.md": "3d16a8986a41358a5c7732b1fe3823010b737cb7f997f6e8fd80d6f7d5b0f1be",
+    "experiments/frozen-model-v2.json": "298564a4a78ba941c68955ffecf855a54f1398571c4b893adc51a71e512defe5",
+    "experiments/main-v2-protocol.json": "e48a8347a4032ef470d9dc16fa80c197f5164c7ffad47df558c46392adce8b9c",
+    "results/main-v2/model.json": "298564a4a78ba941c68955ffecf855a54f1398571c4b893adc51a71e512defe5",
+    "src/reflight_inspection/__init__.py": "e051e248de2ca91e898dddaad58106af5fe4bc5ab20015612c4b249df50dc090",
+    "src/reflight_inspection/evidence.py": "bbd88445af2488d16c15bbc20b0c378493db484e601c3ef0a512f496fa7f41db",
+    "src/reflight_inspection/triage.py": "bb4d443a97f9e412529921d39578c2978afdc0839f2bc12228ddca9be4e4f075",
+    "successors/pixel-replication-v1/freeze.json": "5543bf59324a66c169fdc6263287ab7578dcfca0d57d122f6bdde00ab7ab5020",
+    "successors/pixel-replication-v1/protocol.json": "7c8478349020ca12ccf77af94a8fdb923b43a163dba4dba19e81bb69006efa5b",
+    "successors/pixel-replication-v1/reference.md": "e0729cfaa373435c9f8e054ccb9dd6f445076bd85574590d544b717568e9853b",
+    "successors/pixel-replication-v1/results/independent.json": "be124056f5dc9921daa5eb67b6b820d4ac1474f23f0bd34502733421cd86ae4f",
+    "successors/pixel-replication-v1/results/study.json": "e51edf7fd702aeacc7c3a70eabc11c21eea28ff581faed0ece366dbc768ecec2",
+    "successors/pixel-replication-v1/source-binding.json": "7a5d723feb6e7475a0e8ec6ccb090c22944009e2d2aa935a1811d75539d601b1"
+  },
+  "parent_outcomes_changed": false,
+  "scope": "Exposed native reader/features/threshold and prior integer-replication result. New authored analytic rasters use no old case images or labels;geometry is never passed to native feature extraction.",
+  "version": "ae07/area-sampling/1.0.0"
+}

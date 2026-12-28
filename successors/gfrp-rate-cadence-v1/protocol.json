@@ -1,0 +1,19 @@
+{
+  "study": "ae07/gfrp-rate-cadence/1.0.0",
+  "parent_cadence_receipt_sha256": "6405f8d8ed9e11997bb452762757464d140561e8c5fcd9085979248931bf73b4",
+  "producer_curvature_receipt_sha256": "41fb74dca83fdebbbc383443c454c503d5275e308adcd21bf8186766f3773e81",
+  "producer_strength_receipt_sha256": "4b3c94b561cbf38ceec2b350d53d44d198efe7af73923a812e47aaef4c34e978",
+  "specimens": ["DEM_02", "DEM_03", "DEM_04"],
+  "matched_repeats": ["DEM_03", "DEM_04"],
+  "projection": "independent",
+  "cycle_rate_scale": 100000,
+  "bow_mm": ["0", "2", "4", "5"],
+  "primary_bow_mm": "4",
+  "rate_targets_mm2_per_100000_cycles": ["10", "20"],
+  "omission_budgets": [0, 1, 2],
+  "primary": "For each planned count and issue ordinal, maximize the worst surviving ordered rate margin across both 40 N m repetitions, every allowable missing subset and every independent admissible contrast history. At each issue use only archived checkpoints up to that issue. Schedules are chosen retrospectively on the paired cohort.",
+  "comparison": "Keep every mask, both ordered growth metrics and all 24 producer checkpoint identities. Compare normalized rates on actual elapsed cycles with unnormalized contrast differences. Enumerate zero through q omissions for both. Positive rate targets use inclusive exact bow thresholds. Negative allowable radii are reported as infeasible even without bow.",
+  "tie_breaks": "Best shared score first, then earliest final planned ordinal, then lexicographic ordered ordinal list. For equal worst surviving margins use specimen order and integer retained mask. Omission limits include deletion of first and last images.",
+  "audit": "Bind the two producer receipts, freezes and result artifacts plus the AE-07 sign-only lineage. Verify complete-mask parity with the AE-05 magnitude study and sign parity with the earlier AE-07 omission study. Independently prove each subset minimum and positive-target threshold by checking every valley pivot with a rational epsilon.",
+  "limits": "Rate is a spatial growth contrast divided by elapsed cycles, not absolute local crack speed. Retrospective ordinals only. No transfer to a new structure, calibrated optical error, maintenance or physical operating decision."
+}

@@ -1,0 +1,5 @@
+blur_exact,cases,native_visual_flags,phase_groups,phase_groups_threshold_changes,phase_groups_score_changes
+0,360,172,90,20,68
+1/2,360,152,90,16,68
+1,360,124,90,4,70
+2,360,84,90,4,52

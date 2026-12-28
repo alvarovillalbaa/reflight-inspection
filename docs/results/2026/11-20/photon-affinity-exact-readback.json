@@ -1,0 +1,19 @@
+{
+  "CSV_cells": 31368,
+  "CSV_rows": 2988,
+  "all_displayed_risk_intervals_outward": true,
+  "old_equal_DN_channel_subset_at_high_exposure_10percent": {
+    "IDEAL_COUNT_CLASSIFIER_EXISTS": 100,
+    "TARGET_IMPOSSIBLE": 298,
+    "UNRESOLVED": 16
+  },
+  "outcome_counts": {
+    "IDEAL_COUNT_CLASSIFIER_EXISTS": 836,
+    "TARGET_IMPOSSIBLE": 5914,
+    "UNRESOLVED": 162
+  },
+  "physical_uncertainty_enclosed": false,
+  "rational_predicates": 19008,
+  "read_only_diagnostic_path_correction": "An initial timing-summary read used the root instead of owner evidence directory and failed FileNotFoundError;the owner path succeeded. No scientific execution or bytes changed.",
+  "status": "PASS"
+}

@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "factor": 1,
+      "matched_native_flag_changes": 0,
+      "matched_native_visual_flags": 70,
+      "metric_eligible_cases": 230
+    },
+    {
+      "factor": 2,
+      "matched_native_flag_changes": 26,
+      "matched_native_visual_flags": 96,
+      "metric_eligible_cases": 230
+    },
+    {
+      "factor": 4,
+      "matched_native_flag_changes": 66,
+      "matched_native_visual_flags": 136,
+      "metric_eligible_cases": 230
+    },
+    {
+      "factor": 8,
+      "matched_native_flag_changes": 67,
+      "matched_native_visual_flags": 137,
+      "metric_eligible_cases": 230
+    }
+  ],
+  "scope": "Same 230 source cases at each factor. Representation/flag sensitivity only; no defect labels, sensitivity, calibration or optical improvement.",
+  "status": "PASS_READBACK",
+  "study_sha256": "e51edf7fd702aeacc7c3a70eabc11c21eea28ff581faed0ece366dbc768ecec2",
+  "version": "ae07/pixel-replication-matched-readback/1.0.0"
+}

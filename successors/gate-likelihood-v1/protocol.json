@@ -1,0 +1,24 @@
+{
+  "version": "ae07/gate-likelihood/1.0.0",
+  "question": "Which remaining known-pair error targets can be resolved by bounds on the likelihood-ratio test itself?",
+  "registration": "Exploratory successor after exposure to the previous affinity decisions and before evaluating likelihood accuracy on those roles.",
+  "source_files_sha256": {
+    "successors/adaptive-gates-v1/freeze.json": "b3c0024cad8184d549a25fb49cd0e0744ed33a486557ec42a68ae1bb17c95fde",
+    "successors/adaptive-gates-v1/protocol.json": "7490647cf370e06c4dab854b37fc7869110179b9af73a24e58d14a79c4c327d4",
+    "successors/adaptive-gates-v1/results/study.json": "3c377c6532a7eec433e9c8337ec4cd5dea05256b0ee3410d08d65f2fee0deaf4",
+    "successors/adaptive-gates-v1/results/audit.json": "0412cb1a614234f6621297536ef1f1397db36b1f0e9a7c559675affcb845097c",
+    "successors/adaptive-gates-v1/results/decisions.csv.gz": "dbf6e2600b54a053d9ade813e82f17f1bda7fe4d0bc2067f70725eb0d4b4313f"
+  },
+  "pairs": 576,
+  "pixels_per_image": 1024,
+  "decisions": 41472,
+  "earlier_unresolved": 814,
+  "decimal_precision": 72,
+  "audit_decimal_precision": 94,
+  "reported_probability_places": 12,
+  "berry_esseen_constant": "14/25",
+  "normal_tail_cutoff": 6,
+  "normal_series_odd_last_term": 127,
+  "decision_rule": "Reopen the entire adaptive grid and keep inherited statuses. On each previously unresolved role apply the raw count Bayes-risk lower bound to all adaptive binary policies and the upper bound for the uniform binary likelihood-ratio rule to existence. A lower bound for uniform-only error is recorded separately and never promotes an adaptive impossibility.",
+  "scope": "Ideal one-bit Poisson gates, equal priors, intensities assumed known per hypothesis and the existing pathwise exposure and gate budgets. Physical detector performance and maintenance authority require separate evidence."
+}

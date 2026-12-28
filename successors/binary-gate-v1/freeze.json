@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "f61ff594f5d5d41bc7ec54a2722e9a9864785e85822362114b34ee1b39176129",
+    "audit.py": "0fde717d33df4d2b7e8a90827824eda81a998082a2cbe090c3eb5a9881c572fc",
+    "kernel.py": "a15afaced0318589ce6cdbeb08955cf80a1fd64a402c3e682ec9c9e7dee051c3",
+    "protocol.json": "05ad0069d28185a47b807e37b868af5368935106ae25e1636003c62587ab55d2",
+    "record.py": "883e220d4a55ac610d679aac7e50ac3e06fb519fe846423528a64f1a0a3bee0f",
+    "reference.md": "2933719b6b9443714e20b3248fca57e74908d53d85b3faba30e02772883fe30e",
+    "source-binding.json": "e976bd6d3ab552a3d0ab5bf6094fe041c7308f374784cc17b0e14d588a4204d2",
+    "source-review.json": "5739641d193d20f24eedd26dd29ee3fb3fba55fe28138165df05e939b0c78126",
+    "study.py": "e009a5943556661720ec34bc67333f1c0c7ddccb4ed22ff1e72dde8388b9d8d2",
+    "tests/unit/test_gate.py": "d635d18794453b72b79caea49543f6752220da0547ddfd839b0a26787182a21f"
+  },
+  "parent_outcomes_exposed": true,
+  "recorded_at": "2026-11-21T02:36:13.393241+00:00",
+  "version": "ae07/binary-gate/1.0.0"
+}

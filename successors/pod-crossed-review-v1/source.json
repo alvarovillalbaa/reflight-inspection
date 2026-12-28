@@ -1,0 +1,18 @@
+{
+  "publisher": "NASA Technical Reports Server",
+  "title": "Guidebook for the Design and Analysis of a NASA Standard Nondestructive Evaluation (NDE) Probability of Detection (POD) Study",
+  "report": "NASA/TM-20220013822",
+  "year": 2022,
+  "record_url": "https://ntrs.nasa.gov/citations/20220013822",
+  "download_url": "https://ntrs.nasa.gov/api/citations/20220013822/downloads/20220013822.pdf",
+  "retained_path": "source/nasa-tm-20220013822.pdf",
+  "sha256": "a3ec68d88d9cd7c5e6a05a95b196d06d3944e6d52bb2a20dee6e834ab5a9f22b",
+  "bytes": 1592236,
+  "http_etag_md5": "f70eb0d89cfab49ecdc2c48a2f638bd3",
+  "http_status": 200,
+  "http_date_utc": "Wed, 25 Nov 2026 13:47:09 GMT",
+  "print_pages": [34, 35],
+  "pdf_pages_1_based": [44, 45],
+  "tables": ["B.3", "B.4"],
+  "scope": "NASA's worked signal-response example inspired by the handbook example. The report does not assign it to a particular inspection method. Use the known printed flaw indicators for this example only."
+}

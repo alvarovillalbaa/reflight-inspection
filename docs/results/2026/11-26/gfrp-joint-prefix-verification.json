@@ -1,0 +1,66 @@
+{
+  "study": "ae07/gfrp-joint-prefix/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "5ad2e076f061c46eeabebc01b3ab2c07235cb4f00e71cca7e842cdb223622fc0",
+  "producer": {
+    "repository": "propulsion-durability",
+    "version": "ae05/crack-front-joint-prefix/1.0.0",
+    "dataset_doi": "10.17632/vbs8kbv9wt.2",
+    "receipt_sha256": "1a4b726cf2176c371b1ac73591d9cbb0ae0957a47116621c41cba09c570e0040",
+    "artifact_sha256": "099746db3fb1b1b58e5da244ed46c61d9562041bc6a912941633b244e68bf102",
+    "prior_pair_artifact_sha256": "14a1be01ec9b67af8e6f7b8cf18dc8dae0e41812f9236ae15f545fdff476b278",
+    "source_specimen": "DEM_02",
+    "moment_Nm": 50,
+    "observed_span_mm": 145,
+    "compatible_rate_retreat_prefix_roles": 301,
+    "empty_shift_support_roles": 42,
+    "nominal_reference_area_checks": 49,
+    "exact_hull_checks": 686
+  },
+  "primary": {
+    "issue_and_retreat_comparisons": 49,
+    "strict_tightenings_from_joint_history_relative_to_catalogue_endpoints": 0,
+    "strict_tightenings_from_fixed_rate_catalogue_relative_to_variable_drift_pair": 21,
+    "largest_width_reduction_mm2_exact": "1200196757278738272856250295151849/27241892008895873633391243435600",
+    "largest_reduction_cycle": 45002,
+    "first_positive_cycle_at_0_25_mm_retreat_per_transition": {"shared": 682, "fixed_rate_catalogue": 932, "continuous_bounded_drift": 932},
+    "strict_earliest_cycle_advances_from_catalogue": 0
+  },
+  "checks": {
+    "first_capture_python": "3.12.14",
+    "independent_status_checks": 686,
+    "full_trajectory_shift_witness_checks": 1204,
+    "focused_unit_tests_per_interpreter": 4,
+    "consumer_native_units": 26,
+    "consumer_native_python": "3.14.7",
+    "consumer_native_gitless_commands_passed": 9,
+    "consumer_native_original_pilot_main_slots": [240, 1280],
+    "consumer_native_main_v2_packets": 1280,
+    "consumer_native_exact_analysis_and_export": true,
+    "consumer_native_claim_tamper_refusals": 3,
+    "consumer_native_cross_split_pairs": 55296,
+    "consumer_native_fnd01_envelopes": 16,
+    "consumer_native_fnd01_tamper_refusals": 3,
+    "consumer_native_fnd01_validator_python": "3.11.8",
+    "git_diff_check_both_owners": "PASS",
+    "workspace_unit_tests": 18,
+    "consumer_isolated_replay": {
+      "python": "3.11.16",
+      "read_set_files": 27,
+      "producer_json_files": 8,
+      "logical_bytes": 842631,
+      "read_set_sha256": "f0c7cdde3b23a5d0b812c922e82820a9bc1a4cb39a8ebdb67909d89c9167c6fe",
+      "source_and_staged_digests_match": true,
+      "byte_exact_replay_and_independent_audit": true,
+      "denial_probes": ["socket creation", "DNS", "original workspace read", "file write", "directory creation"],
+      "tamper_refusals": ["wrong consumer freeze pin", "changed AE-05 joint payload", "changed first positive cycle"]
+    }
+  },
+  "files_sha256": {
+    "successors/gfrp-joint-prefix-v1/freeze.json": "5ad2e076f061c46eeabebc01b3ab2c07235cb4f00e71cca7e842cdb223622fc0",
+    "successors/gfrp-joint-prefix-v1/results/first-attempt.json": "97820862c2593251932abc63c16b0692eae624ea560ef72d2cb7e62b9a3d0b43",
+    "successors/gfrp-joint-prefix-v1/results/study.json": "8083eeedb57e6cbaa351f60886a59393eb6fcfe07419409dac1e5ddc3bb8ab50",
+    "docs/results/2026/11-26/gfrp-joint-prefix-findings.md": "2e292c2d63062e83258dceb0c1513af7dd9d8c501a8cb175d8960d43511079d4"
+  },
+  "scope": "The catalogue describes fixed-rate camera hypotheses on one GFRP specimen. Continuously unknown initial offset is optimized within each hypothesis. It provides no calibration of the rates, evidence for arbitrary variable drift, operational inspection authority or independent specimen validation."
+}

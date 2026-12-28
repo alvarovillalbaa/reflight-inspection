@@ -1,0 +1,386 @@
+{
+  "CSV_cells": {
+    "split-exposure-grid.csv": 504,
+    "split-exposure-images.csv": 4608,
+    "split-exposure-resources.csv": 25344,
+    "split-exposure-thresholds.csv": 76032
+  },
+  "CSV_rows": {
+    "split-exposure-grid.csv": 72,
+    "split-exposure-images.csv": 576,
+    "split-exposure-resources.csv": 2304,
+    "split-exposure-thresholds.csv": 6912
+  },
+  "CSV_sha256": {
+    "split-exposure-grid.csv": "3dbc9f48af3e940315307dc25282f7ba303b6bda0aa3f7bff9eb7a63fc7b416f",
+    "split-exposure-images.csv": "e07fa93858b6defa68eda0cf332b8fe5c9500d2618c73baef86113675a6de068",
+    "split-exposure-resources.csv": "da771564ffcd16300bbd1e0db948b27d03c33c646320142c1eb5c14c84070bb6",
+    "split-exposure-thresholds.csv": "5c9f56408390a8c9a9781fc7a928d6e611c43ee27e634fcd59c4cfafe1addefe"
+  },
+  "counts": {
+    "accepted_raw_target_statuses": {
+      "IDEAL_COUNT_CLASSIFIER_EXISTS": 836,
+      "TARGET_IMPOSSIBLE": 5914,
+      "UNRESOLVED": 162
+    },
+    "by_exposure_gate_target": {
+      "100000000|1000000000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 322,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 218,
+        "UNRESOLVED": 36
+      },
+      "100000000|1000000000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 358,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 208,
+        "UNRESOLVED": 10
+      },
+      "100000000|1000000000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 334,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 208,
+        "UNRESOLVED": 34
+      },
+      "100000000|1000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 322,
+        "UNRESOLVED": 254
+      },
+      "100000000|1000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 358,
+        "UNRESOLVED": 218
+      },
+      "100000000|1000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 334,
+        "UNRESOLVED": 242
+      },
+      "100000000|1000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 322,
+        "UNRESOLVED": 254
+      },
+      "100000000|1000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 358,
+        "UNRESOLVED": 218
+      },
+      "100000000|1000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 334,
+        "UNRESOLVED": 242
+      },
+      "100000000|1000000|1/10": {
+        "TARGET_IMPOSSIBLE": 482,
+        "UNRESOLVED": 94
+      },
+      "100000000|1000000|1/100": {
+        "TARGET_IMPOSSIBLE": 508,
+        "UNRESOLVED": 68
+      },
+      "100000000|1000000|1/20": {
+        "TARGET_IMPOSSIBLE": 490,
+        "UNRESOLVED": 86
+      },
+      "100000000|100|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100000000|100|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100000000|100|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100000000|1|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100000000|1|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100000000|1|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "1000000|1000000000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 468,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 80,
+        "UNRESOLVED": 28
+      },
+      "1000000|1000000000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 496,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 56,
+        "UNRESOLVED": 24
+      },
+      "1000000|1000000000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 486,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 66,
+        "UNRESOLVED": 24
+      },
+      "1000000|1000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 468,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 80,
+        "UNRESOLVED": 28
+      },
+      "1000000|1000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 496,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 56,
+        "UNRESOLVED": 24
+      },
+      "1000000|1000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 486,
+        "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 66,
+        "UNRESOLVED": 24
+      },
+      "1000000|1000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 468,
+        "UNRESOLVED": 108
+      },
+      "1000000|1000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 496,
+        "UNRESOLVED": 80
+      },
+      "1000000|1000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 486,
+        "UNRESOLVED": 90
+      },
+      "1000000|1000000|1/10": {
+        "TARGET_IMPOSSIBLE": 482,
+        "UNRESOLVED": 94
+      },
+      "1000000|1000000|1/100": {
+        "TARGET_IMPOSSIBLE": 508,
+        "UNRESOLVED": 68
+      },
+      "1000000|1000000|1/20": {
+        "TARGET_IMPOSSIBLE": 490,
+        "UNRESOLVED": 86
+      },
+      "1000000|100|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "1000000|100|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "1000000|100|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "1000000|1|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "1000000|1|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "1000000|1|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 570,
+        "UNRESOLVED": 6
+      },
+      "10000|1000000000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 570,
+        "UNRESOLVED": 6
+      },
+      "10000|1000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 570,
+        "UNRESOLVED": 6
+      },
+      "10000|1000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000|1/10": {
+        "TARGET_IMPOSSIBLE": 570,
+        "UNRESOLVED": 6
+      },
+      "10000|1000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|100|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|100|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|100|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "10000|1|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1000000|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|100|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|100|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|100|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1|1/10": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1|1/100": {
+        "TARGET_IMPOSSIBLE": 576
+      },
+      "100|1|1/20": {
+        "TARGET_IMPOSSIBLE": 576
+      }
+    },
+    "decision_statuses": {
+      "TARGET_IMPOSSIBLE": 37976,
+      "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 1038,
+      "UNRESOLVED": 2458
+    },
+    "exclusion_reason_counts": {
+      "BINARY_GATE_COUNT_AT_ANY_EXPOSURE": 21040,
+      "RAW_INFORMATION_AT_FIXED_EXPOSURE": 35484
+    },
+    "exposure_roles": 2304,
+    "finite_gate_decisions": 41472,
+    "images": 576,
+    "pairs": 576,
+    "parent_DN_equal_pairs": 414,
+    "pixels": 589824,
+    "sufficient_threshold_statuses": {
+      "FINITE_SUFFICIENT_BOUND": 836,
+      "RAW_UPPER_ABOVE_TARGET": 6076
+    },
+    "threshold_cards": 6912
+  },
+  "exact_optimal_gate_counts": false,
+  "limits": {
+    "adaptive_schedules_certified": false,
+    "exact_optimal_gate_budget_established": false,
+    "independent_physical_confirmation": false,
+    "native_classifier_or_packet_evaluated": false,
+    "new_measurements": 0,
+    "operating_authority": "none",
+    "physical_detection_or_width_validated": false,
+    "physical_sensor_calibrated": false,
+    "physical_time_frame_rate_or_feasibility_established": false
+  },
+  "old_raw_and_necessary_cards_reused": true,
+  "physical_validation": false,
+  "scientific_pins": {
+    "freeze.json": "a908fa3cb340ba3a60f5b7b8a6cbec96db04b3b419e705278f693a611ea54912",
+    "results/audit.json": "73cdabf1b41a27c16b5ec2e086e1aa6bb2cdabd9e8709431e04e32e552c9b91c",
+    "results/decisions.json.gz": "28afed46107b4baf84a1d163fc72af1a326790228b8c1ad91565d20b31d9ff36",
+    "results/study.json": "e29c16ccabd7ad6d4f3bd10aa898199a95625f09b66b6ca4040e0aab2a19ea8d"
+  },
+  "status": "PASS",
+  "sufficient_gate_ranges": {
+    "100000000|1/10": {
+      "finite_sufficient_bounds": 218,
+      "maximum": 246459985698414496936,
+      "minimum": 45179233385079634553
+    },
+    "100000000|1/100": {
+      "finite_sufficient_bounds": 208,
+      "maximum": 8553105489878319480955,
+      "minimum": 451792333856445794079
+    },
+    "100000000|1/20": {
+      "finite_sufficient_bounds": 208,
+      "maximum": 111798432241520816441,
+      "minimum": 90358466770284812407
+    },
+    "1000000|1/10": {
+      "finite_sufficient_bounds": 80,
+      "maximum": 43078048943677338,
+      "minimum": 4518192202002035
+    },
+    "1000000|1/100": {
+      "finite_sufficient_bounds": 56,
+      "maximum": 391442618930017381,
+      "minimum": 45182723265278418
+    },
+    "1000000|1/20": {
+      "finite_sufficient_bounds": 66,
+      "maximum": 39801664394611396,
+      "minimum": 9036402209173580
+    },
+    "10000|1/10": {
+      "finite_sufficient_bounds": 0,
+      "maximum": null,
+      "minimum": null
+    },
+    "10000|1/100": {
+      "finite_sufficient_bounds": 0,
+      "maximum": null,
+      "minimum": null
+    },
+    "10000|1/20": {
+      "finite_sufficient_bounds": 0,
+      "maximum": null,
+      "minimum": null
+    },
+    "100|1/10": {
+      "finite_sufficient_bounds": 0,
+      "maximum": null,
+      "minimum": null
+    },
+    "100|1/100": {
+      "finite_sufficient_bounds": 0,
+      "maximum": null,
+      "minimum": null
+    },
+    "100|1/20": {
+      "finite_sufficient_bounds": 0,
+      "maximum": null,
+      "minimum": null
+    }
+  },
+  "version": "ae07/split-exposure/1.0.0"
+}

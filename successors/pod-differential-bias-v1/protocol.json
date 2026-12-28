@@ -1,0 +1,11 @@
+{
+  "study": "ae07/pod-differential-bias/1.0.0",
+  "parent_receipt_sha256": "662b4e8d0fb4f7cb9ac3640a2f512aa4210f4380c31ccf3cf368fde8c815fedd",
+  "maximum_radius_ticks": 3000,
+  "checkpoints_ticks": [0, 100, 250, 500, 1000, 2000, 3000],
+  "design": "Use all 80 sites and ten inspector channels from the frozen NASA worked example. Preserve the two held-out quorum rules and thresholds. Choose the same two affected channels and at most two omitted channels across all sites. An affected channel may be omitted. Include zero offsets, and preserve exact integer ticks at 0.1 printed signal unit.",
+  "arms": "For every radius r from 0 through 3000 ticks, allow the two affected channels to take independent signed offsets in [-r,r]. Compare with an identical signed offset in both affected channels, bounded by the same radius. Missing channels can contribute either vote, so resolve only when the available votes determine the outcome.",
+  "primary": "Under one panel assignment, maximize the unresolved site count, the smaller of the clean and flawed unresolved counts, and definitive wrong decisions. Keep class-specific maxima and compare the total workload with the sum of separately maximized class counts. Preserve exact step curves and a witness at each registered checkpoint.",
+  "audit": "Reparse all 800 literal signals. Enumerate transitions with packed vote counts independently of the interval decomposition. Check every curve and replay each checkpoint witness against individual literal votes. Reconcile the separately maximized class counts with the earlier shared-omission bounds.",
+  "limits": "Simulated worked example, crossed panel and modeled calibration error. The study characterizes possible decision workload on the archived table. Physical detection probabilities, occurrence rates and inspection authority remain open."
+}

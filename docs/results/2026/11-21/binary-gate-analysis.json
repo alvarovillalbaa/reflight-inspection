@@ -1,0 +1,146 @@
+{
+  "CSV_cells": {
+    "binary-gate-pairs.csv": 5760,
+    "binary-gate-queries.csv": 69120,
+    "binary-gate-strata.csv": 1080,
+    "binary-gate-thresholds.csv": 8640
+  },
+  "CSV_rows": {
+    "binary-gate-pairs.csv": 576,
+    "binary-gate-queries.csv": 8640,
+    "binary-gate-strata.csv": 120,
+    "binary-gate-thresholds.csv": 1728
+  },
+  "CSV_sha256": {
+    "binary-gate-pairs.csv": "fe3c83918a20ed60e7a15fc6b91ddc57cefad60bc92c0de35597be10020ccd60",
+    "binary-gate-queries.csv": "d304cd64ca46499f7b75ef7626710dc70cdd28d25ef244a2718cc3329664de26",
+    "binary-gate-strata.csv": "0ed951fc960296d2aaae42c28d4d41092c87884e5b35568ee5b897c7ef3c45e5",
+    "binary-gate-thresholds.csv": "aeefd695a217ba7f31a18a088fc23785cb41075a85534362fa5b7d24b0236ed2"
+  },
+  "limits": {
+    "adaptive_exposure_certified": false,
+    "native_classifier_or_packet_evaluated": false,
+    "new_measurements": 0,
+    "operating_authority": "none",
+    "physical_detection_or_width_validated": false,
+    "physical_sensor_or_radiometry_calibrated": false,
+    "physical_time_or_total_photons_inferred": false,
+    "sufficient_gate_budget_established": false
+  },
+  "necessary_gate_threshold_ranges": {
+    "1/10": {
+      "finite_certificate_thresholds": 576,
+      "maximum": 38482366137182077,
+      "median_bounds": [
+        344088542,
+        344088578
+      ],
+      "minimum": 8866
+    },
+    "1/100": {
+      "finite_certificate_thresholds": 576,
+      "maximum": 121623419975247944,
+      "median_bounds": [
+        1087490957,
+        1087491070
+      ],
+      "minimum": 28020
+    },
+    "1/20": {
+      "finite_certificate_thresholds": 576,
+      "maximum": 62554483744566117,
+      "median_bounds": [
+        559328421,
+        559328479
+      ],
+      "minimum": 14412
+    }
+  },
+  "physical_validation": false,
+  "scientific_pins": {
+    "audit": "dc08cbb876b2777b876948942d9f79a613cbb2cf5a087174a8bb52cedf1ce6a6",
+    "freeze": "c63ea312204dd0e8e9850658877bf3123f878cf03ddf6963d15c6ef175eeaf2c",
+    "study": "fc9357887ad7a207ea60f5adbcd0fa825eb7704c14e71df9e5e9b8a3faa319ad"
+  },
+  "sharp_scalar_constant_outward": [
+    "0.64761023",
+    "0.64761024"
+  ],
+  "status": "PASS",
+  "sufficient_gate_budget_established": false,
+  "summary": {
+    "by_gates": {
+      "1": {
+        "1/10": {
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 576
+        },
+        "1/100": {
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 576
+        },
+        "1/20": {
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 576
+        }
+      },
+      "100": {
+        "1/10": {
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 576
+        },
+        "1/100": {
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 576
+        },
+        "1/20": {
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 576
+        }
+      },
+      "10000": {
+        "1/10": {
+          "BOUND_NOT_EXCLUDING": 4,
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 572
+        },
+        "1/100": {
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 576
+        },
+        "1/20": {
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 576
+        }
+      },
+      "1000000": {
+        "1/10": {
+          "BOUND_NOT_EXCLUDING": 94,
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 482
+        },
+        "1/100": {
+          "BOUND_NOT_EXCLUDING": 68,
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 508
+        },
+        "1/20": {
+          "BOUND_NOT_EXCLUDING": 86,
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 490
+        }
+      },
+      "100000000": {
+        "1/10": {
+          "BOUND_NOT_EXCLUDING": 242,
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 334
+        },
+        "1/100": {
+          "BOUND_NOT_EXCLUDING": 208,
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 368
+        },
+        "1/20": {
+          "BOUND_NOT_EXCLUDING": 226,
+          "TARGET_IMPOSSIBLE_ALL_EXPOSURES": 350
+        }
+      }
+    },
+    "gate_roles": 2880,
+    "images": 576,
+    "new_measurements": 0,
+    "pairs": 576,
+    "parent_DN_equal_pairs": 414,
+    "supported_pairs": 576,
+    "target_roles": 8640,
+    "threshold_cards": 1728
+  },
+  "version": "ae07/binary-gate/1.0.0"
+}

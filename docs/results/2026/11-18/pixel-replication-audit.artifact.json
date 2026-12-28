@@ -1,0 +1,32 @@
+{
+  "artifact_id": "AE-07:pixel-replication:1.0.0:audit",
+  "artifact_type": "PixelReplicationAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "Lossless digital descendants of the same 256 exposed authored source images; no new optical information, physical specimen or untouched holdout.",
+    "Metric controls are unavailable when scale/calibration/configuration admission fails. Source scale metadata are not authenticated metrology.",
+    "No label enters feature extraction, threshold tuning or probability recalibration. Invariance is not detection, POD or physical crack-size qualification.",
+    "Source identity admission, native PGM decoding, metric admission and JSON serialization are shared audit dependencies.",
+    "FND verifies envelope semantics and raw-byte integrity only, not numerical acceptance, source authenticity or physical validity.",
+    "No maintenance/flight authority, source export, fresh installation, infrastructure or publication."
+  ],
+  "payload_path": "successors/pixel-replication-v1/results/independent.json",
+  "payload_schema": "ae07/pixel-replication-audit/1.0.0",
+  "payload_sha256": "be124056f5dc9921daa5eb67b6b820d4ac1474f23f0bd34502733421cd86ae4f",
+  "producer_version": "ae07/pixel-replication/1.0.0",
+  "project_id": "AE-07",
+  "provenance": {
+    "created_at": "2026-11-18T21:53:28.023127+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:5543bf59324a66c169fdc6263287ab7578dcfca0d57d122f6bdde00ab7ab5020",
+    "source_refs": [
+      "urn:sha256:7a5d723feb6e7475a0e8ec6ccb090c22944009e2d2aa935a1811d75539d601b1"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "image_plane_length": "m",
+    "pixel_pitch": "m/pixel",
+    "score": "1"
+  }
+}

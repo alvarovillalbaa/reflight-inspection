@@ -1,0 +1,11 @@
+{
+  "source_family": "All three exposed equal-flux width/contrast pairs and all source lengths,phases,orientations from ../area-sampling-v1/inputs.json;old box blur values are replaced by new authored Gaussian variance cards,not relabelled as observations.",
+  "mathematical_references_read": ["https://dlmf.nist.gov/7.2","https://dlmf.nist.gov/7.6"],
+  "reference_use": "Gaussian/error-function definitions and power series only. New integrated primitive and cumulant identities are derived locally. No instrument/camera/material calibration follows.",
+  "original_reference_body_bytes_preserved": false,
+  "new_image_files_datasets_or_physical_measurements": 0,
+  "unknown_transverse_blur": "An explicitly authored variance match depending on width;not observed parameter identification. Longitudinal blur remains common to prevent a second-axis variance change from masquerading as width information.",
+  "empirical_noise_or_optical_transfer_review": "PENDING",
+  "physical_validation": false,
+  "operating_authority": "none"
+}

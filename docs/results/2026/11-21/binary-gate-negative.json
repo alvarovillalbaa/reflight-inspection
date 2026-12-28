@@ -1,0 +1,180 @@
+{
+  "audit_sha256": "dc08cbb876b2777b876948942d9f79a613cbb2cf5a087174a8bb52cedf1ce6a6",
+  "checker_sha256": "4fc8b39e71f5e1cb69e0eb9d0123bfd95ed93fb5c92efc049c8460686f537c87",
+  "checks": [
+    {
+      "case": "missing-gate-role",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "complete denominators"
+        }
+      ]
+    },
+    {
+      "case": "foreign-pair",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "pair identity"
+        }
+      ]
+    },
+    {
+      "case": "constant-root-forgery",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "constant root bracket width"
+        }
+      ]
+    },
+    {
+      "case": "zero-sharp-constant",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "sharp constant substitution"
+        }
+      ]
+    },
+    {
+      "case": "erased-theta",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "theta exact ceiling sum"
+        }
+      ]
+    },
+    {
+      "case": "false-affinity-base",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "base certificate"
+        }
+      ]
+    },
+    {
+      "case": "source-unsupported-hidden",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "source support"
+        }
+      ]
+    },
+    {
+      "case": "missing-threshold",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "threshold denominator"
+        }
+      ]
+    },
+    {
+      "case": "nonadjacent-threshold",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "adjacent threshold integers"
+        }
+      ]
+    },
+    {
+      "case": "one-gate-achievability",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "target status"
+        }
+      ]
+    },
+    {
+      "case": "affinity-erased",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "power enclosure"
+        }
+      ]
+    },
+    {
+      "case": "risk-erased",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "risk display certificate"
+        }
+      ]
+    },
+    {
+      "case": "exposure-role-swap",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "gate role identity"
+        }
+      ]
+    },
+    {
+      "case": "missing-target",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "gate role identity"
+        }
+      ]
+    },
+    {
+      "case": "necessary-promoted-sufficient",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "limits mismatch"
+        }
+      ]
+    },
+    {
+      "case": "physical-calibration",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "limits mismatch"
+        }
+      ]
+    },
+    {
+      "case": "denominator-forgery",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "binary_gate_certificate_refused",
+          "message": "summary reconstruction"
+        }
+      ]
+    }
+  ],
+  "complete_report_refusals": 17,
+  "positive_complete_audit": true,
+  "status": "PASS",
+  "study_sha256": "fc9357887ad7a207ea60f5adbcd0fa825eb7704c14e71df9e5e9b8a3faa319ad"
+}

@@ -1,0 +1,230 @@
+{
+  "audit_sha256": "73cdabf1b41a27c16b5ec2e086e1aa6bb2cdabd9e8709431e04e32e552c9b91c",
+  "checker_sha256": "358e698e7368ac489b3a2f04c91327964726e01a8a1094c237c7e31361ae6764",
+  "checks": [
+    {
+      "case": "missing-image",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "complete output cohort"
+        }
+      ]
+    },
+    {
+      "case": "wrong-image-source",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "independent image moment:0"
+        }
+      ]
+    },
+    {
+      "case": "squared-moment-zero",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "independent image moment:0"
+        }
+      ]
+    },
+    {
+      "case": "foreign-pair",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "output pair identity"
+        }
+      ]
+    },
+    {
+      "case": "missing-exposure",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "complete output cohort"
+        }
+      ]
+    },
+    {
+      "case": "collision-factor-zero",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "exposure/threshold reconstruction:0"
+        }
+      ]
+    },
+    {
+      "case": "reference-equals-detected",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "exposure/threshold reconstruction:0"
+        }
+      ]
+    },
+    {
+      "case": "false-sufficient-count",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "exposure/threshold reconstruction:2303"
+        }
+      ]
+    },
+    {
+      "case": "forged-predecessor",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "exposure/threshold reconstruction:2303"
+        }
+      ]
+    },
+    {
+      "case": "raw-status-promoted",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "exposure/threshold reconstruction:0"
+        }
+      ]
+    },
+    {
+      "case": "necessary-erased",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "output pair identity"
+        }
+      ]
+    },
+    {
+      "case": "convergence-erased",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "complete report metadata/count/theory/limit"
+        }
+      ]
+    },
+    {
+      "case": "physical-validation",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "complete report metadata/count/theory/limit"
+        }
+      ]
+    },
+    {
+      "case": "exact-optimal-budget",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "complete report metadata/count/theory/limit"
+        }
+      ]
+    },
+    {
+      "case": "denominator-changed",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "complete report metadata/count/theory/limit"
+        }
+      ]
+    },
+    {
+      "case": "new-measurement",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "complete report metadata/count/theory/limit"
+        }
+      ]
+    },
+    {
+      "case": "missing-decision",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "decision reconstruction:41471"
+        }
+      ]
+    },
+    {
+      "case": "false-decision-existence",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "decision reconstruction:0"
+        }
+      ]
+    },
+    {
+      "case": "false-risk-upper",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "decision reconstruction:41471"
+        }
+      ]
+    },
+    {
+      "case": "gate-swap",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "decision reconstruction:0"
+        }
+      ]
+    },
+    {
+      "case": "exclusion-reason-erased",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "decision reconstruction:0"
+        }
+      ]
+    },
+    {
+      "case": "clock-unit-forgery",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "split_exposure_certificate_refused",
+          "message": "complete report metadata/count/theory/limit"
+        }
+      ]
+    }
+  ],
+  "complete_report_refusals": 22,
+  "positive_complete_audit": true,
+  "status": "PASS",
+  "study_sha256": "e29c16ccabd7ad6d4f3bd10aa898199a95625f09b66b6ca4040e0aab2a19ea8d"
+}

@@ -1,0 +1,211 @@
+{
+  "status": "PASS",
+  "study": "ae07/pod-differential-bias/1.0.0",
+  "date": "2026-11-28",
+  "checkout_head": "ae5a21f597908cfd892a51eb66ab5a4a76320fe0",
+  "source": {
+    "dataset": "https://ntrs.nasa.gov/citations/20220013822",
+    "location": "Tables B.3 and B.4",
+    "table_sha256": "0aff7c6318204b1e33527a2a67db97bb9280bab161fa103f8251582a7841a39c",
+    "effect_type": "simulated worked example"
+  },
+  "evidence_scope": "Exact unresolved and wrong-definitive workload bounds in one simulated crossed panel at 0.1-unit integer ticks. The thresholds, affected channel set and omission mask are fixed for each evaluated panel.",
+  "roster": {
+    "sites": 80,
+    "maximum_omissions": 2,
+    "maximum_radius_ticks": 3000,
+    "signal_ticks_per_unit": 10
+  },
+  "primary": {
+    "five_vote": {
+      "at_radius_100_units": {
+        "same_assignment_by_model": {
+          "equal": {
+            "clean_unresolved": 6,
+            "flawed_unresolved": 2,
+            "min_unresolved_per_class": 0,
+            "unresolved": 6,
+            "wrong_definite": 0
+          },
+          "independent": {
+            "clean_unresolved": 6,
+            "flawed_unresolved": 2,
+            "min_unresolved_per_class": 1,
+            "unresolved": 6,
+            "wrong_definite": 0
+          }
+        },
+        "sum_of_separate_maxima": 8
+      },
+      "at_radius_300_units": {
+        "same_assignment_by_model": {
+          "equal": {
+            "clean_unresolved": 13,
+            "flawed_unresolved": 2,
+            "min_unresolved_per_class": 0,
+            "unresolved": 13,
+            "wrong_definite": 0
+          },
+          "independent": {
+            "clean_unresolved": 13,
+            "flawed_unresolved": 2,
+            "min_unresolved_per_class": 1,
+            "unresolved": 13,
+            "wrong_definite": 0
+          }
+        },
+        "sum_of_separate_maxima": 15
+      },
+      "mixed_class_witness_at_100_units": {
+        "channels": [
+          2,
+          9
+        ],
+        "count": 1,
+        "offsets_ticks": [
+          285,
+          -155
+        ],
+        "omitted": [
+          0,
+          4
+        ],
+        "unresolved_by_class": [
+          1,
+          1
+        ]
+      },
+      "independent_total_increase_radius_tick_ranges_inclusive": [
+        [
+          285,
+          480
+        ]
+      ],
+      "first_independent_gain_ticks": 285,
+      "first_largest_separate_gap_ticks": 795,
+      "largest_independent_minus_equal": 1,
+      "largest_separate_sum_minus_independent": 2
+    },
+    "four_vote": {
+      "at_radius_100_units": {
+        "same_assignment_by_model": {
+          "equal": {
+            "clean_unresolved": 7,
+            "flawed_unresolved": 2,
+            "min_unresolved_per_class": 0,
+            "unresolved": 7,
+            "wrong_definite": 0
+          },
+          "independent": {
+            "clean_unresolved": 7,
+            "flawed_unresolved": 2,
+            "min_unresolved_per_class": 2,
+            "unresolved": 7,
+            "wrong_definite": 0
+          }
+        },
+        "sum_of_separate_maxima": 9
+      },
+      "at_radius_300_units": {
+        "same_assignment_by_model": {
+          "equal": {
+            "clean_unresolved": 40,
+            "flawed_unresolved": 2,
+            "min_unresolved_per_class": 0,
+            "unresolved": 40,
+            "wrong_definite": 0
+          },
+          "independent": {
+            "clean_unresolved": 40,
+            "flawed_unresolved": 2,
+            "min_unresolved_per_class": 2,
+            "unresolved": 40,
+            "wrong_definite": 0
+          }
+        },
+        "sum_of_separate_maxima": 42
+      },
+      "mixed_class_witness_at_100_units": {
+        "channels": [
+          3,
+          5
+        ],
+        "count": 2,
+        "offsets_ticks": [
+          988,
+          -697
+        ],
+        "omitted": [
+          0,
+          6
+        ],
+        "unresolved_by_class": [
+          2,
+          2
+        ]
+      },
+      "independent_total_increase_radius_tick_ranges_inclusive": [
+        [
+          400,
+          550
+        ]
+      ],
+      "first_independent_gain_ticks": 400,
+      "first_largest_separate_gap_ticks": 551,
+      "largest_independent_minus_equal": 1,
+      "largest_separate_sum_minus_independent": 2
+    }
+  },
+  "checks": {
+    "focused_tests": {
+      "3.11.16": 4,
+      "3.12.14": 4
+    },
+    "exhaustive_small_panel_fixtures_per_runtime": 18,
+    "repository_unit_tests": 26,
+    "workspace_unit_tests": 23,
+    "native_gitless": {
+      "reference_python": "3.14.7",
+      "commands_passed": 9,
+      "network_probe_refused": true,
+      "split_cases": 432,
+      "split_pixel_pairs": 55296,
+      "preserved_v1_pilot_main_slots": [
+        240,
+        1280
+      ],
+      "v2_packets": 1280,
+      "decimal_size_checks": 166,
+      "packet_tamper_refusals": 3
+    },
+    "FND-01": {
+      "envelopes": 16,
+      "linked_bundle": "PASS",
+      "tamper_rejections": 3,
+      "existing_python": "3.11.8"
+    },
+    "independent_audit": {
+      "checkpoint_witnesses_checked": 140,
+      "entire_curves_checked": 20,
+      "equal_shift_probes_checked": 942928,
+      "independent_vote_state_assignments_checked": 7991959,
+      "printed_signals_checked": 800,
+      "sites_checked": 80,
+      "status": "PASS",
+      "study_sha256": "8351866d40a9efec19d029d2b5166e5ac758391592766c2156a0c811e2e9bacf"
+    },
+    "gitless_stage_files": 76,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "docs/results/2026/11-28/pod-shared-omissions-verification.json": "662b4e8d0fb4f7cb9ac3640a2f512aa4210f4380c31ccf3cf368fde8c815fedd",
+    "successors/pod-differential-bias-v1/README.md": "801b0a10a7f8ce202c2d48a0ffe2f852c384f74e9787f31d521c29ed4209e5ce",
+    "successors/pod-differential-bias-v1/protocol.json": "516ff0799609f69ebb1e2686f02614295f4a82e5bccaeb3d5f8e6cc4addb66ab",
+    "successors/pod-differential-bias-v1/freeze.json": "ac834c2fd0aec116222e7c16522cc94e21bfbb56550383ac29cf3460b6bd939f",
+    "successors/pod-differential-bias-v1/results/first-attempt.json": "73943e43a30ac1f24ba4bb0d06717c491cf9ff34634cfda14aa13dd5391cc0b1",
+    "successors/pod-differential-bias-v1/results/study.json": "8351866d40a9efec19d029d2b5166e5ac758391592766c2156a0c811e2e9bacf",
+    "successors/pod-differential-bias-v1/results/audit.json": "5d0abbca18c0fecac035d63f3f1577169880a47050bcf25300efcee224acd476",
+    "successors/pod-differential-bias-v1/results/export-manifest.json": "45655e67f888302243c298cfb1abc253c9b27f1780e48d003cfadc175edcd6ca",
+    "docs/results/2026/11-28/pod-differential-bias-findings.md": "1051d00b7dbeeeadb34ac957da3801cc4d028812599773f30ea8a825bb099eac"
+  }
+}

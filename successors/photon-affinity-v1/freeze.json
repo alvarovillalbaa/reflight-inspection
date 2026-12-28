@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "d32bff93e4f395b939bc2e4413dcd5a97e5a3c6acfa19375c40731f1be9c941a",
+    "audit.py": "0e5f1240d463031acddb61aee9dfa6a49ed39b214ba3e353dea3f18d1ad2547a",
+    "kernel.py": "5e000fcad10255fbe10a6bf341b3d384e261dce5fe9234272fc25b776631bf9e",
+    "protocol.json": "ad5118021d18a2b2c0dbb5b6154dde1e6a678456a6688f64168704bc34e84e9d",
+    "record.py": "ddf7ae835ded5ba84acd0097a91627215a42bcd440d398e0a47f39b3d0df514b",
+    "reference.md": "95caef29a0719f197b577bf5302af4b00ba5aae731c386ebfef58a25aae9ce2f",
+    "source-binding.json": "6e0a07dfe47a6cd9b91045cb9100aa4ce0968ba4e72fa83d1a93014b07311d2f",
+    "source-review.json": "1ad3ada7847b6a56bb28c4cbf1196bff98c073d874e633795277d88737dd1cd6",
+    "study.py": "647f8309674ad07306c2349be364b471970d81d1178df83ec789d02bf0972fb0",
+    "tests/unit/test_photon.py": "91ab9cefe4fcb1b28fe9b2b047b998933efc32fc915434acd964b2f73498b518"
+  },
+  "parent_outcomes_exposed": true,
+  "recorded_at": "2026-11-20T19:15:23.192571+00:00",
+  "version": "ae07/photon-affinity/1.0.0"
+}

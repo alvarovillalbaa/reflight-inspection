@@ -1,0 +1,558 @@
+[
+  {
+    "source": "docs/results/2026/11-25/adaptive-gates-development.json",
+    "original_sha256": "7fac2578e0508048b888d70f7e2a4b353509f7a7e3071d3f0c1b159b9cdac2a2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/reflight-inspection/successors/adaptive-gates-v1/tests"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.003s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/reflight-inspection/successors/adaptive-gates-v1/tests"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.003s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/adaptive-gates-first.json",
+    "original_sha256": "5f67932a856da9562f4462e7c723ada4209335972f46519325c0977064b9a21b",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/reflight-inspection/successors/adaptive-gates-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "b3c0024cad8184d549a25fb49cd0e0744ed33a486557ec42a68ae1bb17c95fde"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\":{\"decision_statuses\":{\"TARGET_IMPOSSIBLE\":37986,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS\":2672,\"UNRESOLVED\":814},\"grid_decisions\":41472,\"inherited_exclusion_reasons\":{\"BINARY_GATE_COUNT_AT_ANY_EXPOSURE\":21040,\"RAW_INFORMATION_AT_FIXED_EXPOSURE\":35484},\"newly_excluded\":10,\"status_transitions\":{\"TARGET_IMPOSSIBLE -> TARGET_IMPOSSIBLE\":37976,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS -> UNIFORM_SPLIT_CLASSIFIER_EXISTS\":2672,\"UNRESOLVED -> TARGET_IMPOSSIBLE\":10,\"UNRESOLVED -> UNRESOLVED\":814}},\"scientific_sha256\":{\"audit\":\"0412cb1a614234f6621297536ef1f1397db36b1f0e9a7c559675affcb845097c\",\"study\":\"3c377c6532a7eec433e9c8337ec4cd5dea05256b0ee3410d08d65f2fee0deaf4\"},\"status\":\"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/adaptive-gates-native.json",
+    "original_sha256": "78c2c7a8411dd92eac14156194d548f56c664dd42d19dd450d095e800229c21c",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "..........................\n----------------------------------------------------------------------\nRan 26 tests in 0.164s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "..........................\n----------------------------------------------------------------------\nRan 26 tests in 0.085s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main-v2"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'stage': 'main-v2', 'rows': 1280, 'packets': 1280, 'replay': True, 'status': 'PASS'}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "scripts/analyze.py",
+            "main-v2",
+            "--check"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'scheduled': 1280, 'attempted': 1280, 'unattempted': 0, 'failed': 0, 'independent_campaigns': 32, 'case_count': 256}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"packets\": 1280,\n  \"incomplete_packets_preserved\": 325,\n  \"decimal_size_checks\": 166,\n  \"out_of_domain_packets\": 640,\n  \"claim_tamper_rejections\": 3,\n  \"unsupported_release_claims\": 0,\n  \"fresh_installation\": false,\n  \"physical_validation\": false\n}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "scripts/splits.py",
+            "pilot",
+            "threshold",
+            "calibration",
+            "test"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'splits': ['pilot', 'threshold', 'calibration', 'test'], 'cases': 432, 'cross_split_pixel_pairs': 55296, 'near_duplicate_rule': 'same dimensions; mean-centered pixel MAE <= 1 DN rejected', 'lineage_policy': 'unlisted crops/rotations forbidden; every descendant inherits specimen/campaign split', 'status': 'PASS'}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "scripts/export_v2.py",
+            "--check"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "FND-01 envelopes reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"envelopes\": 16,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"fresh_installation\": false\n}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/adaptive-gates-python311.json",
+    "original_sha256": "912a15339c467e9295af6dc5c947ba09e76f82c561cf2260bc6aa62b321800d2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/reflight-inspection/successors/adaptive-gates-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "b3c0024cad8184d549a25fb49cd0e0744ed33a486557ec42a68ae1bb17c95fde"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\":{\"decision_statuses\":{\"TARGET_IMPOSSIBLE\":37986,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS\":2672,\"UNRESOLVED\":814},\"grid_decisions\":41472,\"inherited_exclusion_reasons\":{\"BINARY_GATE_COUNT_AT_ANY_EXPOSURE\":21040,\"RAW_INFORMATION_AT_FIXED_EXPOSURE\":35484},\"newly_excluded\":10,\"status_transitions\":{\"TARGET_IMPOSSIBLE -> TARGET_IMPOSSIBLE\":37976,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS -> UNIFORM_SPLIT_CLASSIFIER_EXISTS\":2672,\"UNRESOLVED -> TARGET_IMPOSSIBLE\":10,\"UNRESOLVED -> UNRESOLVED\":814}},\"scientific_sha256\":{\"audit\":\"0412cb1a614234f6621297536ef1f1397db36b1f0e9a7c559675affcb845097c\",\"study\":\"3c377c6532a7eec433e9c8337ec4cd5dea05256b0ee3410d08d65f2fee0deaf4\"},\"status\":\"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/adaptive-gates-python312.json",
+    "original_sha256": "58449a0d982f56787240cb1c724e32884a7d31d4e630302b8dc6dc2d489c461e",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/reflight-inspection/successors/adaptive-gates-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "b3c0024cad8184d549a25fb49cd0e0744ed33a486557ec42a68ae1bb17c95fde"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\":{\"decision_statuses\":{\"TARGET_IMPOSSIBLE\":37986,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS\":2672,\"UNRESOLVED\":814},\"grid_decisions\":41472,\"inherited_exclusion_reasons\":{\"BINARY_GATE_COUNT_AT_ANY_EXPOSURE\":21040,\"RAW_INFORMATION_AT_FIXED_EXPOSURE\":35484},\"newly_excluded\":10,\"status_transitions\":{\"TARGET_IMPOSSIBLE -> TARGET_IMPOSSIBLE\":37976,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS -> UNIFORM_SPLIT_CLASSIFIER_EXISTS\":2672,\"UNRESOLVED -> TARGET_IMPOSSIBLE\":10,\"UNRESOLVED -> UNRESOLVED\":814}},\"scientific_sha256\":{\"audit\":\"0412cb1a614234f6621297536ef1f1397db36b1f0e9a7c559675affcb845097c\",\"study\":\"3c377c6532a7eec433e9c8337ec4cd5dea05256b0ee3410d08d65f2fee0deaf4\"},\"status\":\"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gate-likelihood-budget-development.json",
+    "original_sha256": "506f5170dd5296c1eedcb85917aa4763e9456a68ca0e4da5db9885b0a95373b0",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/reflight-inspection/successors/gate-budget-closure-v1/tests"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 4.928s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/reflight-inspection/successors/gate-budget-closure-v1/tests"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 5.147s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gate-likelihood-budget-first.json",
+    "original_sha256": "17e6d45053fc8dc3f7a1b88ccf05473c7fc37ffaf7799bfd0c60d4083b20afe0",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/reflight-inspection/successors/gate-budget-closure-v1/closure.py",
+            "capture",
+            "--freeze-sha256",
+            "1c9a741fdaf87240ef10210f0837489d601c3c55bb1299f9dfaf863ed14e8bc6"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\":{\"decision_statuses\":{\"TARGET_IMPOSSIBLE\":38260,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS\":3146,\"UNRESOLVED\":66},\"grid_decisions\":41472,\"refinements\":{\"by_budget_UNIFORM_SPLIT_CLASSIFIER_EXISTS\":202,\"by_shorter_uniform_probe\":12},\"shorter_uniform_cards\":504},\"scientific_sha256\":{\"audit\":\"654e22eb84d2526a30ec595849baab7f5136f880c5b52d061580a8bff03edf05\",\"study\":\"13c5e87756473d4e6dcbbbf313a4d6b7eaf476862f40990a33e6a6f3f1c93c8f\"},\"status\":\"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gate-likelihood-budget-python311.json",
+    "original_sha256": "88e4873f05997686a6135cd43f3d15a0e2f923bf07fdfd5d512bddaccd2f6359",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/reflight-inspection/successors/gate-budget-closure-v1/closure.py",
+            "replay",
+            "--freeze-sha256",
+            "1c9a741fdaf87240ef10210f0837489d601c3c55bb1299f9dfaf863ed14e8bc6"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\":{\"decision_statuses\":{\"TARGET_IMPOSSIBLE\":38260,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS\":3146,\"UNRESOLVED\":66},\"grid_decisions\":41472,\"refinements\":{\"by_budget_UNIFORM_SPLIT_CLASSIFIER_EXISTS\":202,\"by_shorter_uniform_probe\":12},\"shorter_uniform_cards\":504},\"scientific_sha256\":{\"audit\":\"654e22eb84d2526a30ec595849baab7f5136f880c5b52d061580a8bff03edf05\",\"study\":\"13c5e87756473d4e6dcbbbf313a4d6b7eaf476862f40990a33e6a6f3f1c93c8f\"},\"status\":\"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gate-likelihood-budget-python312.json",
+    "original_sha256": "7f91c827b83bca044f18cd92edf391781f59f30109e6862dc1eff27492538518",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/reflight-inspection/successors/gate-budget-closure-v1/closure.py",
+            "replay",
+            "--freeze-sha256",
+            "1c9a741fdaf87240ef10210f0837489d601c3c55bb1299f9dfaf863ed14e8bc6"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\":{\"decision_statuses\":{\"TARGET_IMPOSSIBLE\":38260,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS\":3146,\"UNRESOLVED\":66},\"grid_decisions\":41472,\"refinements\":{\"by_budget_UNIFORM_SPLIT_CLASSIFIER_EXISTS\":202,\"by_shorter_uniform_probe\":12},\"shorter_uniform_cards\":504},\"scientific_sha256\":{\"audit\":\"654e22eb84d2526a30ec595849baab7f5136f880c5b52d061580a8bff03edf05\",\"study\":\"13c5e87756473d4e6dcbbbf313a4d6b7eaf476862f40990a33e6a6f3f1c93c8f\"},\"status\":\"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gate-likelihood-development.json",
+    "original_sha256": "52ca83d43b2b71ff8986f740a28cb9cee2bfde6250dfaabb7a49de591c1ea9fc",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/reflight-inspection/successors/gate-likelihood-v1/tests"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 1.648s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/reflight-inspection/successors/gate-likelihood-v1/tests"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 1.516s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gate-likelihood-first.json",
+    "original_sha256": "ffd3e394b34da592b7526199ce8d3feaaec06a388fc9b23e710c1fc7eb7b334a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/reflight-inspection/successors/gate-likelihood-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "827f9deda9aa4f77ce275b601631c42486e890383a31da6f1c61795889ec9554"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\":{\"decision_statuses\":{\"TARGET_IMPOSSIBLE\":38260,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS\":2932,\"UNRESOLVED\":280},\"earlier_unresolved\":814,\"grid_decisions\":41472,\"new_raw_exclusions\":274,\"new_uniform_existence\":260,\"open_roles_with_uniform_exclusion\":280,\"raw_risk_cards\":208,\"transitions\":{\"TARGET_IMPOSSIBLE -> TARGET_IMPOSSIBLE\":37986,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS -> UNIFORM_SPLIT_CLASSIFIER_EXISTS\":2672,\"UNRESOLVED -> TARGET_IMPOSSIBLE\":274,\"UNRESOLVED -> UNIFORM_SPLIT_CLASSIFIER_EXISTS\":260,\"UNRESOLVED -> UNRESOLVED\":280},\"uniform_all_clicks_cards\":94,\"uniform_excluded_on_tested_roles\":554,\"uniform_risk_cards\":460},\"scientific_sha256\":{\"audit\":\"d6646cf579c071a7232ab526fd37892d4618371357c28ebfce442fbf7d787092\",\"study\":\"0137bc3d20d3c389ba3cbce191b4e4646a9adc6e249990929bc66652e7c73a2f\"},\"status\":\"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gate-likelihood-native.json",
+    "original_sha256": "6d030ed4a772cc701edf149994b6d5985c7918b713bfa50c29c8ab2d9b949ad1",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "..........................\n----------------------------------------------------------------------\nRan 26 tests in 0.028s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "..........................\n----------------------------------------------------------------------\nRan 26 tests in 0.029s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main-v2"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'stage': 'main-v2', 'rows': 1280, 'packets': 1280, 'replay': True, 'status': 'PASS'}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "scripts/analyze.py",
+            "main-v2",
+            "--check"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'scheduled': 1280, 'attempted': 1280, 'unattempted': 0, 'failed': 0, 'independent_campaigns': 32, 'case_count': 256}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"packets\": 1280,\n  \"incomplete_packets_preserved\": 325,\n  \"decimal_size_checks\": 166,\n  \"out_of_domain_packets\": 640,\n  \"claim_tamper_rejections\": 3,\n  \"unsupported_release_claims\": 0,\n  \"fresh_installation\": false,\n  \"physical_validation\": false\n}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "scripts/splits.py",
+            "pilot",
+            "threshold",
+            "calibration",
+            "test"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'splits': ['pilot', 'threshold', 'calibration', 'test'], 'cases': 432, 'cross_split_pixel_pairs': 55296, 'near_duplicate_rule': 'same dimensions; mean-centered pixel MAE <= 1 DN rejected', 'lineage_policy': 'unlisted crops/rotations forbidden; every descendant inherits specimen/campaign split', 'status': 'PASS'}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.14",
+            "-B",
+            "scripts/export_v2.py",
+            "--check"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "FND-01 envelopes reproduced\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"envelopes\": 16,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"fresh_installation\": false\n}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gate-likelihood-python311.json",
+    "original_sha256": "76969c88f167c35d729c5d44277e3113a48ec640b8d4c304fa3d58705b5aeb5a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/reflight-inspection/successors/gate-likelihood-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "827f9deda9aa4f77ce275b601631c42486e890383a31da6f1c61795889ec9554"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\":{\"decision_statuses\":{\"TARGET_IMPOSSIBLE\":38260,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS\":2932,\"UNRESOLVED\":280},\"earlier_unresolved\":814,\"grid_decisions\":41472,\"new_raw_exclusions\":274,\"new_uniform_existence\":260,\"open_roles_with_uniform_exclusion\":280,\"raw_risk_cards\":208,\"transitions\":{\"TARGET_IMPOSSIBLE -> TARGET_IMPOSSIBLE\":37986,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS -> UNIFORM_SPLIT_CLASSIFIER_EXISTS\":2672,\"UNRESOLVED -> TARGET_IMPOSSIBLE\":274,\"UNRESOLVED -> UNIFORM_SPLIT_CLASSIFIER_EXISTS\":260,\"UNRESOLVED -> UNRESOLVED\":280},\"uniform_all_clicks_cards\":94,\"uniform_excluded_on_tested_roles\":554,\"uniform_risk_cards\":460},\"scientific_sha256\":{\"audit\":\"d6646cf579c071a7232ab526fd37892d4618371357c28ebfce442fbf7d787092\",\"study\":\"0137bc3d20d3c389ba3cbce191b4e4646a9adc6e249990929bc66652e7c73a2f\"},\"status\":\"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/gate-likelihood-python312.json",
+    "original_sha256": "3408991ef1d84abc04233db0dc840eda33f0eb0a20dd4d078df08ab1fd3ae106",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/reflight-inspection/successors/gate-likelihood-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "827f9deda9aa4f77ce275b601631c42486e890383a31da6f1c61795889ec9554"
+          ],
+          "cwd": "reflight-inspection",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\":{\"decision_statuses\":{\"TARGET_IMPOSSIBLE\":38260,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS\":2932,\"UNRESOLVED\":280},\"earlier_unresolved\":814,\"grid_decisions\":41472,\"new_raw_exclusions\":274,\"new_uniform_existence\":260,\"open_roles_with_uniform_exclusion\":280,\"raw_risk_cards\":208,\"transitions\":{\"TARGET_IMPOSSIBLE -> TARGET_IMPOSSIBLE\":37986,\"UNIFORM_SPLIT_CLASSIFIER_EXISTS -> UNIFORM_SPLIT_CLASSIFIER_EXISTS\":2672,\"UNRESOLVED -> TARGET_IMPOSSIBLE\":274,\"UNRESOLVED -> UNIFORM_SPLIT_CLASSIFIER_EXISTS\":260,\"UNRESOLVED -> UNRESOLVED\":280},\"uniform_all_clicks_cards\":94,\"uniform_excluded_on_tested_roles\":554,\"uniform_risk_cards\":460},\"scientific_sha256\":{\"audit\":\"d6646cf579c071a7232ab526fd37892d4618371357c28ebfce442fbf7d787092\",\"study\":\"0137bc3d20d3c389ba3cbce191b4e4646a9adc6e249990929bc66652e7c73a2f\"},\"status\":\"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  }
+]

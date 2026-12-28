@@ -1,0 +1,209 @@
+{
+  "checks": {
+    "isolated_successor": {
+      "audit_runtime": "Python 3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket",
+        "DNS",
+        "original workspace read",
+        "write",
+        "mkdir"
+      ],
+      "focused_tests_per_runtime": 4,
+      "fresh_installation": false,
+      "gitless": true,
+      "independent_audit": {
+        "fixed_plan_onsets": 2425,
+        "freeze_sha256": "6ff5ff683bd83cbfa04ffe41cfa46d06e8d2b401d046f974895dc79f68d89d66",
+        "minimum_loss_spans": 18112,
+        "optimal_plan_onsets": 286,
+        "point_outage_controls": 512,
+        "report_checkpoint_cells": 90,
+        "retained_rate_onsets": 512,
+        "status": "PASS",
+        "study_sha256": "10f4a42cf5d9fe17204bbbe87a8d335de62dd47a311da2855ee45dad6ced4c73"
+      },
+      "logical_bytes": 2348313,
+      "payload_bytes_copied": 0,
+      "replay_runtime": "Python 3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong capture pin"
+      ],
+      "temporary_tree_removed": true
+    },
+    "native_fnd01": {
+      "envelopes": 16,
+      "fresh_installation": false,
+      "linked_bundle": "PASS",
+      "tamper_rejections": 3
+    },
+    "native_gitless": {
+      "claim_tamper_refusals": 3,
+      "commands": 9,
+      "corrected_main_rows_and_packets": 1280,
+      "cross_split_pixel_pairs": 55296,
+      "historical_receipt_sha256": "5607a7f45ebd8b8071eb253a792f0da83733b21a483e9b8a1ad30901fb46aa8e",
+      "independent_decimal_size_checks": 166,
+      "runtime": "Python 3.14.7",
+      "socket_refusal": "PASS",
+      "superseded_pilot_main_slots": [
+        240,
+        1280
+      ],
+      "temporary_tree_removed": true,
+      "unit_tests": 26
+    },
+    "staged_files": 56
+  },
+  "date": "2026-11-28",
+  "files_sha256": {
+    "docs/results/2026/11-28/gfrp-camera-outage-findings.md": "2d56e258331f336a727dae7f88dbb67f298d828ad6e4dbac5064efe2d42dcbff",
+    "successors/gfrp-camera-outage-v1/README.md": "0ebfc3f8169e676abc9ad303021bd9cfbdc53ef5dcc571338683560e70f8423b",
+    "successors/gfrp-camera-outage-v1/audit_outages.py": "fac1966b6f3584000646085c589c8727ebb88ef9b695748066cab2e09a75e9d7",
+    "successors/gfrp-camera-outage-v1/freeze.json": "6ff5ff683bd83cbfa04ffe41cfa46d06e8d2b401d046f974895dc79f68d89d66",
+    "successors/gfrp-camera-outage-v1/outages.py": "a45122520917505aad3ada7d01bc84228006b145b171e59c7945bd442f4d01d7",
+    "successors/gfrp-camera-outage-v1/protocol.json": "e83d0353e7a5c6b88b25fa2148d2cb41bddf8cbbdd65262b5bfd2f282eea745d",
+    "successors/gfrp-camera-outage-v1/results/export-manifest.json": "b622e75b9fb5322cb4d58e8f7790b6b3003f865cfc080077b5294fc1cfe2c669",
+    "successors/gfrp-camera-outage-v1/results/first-attempt.json": "0c1d0faeac96b3bc81a80cebb7672797f5886bc0328011c79462516d8dc50164",
+    "successors/gfrp-camera-outage-v1/results/study.json": "10f4a42cf5d9fe17204bbbe87a8d335de62dd47a311da2855ee45dad6ced4c73",
+    "successors/gfrp-camera-outage-v1/run_outages.py": "d344efdbfe847470a30aafab8394f697a91f04a3b7585b334293430f8b50d512",
+    "successors/gfrp-camera-outage-v1/tests/test_outages.py": "93211d8af0207ea6e3ec6f22140b7c736d2d3111e00a35571120c7aa2ade6dfb"
+  },
+  "parent_receipt": {
+    "path": "docs/results/2026/11-27/gfrp-continuous-cadence-verification.json",
+    "sha256": "12f0d7c89fe2f96b2d78338178b2b243b33a3aa071028073bbf633b8172d4d39"
+  },
+  "primary": {
+    "cycle_scale": 100000,
+    "full_plan_staircase_columns": [
+      "inclusive_drift_start_mm_per_cycle_scale",
+      "first_failing_duration_cycles",
+      "limiting_repeat",
+      "lost_mask",
+      "closed_blackout_intervals_cycles"
+    ],
+    "full_plan_staircases": {
+      "1": [
+        [
+          "0",
+          140000,
+          "DEM_03",
+          7,
+          [
+            [
+              10010,
+              150010
+            ]
+          ]
+        ],
+        [
+          "16997693159230017135684594009182827/91314289150365937500000000000000000",
+          41000,
+          "DEM_03",
+          3,
+          [
+            [
+              10010,
+              51010
+            ]
+          ]
+        ],
+        [
+          "503016049407123486788286646561582496613580879093/401448371921212840043442874875000000000000000000",
+          40000,
+          "DEM_04",
+          3,
+          [
+            [
+              10005,
+              50005
+            ]
+          ]
+        ],
+        [
+          "268164547139457978346623/63953125000000000000000",
+          15573,
+          "DEM_04",
+          24,
+          [
+            [
+              475005,
+              490578
+            ]
+          ]
+        ]
+      ],
+      "2": [
+        [
+          "0",
+          40000,
+          "DEM_04",
+          7,
+          [
+            [
+              10005,
+              50005
+            ],
+            [
+              150005,
+              150005
+            ]
+          ]
+        ],
+        [
+          "16997693159230017135684594009182827/91314289150365937500000000000000000",
+          0,
+          "DEM_03",
+          3,
+          [
+            [
+              10010,
+              10010
+            ],
+            [
+              51010,
+              51010
+            ]
+          ]
+        ]
+      ]
+    },
+    "matched_repeats": [
+      "DEM_03",
+      "DEM_04"
+    ],
+    "matching_plan_ordinals": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "seven_image_match_both": [
+      223
+    ],
+    "seven_image_match_masks": {
+      "1": [
+        223
+      ],
+      "2": [
+        223,
+        239
+      ]
+    },
+    "strict_target_mm2_per_cycle_scale": "10"
+  },
+  "scope": "Archived GFRP loading-cycle coordinates and inherited projected rate curves. Blackout timing, loss grouping and camera registration are modeled. Actual outage frequency, independent specimen transfer and operational acquisition design remain open.",
+  "source": {
+    "article_doi": "10.1016/j.compositesb.2023.110529",
+    "dataset_doi": "10.17632/vbs8kbv9wt.2"
+  },
+  "status": "PASS",
+  "study": "ae07/gfrp-camera-outage/1.0.0"
+}

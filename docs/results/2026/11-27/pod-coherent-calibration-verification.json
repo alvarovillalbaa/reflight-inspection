@@ -1,0 +1,123 @@
+{
+  "study": "ae07/pod-coherent-calibration/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "cf27d98be833814a5a1f91f5f5e2c1792e9f0d7543898d18f00ee04a5a29a5d4",
+  "source": {
+    "dataset": "https://ntrs.nasa.gov/citations/20220013822",
+    "report": "NASA/TM-20220013822 Tables B.3 and B.4",
+    "table_sha256": "0aff7c6318204b1e33527a2a67db97bb9280bab161fa103f8251582a7841a39c",
+    "evidence_class": "simulated worked example",
+    "parent_receipt": "docs/results/2026/11-27/pod-quorum-margin-verification.json",
+    "parent_receipt_sha256": "0beba02da90d9322bbc5c2c7738735baef95a9b4c781166b12b376516b19e53c",
+    "parent_study_sha256": "dd1b1c72bc41c4bfc825bb8c25d7c92af585df0e9335a6fec02d9df0577ff602",
+    "held_out_sites": 80
+  },
+  "primary": {
+    "maximum_omissions": 2,
+    "signal_ticks_per_unit": 10,
+    "per_rule": {
+      "five_vote": {
+        "quorum": 5,
+        "thresholds_ticks": {
+          "0": 2000,
+          "1": 2000,
+          "2": 2000,
+          "3": 2000
+        },
+        "wrong_definite_never_possible_through_affected_channels": 2,
+        "lost_guaranteed_clean_at_positive_100_units_two_channels_shared_then_sitewise": [
+          6,
+          15
+        ],
+        "three_channels_first_wrong_ticks": {
+          "positive_on_clean": 615,
+          "negative_on_flawed": -795
+        }
+      },
+      "four_vote": {
+        "quorum": 4,
+        "thresholds_ticks": {
+          "0": 2365,
+          "1": 2395,
+          "2": 2282,
+          "3": 2365
+        },
+        "wrong_definite_never_possible_through_affected_channels": 2,
+        "lost_guaranteed_clean_at_positive_100_units_two_channels_shared_then_sitewise": [
+          7,
+          34
+        ],
+        "three_channels_first_wrong_ticks": {
+          "positive_on_clean": 775,
+          "negative_on_flawed": -537
+        }
+      }
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_unit_tests": {
+      "3.11.16": 4,
+      "3.12.14": 4
+    },
+    "independent_audit": {
+      "exact_curve_steps_checked": 801,
+      "literal_omission_states_checked": 2464,
+      "panel_channel_assignments_checked": 488048,
+      "signal_shift_magnitudes_checked": 2773,
+      "source_readings_checked": 800,
+      "source_sites_checked": 80,
+      "status": "PASS",
+      "study_sha256": "7e618c3b699d08bc833af0ade93e7cb416fab44cec62f43f6d5c27e2217378d3"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 50,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 2884892,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "altered shared-channel maximum"
+      ]
+    },
+    "native_gitless_source": {
+      "python": "3.14.7",
+      "commands": 9,
+      "unit_tests": 26,
+      "packet_checks": 1280,
+      "decimal_size_checks": 166,
+      "packet_claim_tamper_refusals": 3,
+      "network_denial_probe": "PASS"
+    },
+    "native_fnd01": {
+      "envelopes": 16,
+      "linked_bundle": "PASS",
+      "tamper_rejections": 3
+    },
+    "git_diff_check": "PASS"
+  },
+  "evidence_boundary": "Fixed archived simulated signals and fold-specific thresholds, shared additive channel shifts and up to two missing observations. Field sensing error, physical detection probability and procedure qualification remain unresolved.",
+  "files_sha256": {
+    "successors/pod-coherent-calibration-v1/results/study.json": "7e618c3b699d08bc833af0ade93e7cb416fab44cec62f43f6d5c27e2217378d3",
+    "successors/pod-coherent-calibration-v1/freeze.json": "cf27d98be833814a5a1f91f5f5e2c1792e9f0d7543898d18f00ee04a5a29a5d4",
+    "successors/pod-coherent-calibration-v1/results/audit.json": "d0627523bf50ae5dd997781e4e6735fb7324a5c28304f38d9a8a8f53baa90b4f",
+    "successors/pod-coherent-calibration-v1/results/export-manifest.json": "2504e7e242d43a219dafe9af3c0a2d1ef99e61dd0d1ab4575ca80aed4f67d77c",
+    "successors/pod-coherent-calibration-v1/results/first-attempt.json": "1d5d5283b3f56990fde96d36058159d71d714e577b84f9599d4e44e755b2cf4b",
+    "docs/results/2026/11-27/pod-coherent-calibration-findings.md": "98c62b23fd1b3549b075c5a59c8b4418f4763e09e5c1c61a70770534a47947ae"
+  }
+}

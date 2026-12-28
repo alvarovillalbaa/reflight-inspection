@@ -1,0 +1,12 @@
+{
+  "study": "ae07/pod-mixed-omissions/1.0.0",
+  "parent_receipt_sha256": "6f12b80ca40c40e9570b8faf2853f09af531cfafa0bece156be788d0eb7cee80",
+  "panel_sites": 80,
+  "maximum_local_cells": 160,
+  "calibration_radius_checkpoints_ticks": [0, 100, 155, 250, 500, 1000, 2000, 3000],
+  "local_budget_checkpoints": [0, 1, 2, 4, 8, 16, 24, 32, 40, 80, 160],
+  "design": "Keep all ten channels, all 80 simulated sites, the frozen four- and five-vote rules and the antecedent limit of two missing readings per site. Choose one set of exactly zero, one or two panel-wide omitted channels. Spend a separate panel-wide budget on individual observed cells, with the remaining per-site omission allowance. Retain up to two independently shifted channels with shared offsets and inherited tick precision.",
+  "primary": "At each registered calibration radius and number of panel-wide omissions, find the worst unresolved count for every integer local-cell budget, for the whole panel and separately for the flawed sites. Keep concrete common shifts and erasures at every registered budget. Count definitive wrong decisions through the prior admissible family, using the monotonicity of the vote interval under more erasures.",
+  "controls": "Check all inherited no-local maxima over the entire 3001-tick calibration range. Independently reparse the 800 printed readings, enumerate packed vote states and solve inverse local-erasure costs. Verify every published witness with literal votes and a small exhaustive control covering each omission regime.",
+  "limits": "Simulated NASA worked example. An omission is a missing reading with unknown vote. Local erasures may depend adversarially on the panel in these sensitivity bounds. The studies do not model arrival frequencies, detectability on hardware or outcomes of human referral."
+}

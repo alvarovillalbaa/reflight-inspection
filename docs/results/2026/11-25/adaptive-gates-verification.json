@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "decision_statuses": {
+      "TARGET_IMPOSSIBLE": 37986,
+      "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 2672,
+      "UNRESOLVED": 814
+    },
+    "grid_decisions": 41472,
+    "inherited_exclusion_reasons": {
+      "BINARY_GATE_COUNT_AT_ANY_EXPOSURE": 21040,
+      "RAW_INFORMATION_AT_FIXED_EXPOSURE": 35484
+    },
+    "newly_excluded": 10,
+    "status_transitions": {
+      "TARGET_IMPOSSIBLE -> TARGET_IMPOSSIBLE": 37976,
+      "UNIFORM_SPLIT_CLASSIFIER_EXISTS -> UNIFORM_SPLIT_CLASSIFIER_EXISTS": 2672,
+      "UNRESOLVED -> TARGET_IMPOSSIBLE": 10,
+      "UNRESOLVED -> UNRESOLVED": 814
+    }
+  },
+  "detector_pod_validated": false,
+  "files_sha256": {
+    "reflight-inspection/docs/results/2026/11-25/adaptive-gates-derivation.md": "0e9bc194cdb5be1b29898e7420764264430040d915a1b8fbd35120f3cd07e93a",
+    "reflight-inspection/docs/results/2026/11-25/adaptive-gates-development.json": "7fac2578e0508048b888d70f7e2a4b353509f7a7e3071d3f0c1b159b9cdac2a2",
+    "reflight-inspection/docs/results/2026/11-25/adaptive-gates-findings.md": "17dded055705944ba2b6f7ea0910e1c909c562c625e964507b11dfcdd221bc82",
+    "reflight-inspection/docs/results/2026/11-25/adaptive-gates-first.json": "5f67932a856da9562f4462e7c723ada4209335972f46519325c0977064b9a21b",
+    "reflight-inspection/docs/results/2026/11-25/adaptive-gates-native.json": "78c2c7a8411dd92eac14156194d548f56c664dd42d19dd450d095e800229c21c",
+    "reflight-inspection/docs/results/2026/11-25/adaptive-gates-python311.json": "912a15339c467e9295af6dc5c947ba09e76f82c561cf2260bc6aa62b321800d2",
+    "reflight-inspection/docs/results/2026/11-25/adaptive-gates-python312.json": "58449a0d982f56787240cb1c724e32884a7d31d4e630302b8dc6dc2d489c461e",
+    "reflight-inspection/docs/results/2026/11-25/adaptive-gates-workspace.json": "463b06d0bdda864fb91c689fb7ea0d0e9259dd6618b85874816018ae307dcd3e",
+    "reflight-inspection/successors/adaptive-gates-v1/README.md": "3d0c7dfdc9ebf845f6fdf8edd58ca887526aca612b8cbdde38a78ebb0df4a62d",
+    "reflight-inspection/successors/adaptive-gates-v1/bounds.py": "d2196087122508d0306c91152a30709ef954519e143e79f10a9d024db688b06d",
+    "reflight-inspection/successors/adaptive-gates-v1/check_bounds.py": "a64df04cd98d1da2112adbd25c40fc86f0f903d26557130031fb96a6370d8934",
+    "reflight-inspection/successors/adaptive-gates-v1/freeze.json": "b3c0024cad8184d549a25fb49cd0e0744ed33a486557ec42a68ae1bb17c95fde",
+    "reflight-inspection/successors/adaptive-gates-v1/inputs.py": "b59dea23c00a16ebb9e55f2e0cc5f5cb0dce24fcc5e764c4e1f64a368eb0cf27",
+    "reflight-inspection/successors/adaptive-gates-v1/protocol.json": "7490647cf370e06c4dab854b37fc7869110179b9af73a24e58d14a79c4c327d4",
+    "reflight-inspection/successors/adaptive-gates-v1/results/audit.json": "0412cb1a614234f6621297536ef1f1397db36b1f0e9a7c559675affcb845097c",
+    "reflight-inspection/successors/adaptive-gates-v1/results/decisions.csv.gz": "dbf6e2600b54a053d9ade813e82f17f1bda7fe4d0bc2067f70725eb0d4b4313f",
+    "reflight-inspection/successors/adaptive-gates-v1/results/first-attempt.json": "f7e6e0029037e2480f28a53418fd0287215ba96f7286564799b29352f675e829",
+    "reflight-inspection/successors/adaptive-gates-v1/results/study.json": "3c377c6532a7eec433e9c8337ec4cd5dea05256b0ee3410d08d65f2fee0deaf4",
+    "reflight-inspection/successors/adaptive-gates-v1/run.py": "7120978bb505d3f25190acb6cc9ef5411a0a82ab7c651bdcf2c4f64e87e516cd",
+    "reflight-inspection/successors/adaptive-gates-v1/tests/test_adaptive.py": "de224db97d8975870991b63eb7fe6c7006ff63facc780068d23f7ba52f875919"
+  },
+  "freeze_sha256": "b3c0024cad8184d549a25fb49cd0e0744ed33a486557ec42a68ae1bb17c95fde",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 1296,
+  "scientific_sha256": {
+    "audit": "0412cb1a614234f6621297536ef1f1397db36b1f0e9a7c559675affcb845097c",
+    "study": "3c377c6532a7eec433e9c8337ec4cd5dea05256b0ee3410d08d65f2fee0deaf4"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,11 @@
+{
+  "study": "ae07/pod-coherent-calibration/1.0.0",
+  "parent_receipt_sha256": "0beba02da90d9322bbc5c2c7738735baef95a9b4c781166b12b376516b19e53c",
+  "signal_ticks_per_unit": 10,
+  "maximum_omissions": 2,
+  "rules": {"four_vote": [4, "margin_calibrated"], "five_vote": [5, "inherited"]},
+  "affected_channel_counts": [1, 2, 3, 10],
+  "report_bias_ticks": [0, 100, 250, 500, 1000, 2000, 3000],
+  "primary": "For each held-out rule, shared channel count and harmful sign, retain all exact steps in three worst-case site counts. Compare one common channel set across the panel with a site-by-site envelope that can choose different sets.",
+  "support": "One same-sign same-magnitude additive offset on a chosen channel set. Omissions may differ across sites. Lessons use the archived simulated panel and do not add independent data or modify the training thresholds."
+}

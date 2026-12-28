@@ -1,0 +1,11 @@
+{
+  "study": "ae07/gfrp-sparse-delivery-delay/1.0.0",
+  "certificate_receipt_sha256": "029ef7bcb60e9d2af6d22496d2b6fa9ed15e7061fad8ea61d074597b4c7895a3",
+  "roles": [["zero", 1], ["zero", 2], ["independent", 1]],
+  "slow_budgets": [1, 2],
+  "witness_delays_cycles": [70000, 180000],
+  "primary": "Across every fixed slow-delay class, solve the worst-case minimum attempts with eventual returns, the minimum attempts for a certificate by the eighth opportunity, and the earliest certificate deadline at the eventual minimum attempt budget. Compare with the verified fixed all-slow arm and retain fixed-schedule controls.",
+  "clock": "An attempt returns either at acquisition or after a common L cycles. At most the registered number of attempted flags are slow. Outcome and slow flags have separate budgets and can coincide. A successful image accompanies its flag. Previous flags available by the current ordinal are visible before its decision, including equality. The policy sees neither calendar identity nor the hidden slow and loss masks.",
+  "witnesses": "For each registered reference delay and arm, retain the attaining causal policy at the earliest deadline for the eventual minimum budget. Keep two measured repeat calendars and the inherited joint deterioration-rate criterion.",
+  "scope": "A finite retrospective observation model on the two archived 40 N m GFRP repeats. Processing, human review, live latency and physical qualification need separate evidence."
+}

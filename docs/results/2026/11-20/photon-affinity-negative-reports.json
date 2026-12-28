@@ -1,0 +1,110 @@
+{
+  "audit_sha256": "c8b57db34d0f731ea0c4d1167bf8fb5e2a84e97c26e96006866e197131b0c099",
+  "checker_sha256": "fbb9e15f16469259695288332c90b51dbf4ff5ca5ece7109c97dd0f39af7fcbc",
+  "checks": [
+    {
+      "case": "missing-exposure",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Poisson_information_refused",
+          "message": "complete denominators"
+        }
+      ]
+    },
+    {
+      "case": "foreign-pair",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Poisson_information_refused",
+          "message": "pair identity"
+        }
+      ]
+    },
+    {
+      "case": "wrong-DN-channel-diagnostic",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Poisson_information_refused",
+          "message": "pair identity"
+        }
+      ]
+    },
+    {
+      "case": "negative-information-distance",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Poisson_information_refused",
+          "message": "distance enclosure"
+        }
+      ]
+    },
+    {
+      "case": "affinity-erased",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Poisson_information_refused",
+          "message": "affinity enclosure"
+        }
+      ]
+    },
+    {
+      "case": "zero-risk-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Poisson_information_refused",
+          "message": "risk enclosure"
+        }
+      ]
+    },
+    {
+      "case": "false-existence-decision",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Poisson_information_refused",
+          "message": "target comparison"
+        }
+      ]
+    },
+    {
+      "case": "physical-noise-calibration",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Poisson_information_refused",
+          "message": "limits changed"
+        }
+      ]
+    },
+    {
+      "case": "postquantization-guarantee",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Poisson_information_refused",
+          "message": "limits changed"
+        }
+      ]
+    },
+    {
+      "case": "denominator-summary-forgery",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Poisson_information_refused",
+          "message": "summary reconstruction"
+        }
+      ]
+    }
+  ],
+  "complete_report_corruptions_refused": 10,
+  "positive_complete_independent_audit": true,
+  "status": "PASS",
+  "study_sha256": "7a4eda15f7a39bad47a684e28ca5a4cbfdaede2c9b1a7912b9afd565b3638e52"
+}

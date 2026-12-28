@@ -1,0 +1,128 @@
+{
+  "checker_sha256": "0db66b686def7837e5f3695ca3b0390de3d7311730fb32d6c192ff8aefe4e2de",
+  "checks": [
+    {
+      "case": "missing-raster",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Gaussian_information_refused",
+          "message": "scope/denominator mismatch"
+        }
+      ]
+    },
+    {
+      "case": "foreign-geometry",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Gaussian_information_refused",
+          "message": "case identity/order"
+        }
+      ]
+    },
+    {
+      "case": "invalid-axis-probability",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Gaussian_information_refused",
+          "message": "axis coarse width/domain"
+        }
+      ]
+    },
+    {
+      "case": "false-transverse-variance",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Gaussian_information_refused",
+          "message": "full raster/flux/moment record mismatch"
+        }
+      ]
+    },
+    {
+      "case": "false-DN-digest",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Gaussian_information_refused",
+          "message": "full raster/flux/moment record mismatch"
+        }
+      ]
+    },
+    {
+      "case": "crop-renormalized",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Gaussian_information_refused",
+          "message": "full raster/flux/moment record mismatch"
+        }
+      ]
+    },
+    {
+      "case": "moments-promoted-to-estimates",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Gaussian_information_refused",
+          "message": "full raster/flux/moment record mismatch"
+        }
+      ]
+    },
+    {
+      "case": "physical-validation-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Gaussian_information_refused",
+          "message": "scope/denominator mismatch"
+        }
+      ]
+    },
+    {
+      "case": "noise-coverage-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Gaussian_information_refused",
+          "message": "scope/denominator mismatch"
+        }
+      ]
+    },
+    {
+      "case": "native-features-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Gaussian_information_refused",
+          "message": "scope/denominator mismatch"
+        }
+      ]
+    },
+    {
+      "case": "ideal-separation-erased",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Gaussian_information_refused",
+          "message": "complete Gaussian report mismatch"
+        }
+      ]
+    },
+    {
+      "case": "error-box-status-promoted",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Gaussian_information_refused",
+          "message": "complete Gaussian report mismatch"
+        }
+      ]
+    }
+  ],
+  "complete_report_corruptions_refused": 12,
+  "status": "PASS",
+  "study_sha256": "0fc9918c860e2b4cf88a2fefc69bf6ff9dd817068dd6d85321e32190b277454a"
+}

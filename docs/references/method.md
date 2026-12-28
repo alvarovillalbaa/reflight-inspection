@@ -63,3 +63,13 @@ mistakenly counted those proposals independently of the component decision.
 V2 retains the same evidence and threshold/calibration values; it is a corrected
 replay with a declared post-outcome deviation. The source snapshot and original
 results remain available. No conclusion is upgraded into independent evidence.
+
+## Successor telemetry identity admission
+
+The [identity-bound successor](../../successors/identity-bound-v1/README.md)
+refuses unknown/foreign telemetry component or configuration before feature
+extraction. V2 only marked a mismatch as missing while still using those samples
+in the target's score and calibrated-bin lookup. The successor changes admission,
+not thresholds, calibration or fusion. Matched/missing evidence behavior and
+the first synthetic outcomes remain unchanged. This consistency check does not
+establish physical identity, real defect detection or maintenance authority.

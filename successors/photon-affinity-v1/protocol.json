@@ -1,0 +1,21 @@
+{
+  "version": "ae07/photon-affinity/1.0.0",
+  "question": "What binary equal-prior Bayes risk bounds follow from an authored independent Poisson photon channel on all retained Gaussian raster pairs?",
+  "registration": "Freeze before the first complete photon matrix;all parent ideal/DN outcomes are exposed. No independent empirical holdout or external preregistration.",
+  "parent_report": "successors/gaussian-sampling-v1/results/study.json",
+  "images": 576,
+  "pairs": 576,
+  "pixels_per_image": 1024,
+  "full_white_expected_photons_per_pixel": [100, 10000, 1000000, 100000000],
+  "binary_equal_prior_error_targets": ["1/100", "1/20", "1/10"],
+  "channel": "Independently for each of the1024 unit-area pixels,K_i~Poisson(N*I_i/255),where I_i is the unchanged ideal linear-gray DN before rounding. N is authored full-white expected photons per pixel,not a measured exposure or total detected photons. Background240DN is included;the dark deficit itself is not a Poisson count. No background subtraction,conditioning on total photons,crop renormalization,read noise,saturation or old deterministic DN rounding is applied.",
+  "binary_task": "Each existing fixed pair is a separate known simple-vs-simple hypothesis test with equal prior and unit error cost. Other width,PSF,phase,contrast parameters are known within that pair. Not composite unknown-parameter width recovery,three-class accuracy,physical POD or the native detector's performance.",
+  "primary": {"sqrt_bits": 96, "exp_bits": 160, "exp_series_terms": 64, "exp_reduced_max": "1/8", "exp_cutoff": 128, "risk_bits": 80, "method": "Integer-isqrt root intervals;sum squared root-interval separations. Alternating exp(-x) with next-term enclosure,dyadic outward rounding after each range-reduction square. For x>=128 use[0,2^-128]. Stable positive rational lower risk formula."},
+  "audit": {"sqrt_bits": 128, "exp_bits": 192, "exp_series_terms": 80, "exp_reduced_max": "1/4", "exp_cutoff": 160, "risk_bits": 112, "method": "No primary kernel/study imports. Reconstruct source gray from axes independently;use squared intensity differences divided by squared root sums. Decimal root proposals are certified by exact integer inequalities. Positive exp(+x) series with geometric tail,reciprocal and outward squaring;direct risk lower expression. Verify every report row and summary,including channels and units."},
+  "affinity": "D=sum_i(sqrt(I_i/255)-sqrt(J_i/255))^2;A=exp(-N*D/2). Independent Poisson product identity.",
+  "risk": "(1-sqrt(1-A^2))/2<=R*<=A/2. Lower>alpha:TARGET_IMPOSSIBLE. Upper<=alpha:IDEAL_COUNT_CLASSIFIER_EXISTS. Otherwise:UNRESOLVED. Upper is existence for the complete ideal count vector only;lower also applies after any common hypothesis-independent postprocessing kernel.",
+  "numerical_uncertainty": "Intervals enclose fixed forward-model arithmetic only,not a confidence region or uncertainty in a calibrated camera. Preserve zero lower bounds and unresolved targets;no precision/exposure tuning after complete outcomes.",
+  "phase_wall_seconds": 600,
+  "maximum_report_bytes": 8388608,
+  "limits": {"new_measurements": 0, "physical_radiometry_or_noise_calibrated": false, "physical_detection_or_width_validated": false, "POD_or_confidence_coverage": false, "native_classifier_evaluated_on_photons": false, "native_features_or_packets_produced": false, "composite_width_identification": false, "quantized_channel_risk_certified": false, "operating_authority": "none"}
+}

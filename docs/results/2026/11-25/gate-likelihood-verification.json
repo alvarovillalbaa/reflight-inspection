@@ -1,0 +1,89 @@
+{
+  "budget_freeze_sha256": "1c9a741fdaf87240ef10210f0837489d601c3c55bb1299f9dfaf863ed14e8bc6",
+  "budget_scientific_sha256": {
+    "audit": "654e22eb84d2526a30ec595849baab7f5136f880c5b52d061580a8bff03edf05",
+    "study": "13c5e87756473d4e6dcbbbf313a4d6b7eaf476862f40990a33e6a6f3f1c93c8f"
+  },
+  "counts": {
+    "decision_statuses": {
+      "TARGET_IMPOSSIBLE": 38260,
+      "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 3146,
+      "UNRESOLVED": 66
+    },
+    "grid_decisions": 41472,
+    "refinements": {
+      "by_budget_UNIFORM_SPLIT_CLASSIFIER_EXISTS": 202,
+      "by_shorter_uniform_probe": 12
+    },
+    "shorter_uniform_cards": 504
+  },
+  "detector_pod_validated": false,
+  "files_sha256": {
+    "reflight-inspection/docs/results/2026/11-25/gate-likelihood-budget-development.json": "506f5170dd5296c1eedcb85917aa4763e9456a68ca0e4da5db9885b0a95373b0",
+    "reflight-inspection/docs/results/2026/11-25/gate-likelihood-budget-first.json": "17e6d45053fc8dc3f7a1b88ccf05473c7fc37ffaf7799bfd0c60d4083b20afe0",
+    "reflight-inspection/docs/results/2026/11-25/gate-likelihood-budget-python311.json": "88e4873f05997686a6135cd43f3d15a0e2f923bf07fdfd5d512bddaccd2f6359",
+    "reflight-inspection/docs/results/2026/11-25/gate-likelihood-budget-python312.json": "7f91c827b83bca044f18cd92edf391781f59f30109e6862dc1eff27492538518",
+    "reflight-inspection/docs/results/2026/11-25/gate-likelihood-development.json": "52ca83d43b2b71ff8986f740a28cb9cee2bfde6250dfaabb7a49de591c1ea9fc",
+    "reflight-inspection/docs/results/2026/11-25/gate-likelihood-findings.md": "b702d9493bfdc9904bf2030107031e4315b86e7b2b0d85f07ec22afb13ce236a",
+    "reflight-inspection/docs/results/2026/11-25/gate-likelihood-first.json": "ffd3e394b34da592b7526199ce8d3feaaec06a388fc9b23e710c1fc7eb7b334a",
+    "reflight-inspection/docs/results/2026/11-25/gate-likelihood-native.json": "6d030ed4a772cc701edf149994b6d5985c7918b713bfa50c29c8ab2d9b949ad1",
+    "reflight-inspection/docs/results/2026/11-25/gate-likelihood-python311.json": "76969c88f167c35d729c5d44277e3113a48ec640b8d4c304fa3d58705b5aeb5a",
+    "reflight-inspection/docs/results/2026/11-25/gate-likelihood-python312.json": "3408991ef1d84abc04233db0dc840eda33f0eb0a20dd4d078df08ab1fd3ae106",
+    "reflight-inspection/docs/results/2026/11-25/gate-likelihood-workspace.json": "74a4b37fe6809bf84a36d1152d4842781e0c21b82e7fe2aebf0a00d1478f1f25",
+    "reflight-inspection/successors/gate-budget-closure-v1/README.md": "b43f72c22f3ba302f831de8a40ac948745970d0d760877809f665a8ccbe04ab9",
+    "reflight-inspection/successors/gate-budget-closure-v1/closure.py": "48c2513aed851b0fc2dab6cf73a40f8c50bb10638eb9519f93aeae94ac807125",
+    "reflight-inspection/successors/gate-budget-closure-v1/freeze.json": "1c9a741fdaf87240ef10210f0837489d601c3c55bb1299f9dfaf863ed14e8bc6",
+    "reflight-inspection/successors/gate-budget-closure-v1/protocol.json": "7c0b8b32ce08d38d75b1e3c518d881a9863a2674f479c0032632a0df40e7f342",
+    "reflight-inspection/successors/gate-budget-closure-v1/results/audit.json": "654e22eb84d2526a30ec595849baab7f5136f880c5b52d061580a8bff03edf05",
+    "reflight-inspection/successors/gate-budget-closure-v1/results/decisions.csv.gz": "767ee5a82b9ee98e5833174f32d901b36ea6ddd21c40f2bfcc6258a50d0ad568",
+    "reflight-inspection/successors/gate-budget-closure-v1/results/first-attempt.json": "25a7dee34e7b04c195e196e9a134aa4ad8dcb72807886b9ff956d6e744a6b50d",
+    "reflight-inspection/successors/gate-budget-closure-v1/results/study.json": "13c5e87756473d4e6dcbbbf313a4d6b7eaf476862f40990a33e6a6f3f1c93c8f",
+    "reflight-inspection/successors/gate-budget-closure-v1/tests/test_closure.py": "62f3389e011f329cd5999d7305a7493df554c17f1a16b1a761a06d21c50eabb4",
+    "reflight-inspection/successors/gate-likelihood-v1/README.md": "a4eff96028e548bc9da43331c7cca60f6352c8fca3385fb7889b72f4a3ebc32c",
+    "reflight-inspection/successors/gate-likelihood-v1/directed.py": "aca3246172b80bd7cb80ca29b7898d334831920002eaba49e605218f4f415a73",
+    "reflight-inspection/successors/gate-likelihood-v1/freeze.json": "827f9deda9aa4f77ce275b601631c42486e890383a31da6f1c61795889ec9554",
+    "reflight-inspection/successors/gate-likelihood-v1/likelihood.py": "bb059b106ac1ca32caa0a48c2ffc03cc44e42254cbe8a2c4ff2aa66bb9ede0dc",
+    "reflight-inspection/successors/gate-likelihood-v1/likelihood_source.py": "48d37e63ab1b49e65db21e386faa2894daaad82023c6a4d98ae01dde52911b29",
+    "reflight-inspection/successors/gate-likelihood-v1/protocol.json": "ad683caf6985f54ab468a6188f1b1ada2f69c439dee767cc2e844a9018247c8a",
+    "reflight-inspection/successors/gate-likelihood-v1/results/audit.json": "d6646cf579c071a7232ab526fd37892d4618371357c28ebfce442fbf7d787092",
+    "reflight-inspection/successors/gate-likelihood-v1/results/decisions.csv.gz": "b74739978c13efed7dfdd11845e39f20573248235ac56dbcd3768a2d2e7f771c",
+    "reflight-inspection/successors/gate-likelihood-v1/results/first-attempt.json": "d07b114e6e7a14e3d43185123fbd67f5047e9210ae8e2cde2912dea24230d9cc",
+    "reflight-inspection/successors/gate-likelihood-v1/results/study.json": "0137bc3d20d3c389ba3cbce191b4e4646a9adc6e249990929bc66652e7c73a2f",
+    "reflight-inspection/successors/gate-likelihood-v1/run.py": "b1b9a47735ebdab2bfc26547dddae560f3545ac65db0160c3f4084e3f71f270d",
+    "reflight-inspection/successors/gate-likelihood-v1/tests/test_likelihood.py": "b4aef5e0e2ad4d2358afb60e21a196a0af966358c7434ccca719a0d3fedd41d8"
+  },
+  "freeze_sha256": "827f9deda9aa4f77ce275b601631c42486e890383a31da6f1c61795889ec9554",
+  "fresh_installation": false,
+  "likelihood_stage_counts": {
+    "decision_statuses": {
+      "TARGET_IMPOSSIBLE": 38260,
+      "UNIFORM_SPLIT_CLASSIFIER_EXISTS": 2932,
+      "UNRESOLVED": 280
+    },
+    "earlier_unresolved": 814,
+    "grid_decisions": 41472,
+    "new_raw_exclusions": 274,
+    "new_uniform_existence": 260,
+    "open_roles_with_uniform_exclusion": 280,
+    "raw_risk_cards": 208,
+    "transitions": {
+      "TARGET_IMPOSSIBLE -> TARGET_IMPOSSIBLE": 37986,
+      "UNIFORM_SPLIT_CLASSIFIER_EXISTS -> UNIFORM_SPLIT_CLASSIFIER_EXISTS": 2672,
+      "UNRESOLVED -> TARGET_IMPOSSIBLE": 274,
+      "UNRESOLVED -> UNIFORM_SPLIT_CLASSIFIER_EXISTS": 260,
+      "UNRESOLVED -> UNRESOLVED": 280
+    },
+    "uniform_all_clicks_cards": 94,
+    "uniform_excluded_on_tested_roles": 554,
+    "uniform_risk_cards": 460
+  },
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 1317,
+  "scientific_sha256": {
+    "audit": "d6646cf579c071a7232ab526fd37892d4618371357c28ebfce442fbf7d787092",
+    "study": "0137bc3d20d3c389ba3cbce191b4e4646a9adc6e249990929bc66652e7c73a2f"
+  },
+  "status": "PASS"
+}
