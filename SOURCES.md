@@ -1,0 +1,16 @@
+# Study sources
+
+## Study inputs
+
+The [original specification](docs/sources/AE-07-reflight-inspection.md) records the proposed scope. Use the [current research unit](docs/research/reflight-inspection/README.md) to distinguish proposed questions from measured outcomes.
+
+- [00-portfolio-architecture.md](docs/sources/00-portfolio-architecture.md)
+- [01-research-method.md](docs/sources/01-research-method.md)
+- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
+- [03-execution-plan.md](docs/sources/03-execution-plan.md)
+- [04-decisions-and-assumptions.md](docs/sources/04-decisions-and-assumptions.md)
+- [source-register.json](docs/sources/source-register.json)
+
+## Publication evidence
+
+The [publication review](docs/results/2026/12-14/publication.json) records the source comparison and its limits. The [portable records](docs/results/2026/12-14/portable/README.md) are derivatives for review. Keep the original inputs for replay.

@@ -410,3 +410,5 @@ the full ledger exactly but differed in a few analysis floating-point fields;
 the failed strict check is preserved in the verification evidence. Original
 `export.py`/`source_export.py` are retained source-bound tooling; use the `_v2`
 commands above, which isolate corrected exports under `results/contracts-v2/`.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
