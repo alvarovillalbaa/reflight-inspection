@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/sources/AE-07-reflight-inspection.md). Combining evidence may expose ambiguity missed by either source alone.
+Working interpretation of the [study scope](../../../docs/provenance/AE-07-reflight-inspection.md). Combining evidence may expose ambiguity missed by either source alone.
 
 ## Reasoning
 
