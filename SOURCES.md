@@ -2,14 +2,14 @@
 
 ## Study inputs
 
-The [original specification](docs/provenance/AE-07-reflight-inspection.md) records the proposed scope. Use the [current research unit](docs/research/reflight-inspection/README.md) to distinguish proposed questions from measured outcomes.
+The [original specification](docs/sources/AE-07-reflight-inspection.md) records the proposed scope. Use the [current research unit](docs/research/reflight-inspection/README.md) to distinguish proposed questions from measured outcomes.
 
-- [00-portfolio-architecture.md](docs/provenance/00-portfolio-architecture.md)
-- [01-research-method.md](docs/provenance/01-research-method.md)
-- [02-interface-contracts.md](docs/provenance/02-interface-contracts.md)
-- [03-execution-plan.md](docs/provenance/03-execution-plan.md)
-- [04-decisions-and-assumptions.md](docs/provenance/04-decisions-and-assumptions.md)
-- [source-register.json](docs/provenance/source-register.json)
+- [00-portfolio-architecture.md](docs/sources/00-portfolio-architecture.md)
+- [01-research-method.md](docs/sources/01-research-method.md)
+- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
+- [03-execution-plan.md](docs/sources/03-execution-plan.md)
+- [04-decisions-and-assumptions.md](docs/sources/04-decisions-and-assumptions.md)
+- [source-register.json](docs/sources/source-register.json)
 
 ## Publication evidence
 

@@ -22,7 +22,7 @@ electric UAS motor-cover surrogate. The taxonomy is a visible linear surface
 indication; size ≥4 mm is an authored benchmark significance rule. It is not a
 structural severity criterion, a crack assessment or a hidden-defect claim.
 
-Before selecting the detector, the [data decision](../docs/decisions/data-acquisition.md)
+Before selecting the detector, the [data decision](../docs/models/decisions/data-acquisition.md)
 audited publisher metadata for industrial datasets and rejected transfer to this
 aircraft claim. No downloaded data, real aircraft, participants or provider calls
 were used. Synthetic geometry supplies labels and sizes; thermal/vibration

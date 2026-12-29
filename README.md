@@ -4,7 +4,7 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
-For commands that read frozen paths, use the [archived replay procedure](docs/runbooks/frozen-replay.md). The [source register](SOURCES.md) locates the same inputs in the current layout.
+Use the [source register](SOURCES.md) for new work. The [replay guide](docs/runbooks/frozen-replay.md) identifies immutable inputs and explains how to recover the original publication.
 
 Last updated: 2026-12-04
 
@@ -373,7 +373,7 @@ reference and ground-truth uncertainty. A template packet links every finding
 to an image region/hash. Missing scale yields no physical size estimate.
 
 [Method](docs/references/method.md) defines scores, comparators, matching,
-denominators, calibration and confidence intervals. [Data decision](docs/decisions/data-acquisition.md)
+denominators, calibration and confidence intervals. [Data decision](docs/models/decisions/data-acquisition.md)
 records the pre-model public-data audit and the synthetic boundary.
 [Acceptance](docs/references/acceptance.md) maps every spec gate and backlog item.
 [Thesis](reports/thesis.md), [detector card](model_cards/detector-v2.json),
