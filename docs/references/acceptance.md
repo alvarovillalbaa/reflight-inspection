@@ -3,7 +3,7 @@
 Last updated: 2026-11-05
 
 The owning specification is preserved byte-for-byte in
-`docs/sources/AE-07-reflight-inspection.md`. Delivery concerns the local software
+`docs/provenance/AE-07-reflight-inspection.md`. Delivery concerns the local software
 and bounded synthetic research it permits. Physical validation, qualified human
 research review and time-saving experiments remain separate and unclaimed.
 
