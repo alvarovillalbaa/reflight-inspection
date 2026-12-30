@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
+
 Last updated: 2026-12-04
 
 AE-07 is an offline Python workbench for component-bound image/telemetry ingestion,
@@ -371,7 +373,7 @@ reference and ground-truth uncertainty. A template packet links every finding
 to an image region/hash. Missing scale yields no physical size estimate.
 
 [Method](docs/references/method.md) defines scores, comparators, matching,
-denominators, calibration and confidence intervals. [Data decision](docs/models/decisions/data-acquisition.md)
+denominators, calibration and confidence intervals. [Data decision](docs/decisions/data-acquisition.md)
 records the pre-model public-data audit and the synthetic boundary.
 [Acceptance](docs/references/acceptance.md) maps every spec gate and backlog item.
 [Thesis](reports/thesis.md), [detector card](model_cards/detector-v2.json),
@@ -410,3 +412,5 @@ the full ledger exactly but differed in a few analysis floating-point fields;
 the failed strict check is preserved in the verification evidence. Original
 `export.py`/`source_export.py` are retained source-bound tooling; use the `_v2`
 commands above, which isolate corrected exports under `results/contracts-v2/`.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)

@@ -18,3 +18,6 @@ Current study is main-v2; current interchange is results/contracts-v2. Use
 scripts/export_v2.py and scripts/source_export_v2.py. Original v1 source and
 tooling are frozen provenance, replayed only with scripts/replay_original.py.
 Do not change numerical thresholds to improve the retained negative result.
+
+For frozen commands, follow the [replay guide](docs/runbooks/frozen-replay.md).
+Preserve the [source-layout-v2 freeze](successors/source-layout-v2/freeze.json) and prior evidence.
